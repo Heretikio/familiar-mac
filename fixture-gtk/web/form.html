@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Familiar Fixture Page</title>
+<style>body{font:16px sans-serif;margin:24px} label{display:block;margin-top:12px}</style></head>
+<body>
+<!-- The web page of the Linux fixture (LINUX-PACKAGES package 5), opened in
+     Firefox with a scratch profile and GNOME_ACCESSIBILITY=1. Effects show in
+     the status line and the page title, which the harness reads back. -->
+<h1>Familiar fixture page</h1>
+<p id="status" role="status">status: idle</p>
+<button id="press" onclick="say('pressed')">Press Me</button>
+<label for="name">Name field</label><input id="name" type="text" value="" oninput="say('name ' + this.value)">
+<label for="notes">Notes area</label><textarea id="notes" oninput="say('notes ' + this.value)"></textarea>
+<label for="secret">Secret</label><input id="secret" type="password" value="" oninput="say('secret ' + this.value.length + ' characters')">
+<label><input id="agree" type="checkbox" onchange="say('agree ' + this.checked)"> Check me</label>
+<label for="fruit">Fruit list</label>
+<select id="fruit" size="3" onchange="say('fruit ' + this.value)"><option>Apple</option><option>Banana</option><option>Cherry</option></select>
+<p><a href="#link" id="link" onclick="say('link')">A link</a></p>
+<script>
+function say(s) { document.getElementById('status').textContent = 'status: ' + s; document.title = 'Familiar Fixture Page: ' + s; }
+</script>
+</body></html>

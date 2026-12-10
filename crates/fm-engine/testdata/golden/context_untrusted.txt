@@ -1,0 +1,5 @@
+Familiar for Mac 0.1.0: background mode (take-over off), approval automatic, not paused. Accessibility: NOT granted. Screen Recording: NOT granted (no screenshots; tree tools work without it).
+Without Accessibility, windows, trees and actions are unavailable: ask the user to open Familiar for Mac from the menu bar and grant Accessibility. The app list below comes from the system.
+Apps (2, frontmost first); all: true adds background apps:
+TextEdit (com.apple.TextEdit) pid:812 frontmost
+Finder (com.apple.finder) pid:400

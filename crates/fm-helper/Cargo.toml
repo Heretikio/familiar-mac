@@ -1,0 +1,33 @@
+[package]
+name = "fm-helper"
+description = "Familiar: the helper (stdio MCP relay and CLI), familiar-mac on the Mac and familiar-desktop on Linux"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+default-run = "familiar-mac"
+
+[lib]
+name = "fm_helper"
+path = "src/lib.rs"
+
+[[bin]]
+name = "familiar-mac"
+path = "src/main.rs"
+
+# The Linux name of the same program (DECISIONS 26). Built on the Mac too; the
+# bundle ships only familiar-mac.
+[[bin]]
+name = "familiar-desktop"
+path = "src/bin/familiar-desktop.rs"
+
+# No AX, CoreGraphics, ScreenCaptureKit or AppKit binding crates here, directly
+# or through a dependency (scripts/lint.sh checks with cargo tree and nm).
+[dependencies]
+fm-proto.workspace = true
+fm-mcp.workspace = true
+fm-sec.workspace = true
+fm-install.workspace = true
+libc.workspace = true
+serde.workspace = true
+serde_json.workspace = true

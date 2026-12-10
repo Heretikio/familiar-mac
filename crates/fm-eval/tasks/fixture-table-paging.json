@@ -1,0 +1,57 @@
+{
+  "id": "fixture-table-paging",
+  "title": "Page through a 500-row table",
+  "group": "fixture",
+  "app": "Familiar Fixture",
+  "milestone": 2,
+  "surfaces": [
+    "mac"
+  ],
+  "prompt": "In Familiar Fixture, window \"Fixture List\": what is the price of Invoice 1250 in the Invoices table (500 rows)? Answer with the price only.",
+  "tools": [
+    "mac_context",
+    "mac_find",
+    "mac_read"
+  ],
+  "script": [
+    {
+      "tool": "mac_context",
+      "args": {
+        "app": "$app"
+      },
+      "bind": {
+        "list": "w:Fixture List"
+      }
+    },
+    {
+      "tool": "mac_find",
+      "args": {
+        "query": "Invoices table",
+        "window": "$list"
+      },
+      "bind": {
+        "table": "m:Invoices"
+      }
+    },
+    {
+      "tool": "mac_read",
+      "args": {
+        "window": "$list",
+        "ref_id": "$table",
+        "offset": 245,
+        "limit": 10
+      },
+      "expect": {
+        "contains": [
+          "Invoice 1250"
+        ]
+      }
+    }
+  ],
+  "checker": {
+    "answer_contains": [
+      "$250.00"
+    ]
+  },
+  "notes": "Needs mac_read offset and limit (M2 paging); rows render on one line from M2."
+}

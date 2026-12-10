@@ -1,0 +1,83 @@
+{
+  "id": "fixture-recreated-refs",
+  "title": "Use a ref after the table rebuilt its rows",
+  "group": "fixture",
+  "app": "Familiar Fixture",
+  "milestone": 2,
+  "surfaces": [
+    "mac"
+  ],
+  "prompt": "In Familiar Fixture, window \"Fixture List\": find the row Task 2 in the Tasks table, press Add Task, then select Task 2.",
+  "tools": [
+    "mac_context",
+    "mac_find",
+    "mac_press"
+  ],
+  "script": [
+    {
+      "tool": "mac_context",
+      "args": {
+        "app": "$app"
+      },
+      "bind": {
+        "list": "w:Fixture List"
+      }
+    },
+    {
+      "tool": "mac_find",
+      "args": {
+        "query": "Task 2",
+        "window": "$list"
+      },
+      "bind": {
+        "task": "m:Task 2"
+      }
+    },
+    {
+      "tool": "mac_find",
+      "args": {
+        "query": "Add Task",
+        "window": "$list"
+      },
+      "bind": {
+        "add": "m:Add Task"
+      }
+    },
+    {
+      "tool": "mac_press",
+      "args": {
+        "ref": "$add"
+      }
+    },
+    {
+      "tool": "mac_press",
+      "args": {
+        "ref": "$task"
+      },
+      "expect": {
+        "absent": [
+          "stale_ref"
+        ]
+      }
+    }
+  ],
+  "checker": {
+    "log": [
+      {
+        "event": "action",
+        "control": "list.live.add",
+        "value": 6
+      },
+      {
+        "event": "reload",
+        "control": "list.live"
+      },
+      {
+        "event": "select",
+        "control": "list.live",
+        "value": 1
+      }
+    ]
+  },
+  "notes": "The Add Task press rebuilds every row with new AX elements; the old ref must be found again (DESIGN 7)."
+}

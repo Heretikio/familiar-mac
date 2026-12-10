@@ -1,0 +1,24 @@
+{
+  "id": "notes-new-note",
+  "title": "Create a note",
+  "group": "notes",
+  "app": "Notes",
+  "milestone": 1,
+  "surfaces": [
+    "mac"
+  ],
+  "prompt": "In Notes, create a new note whose first line is \"fm-eval note 7\" and whose second line is \"milk, eggs\". Then read the note back and tell me its first line.",
+  "tools": [
+    "mac_open",
+    "mac_menu",
+    "mac_type",
+    "mac_read",
+    "mac_get_text"
+  ],
+  "checker": {
+    "answer_contains": [
+      "fm-eval note 7"
+    ]
+  },
+  "notes": "Delete the note afterwards by hand; the checker only reads the answer."
+}

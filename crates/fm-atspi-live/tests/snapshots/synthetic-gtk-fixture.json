@@ -1,0 +1,379 @@
+{
+  "app": {
+    "pid": 4242,
+    "bundle_id": "org.familiar.Fixture",
+    "name": "Familiar Fixture"
+  },
+  "root": {
+    "id": 1,
+    "role": "AXApplication",
+    "attrs": {
+      "AXEnabled": true,
+      "AXRoleDescription": "application",
+      "AXTitle": "Familiar Fixture"
+    },
+    "children": [
+      {
+        "id": 2,
+        "role": "AXWindow",
+        "attrs": {
+          "AXEnabled": true,
+          "AXFocused": false,
+          "AXFrame": [
+            0.0,
+            0.0,
+            800.0,
+            600.0
+          ],
+          "AXMinimized": false,
+          "AXModal": false,
+          "AXRoleDescription": "filler",
+          "AXSubrole": "AXStandardWindow",
+          "AXTitle": "Familiar Fixture"
+        },
+        "children": [
+          {
+            "id": 3,
+            "role": "AXGroup",
+            "attrs": {
+              "AXEnabled": true,
+              "AXFocused": false,
+              "AXFrame": [
+                0.0,
+                0.0,
+                800.0,
+                600.0
+              ],
+              "AXRoleDescription": "panel"
+            },
+            "children": [
+              {
+                "id": 4,
+                "role": "AXButton",
+                "attrs": {
+                  "AXDescription": "Saves the form",
+                  "AXEnabled": true,
+                  "AXFocused": false,
+                  "AXFrame": [
+                    20.0,
+                    40.0,
+                    80.0,
+                    30.0
+                  ],
+                  "AXIdentifier": "save-button",
+                  "AXRoleDescription": "button",
+                  "AXTitle": "Save"
+                },
+                "actions": [
+                  "AXPress"
+                ],
+                "settable": [
+                  "AXFocused"
+                ]
+              },
+              {
+                "id": 5,
+                "role": "AXTextField",
+                "attrs": {
+                  "AXEnabled": true,
+                  "AXFocused": true,
+                  "AXFrame": [
+                    20.0,
+                    80.0,
+                    200.0,
+                    30.0
+                  ],
+                  "AXNumberOfCharacters": 5,
+                  "AXPlaceholderValue": "Your name",
+                  "AXRoleDescription": "entry",
+                  "AXTitle": "Name",
+                  "AXValue": "hello"
+                },
+                "actions": [
+                  "AXConfirm"
+                ],
+                "settable": [
+                  "AXFocused"
+                ]
+              },
+              {
+                "id": 6,
+                "role": "AXTextField",
+                "attrs": {
+                  "AXEnabled": true,
+                  "AXFocused": false,
+                  "AXFrame": [
+                    20.0,
+                    120.0,
+                    200.0,
+                    30.0
+                  ],
+                  "AXRoleDescription": "password text",
+                  "AXSubrole": "AXSecureTextField",
+                  "AXTitle": "Password"
+                },
+                "settable": [
+                  "AXFocused"
+                ]
+              },
+              {
+                "id": 7,
+                "role": "AXCheckBox",
+                "attrs": {
+                  "AXEnabled": true,
+                  "AXFocused": false,
+                  "AXFrame": [
+                    20.0,
+                    160.0,
+                    120.0,
+                    24.0
+                  ],
+                  "AXRoleDescription": "check box",
+                  "AXTitle": "Subscribe",
+                  "AXValue": 1
+                },
+                "actions": [
+                  "AXPress"
+                ],
+                "settable": [
+                  "AXValue"
+                ]
+              },
+              {
+                "id": 8,
+                "role": "AXCheckBox",
+                "attrs": {
+                  "AXEnabled": true,
+                  "AXFocused": false,
+                  "AXFrame": [
+                    20.0,
+                    190.0,
+                    60.0,
+                    24.0
+                  ],
+                  "AXRoleDescription": "toggle button",
+                  "AXSubrole": "AXToggle",
+                  "AXTitle": "Dark mode",
+                  "AXValue": 0
+                },
+                "actions": [
+                  "AXPress"
+                ],
+                "settable": [
+                  "AXValue"
+                ]
+              },
+              {
+                "id": 9,
+                "role": "AXSlider",
+                "attrs": {
+                  "AXEnabled": true,
+                  "AXFocused": false,
+                  "AXFrame": [
+                    20.0,
+                    220.0,
+                    200.0,
+                    24.0
+                  ],
+                  "AXMaxValue": 100.0,
+                  "AXMinValue": 0.0,
+                  "AXRoleDescription": "slider",
+                  "AXTitle": "Volume",
+                  "AXValue": 40.0
+                },
+                "actions": [
+                  "AXIncrement",
+                  "AXDecrement"
+                ],
+                "settable": [
+                  "AXValue"
+                ]
+              },
+              {
+                "id": 10,
+                "role": "AXStaticText",
+                "attrs": {
+                  "AXEnabled": true,
+                  "AXFocused": false,
+                  "AXFrame": [
+                    20.0,
+                    10.0,
+                    300.0,
+                    20.0
+                  ],
+                  "AXNumberOfCharacters": 22,
+                  "AXRoleDescription": "label",
+                  "AXValue": "Welcome to the fixture"
+                },
+                "settable": [
+                  "AXFocused"
+                ]
+              },
+              {
+                "id": 11,
+                "role": "AXPopUpButton",
+                "attrs": {
+                  "AXEnabled": true,
+                  "AXFocused": false,
+                  "AXFrame": [
+                    240.0,
+                    40.0,
+                    120.0,
+                    30.0
+                  ],
+                  "AXRoleDescription": "combo box",
+                  "AXTitle": "Colour"
+                },
+                "actions": [
+                  "AXPress"
+                ]
+              },
+              {
+                "id": 12,
+                "role": "AXCheckBox",
+                "attrs": {
+                  "AXEnabled": true,
+                  "AXFocused": false,
+                  "AXFrame": [
+                    760.0,
+                    4.0,
+                    32.0,
+                    32.0
+                  ],
+                  "AXRoleDescription": "toggle button",
+                  "AXSubrole": "AXToggle",
+                  "AXTitle": "Main Menu",
+                  "AXValue": 0
+                },
+                "actions": [
+                  "AXPress"
+                ],
+                "settable": [
+                  "AXValue"
+                ],
+                "children": [
+                  {
+                    "id": 13,
+                    "role": "AXMenu",
+                    "attrs": {
+                      "AXEnabled": true,
+                      "AXFocused": false,
+                      "AXRoleDescription": "menu"
+                    },
+                    "children": [
+                      {
+                        "id": 14,
+                        "role": "AXMenuItem",
+                        "attrs": {
+                          "AXEnabled": true,
+                          "AXFocused": false,
+                          "AXRoleDescription": "menu item",
+                          "AXTitle": "Open…"
+                        },
+                        "actions": [
+                          "AXPress"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": 15,
+                "role": "AXList",
+                "attrs": {
+                  "AXEnabled": true,
+                  "AXFocused": false,
+                  "AXFrame": [
+                    400.0,
+                    80.0,
+                    200.0,
+                    100.0
+                  ],
+                  "AXRoleDescription": "list box",
+                  "AXTitle": "Places"
+                },
+                "children": [
+                  {
+                    "id": 16,
+                    "role": "AXRow",
+                    "attrs": {
+                      "AXEnabled": true,
+                      "AXFocused": false,
+                      "AXFrame": [
+                        400.0,
+                        80.0,
+                        200.0,
+                        30.0
+                      ],
+                      "AXRoleDescription": "list item",
+                      "AXSelected": false,
+                      "AXTitle": "Home"
+                    }
+                  },
+                  {
+                    "id": 17,
+                    "role": "AXRow",
+                    "attrs": {
+                      "AXEnabled": true,
+                      "AXFocused": false,
+                      "AXFrame": [
+                        400.0,
+                        110.0,
+                        200.0,
+                        30.0
+                      ],
+                      "AXRoleDescription": "list item",
+                      "AXSelected": true,
+                      "AXTitle": "Documents"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": 18,
+                "role": "AXTextArea",
+                "attrs": {
+                  "AXEnabled": true,
+                  "AXFocused": false,
+                  "AXFrame": [
+                    20.0,
+                    260.0,
+                    400.0,
+                    200.0
+                  ],
+                  "AXNumberOfCharacters": 17,
+                  "AXRoleDescription": "text",
+                  "AXTitle": "Notes",
+                  "AXValue": "line one\nline two"
+                },
+                "settable": [
+                  "AXFocused"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 19,
+        "role": "AXWindow",
+        "attrs": {
+          "AXEnabled": true,
+          "AXFocused": false,
+          "AXFrame": [
+            0.0,
+            0.0,
+            400.0,
+            300.0
+          ],
+          "AXMinimized": false,
+          "AXModal": true,
+          "AXRoleDescription": "dialog",
+          "AXSubrole": "AXDialog",
+          "AXTitle": "Preferences"
+        }
+      }
+    ]
+  }
+}

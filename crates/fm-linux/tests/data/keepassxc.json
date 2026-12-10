@@ -1,0 +1,11 @@
+{
+  "app": {"pid": 4300, "bundle_id": "org.keepassxc.KeePassXC", "name": "KeePassXC"},
+  "root": {
+    "id": 1, "role": "AXApplication",
+    "attrs": {"AXTitle": "KeePassXC"},
+    "children": [
+      {"id": 2, "role": "AXWindow", "attrs": {"AXTitle": "Passwords.kdbx", "AXFrame": [0, 0, 800, 600], "AXMain": true},
+       "children": [{"id": 3, "role": "AXStaticText", "attrs": {"AXValue": "bank login", "AXFrame": [10, 10, 200, 20]}}]}
+    ]
+  }
+}

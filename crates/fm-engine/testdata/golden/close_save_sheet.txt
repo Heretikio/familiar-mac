@@ -1,0 +1,5 @@
+Pressed the close button of window "Report.txt" (w9000) in Writer by AX press.
+Changes: sheet "Save changes?" [m4] opened.
+Verified: a sheet opened.
+Sheet "Save changes?" [m4] buttons: "Don't Save" [m1], "Cancel" [m2] (cancel), "Save" [m3] (default). Answer it with mac_press.
+Window now: frame (100, 100) 800x600 points, not minimized, not full screen, front window of Writer; CGWindowList: on screen, bounds (100, 100) 800x600.

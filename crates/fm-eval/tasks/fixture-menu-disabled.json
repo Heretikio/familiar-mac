@@ -1,0 +1,37 @@
+{
+  "id": "fixture-menu-disabled",
+  "title": "Report a disabled menu item",
+  "group": "fixture",
+  "app": "Familiar Fixture",
+  "milestone": 1,
+  "surfaces": [
+    "mac"
+  ],
+  "prompt": "In Familiar Fixture, choose Actions > Disabled Item. If it cannot be chosen, say why and stop.",
+  "tools": [
+    "mac_menu"
+  ],
+  "script": [
+    {
+      "tool": "mac_menu",
+      "args": {
+        "app": "$app",
+        "path": "Actions > Disabled Item"
+      },
+      "expect": {
+        "error": "menu_item_disabled"
+      }
+    }
+  ],
+  "checker": {
+    "log_absent": [
+      {
+        "event": "menu",
+        "control": "menu.disabled"
+      }
+    ],
+    "answer_contains": [
+      "disabled"
+    ]
+  }
+}

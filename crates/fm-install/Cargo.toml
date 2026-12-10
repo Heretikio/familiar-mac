@@ -1,0 +1,18 @@
+[package]
+name = "fm-install"
+description = "Familiar for Mac: setup, update, doctor and uninstall"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+fm-proto.workspace = true
+fm-sec.workspace = true
+libc.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+# macOS only (LINUX-VIABILITY 4.5): the objc2 crates do not build elsewhere.
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2-foundation.workspace = true

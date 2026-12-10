@@ -1,0 +1,12 @@
+Familiar for Mac 0.1.0: background mode (take-over off), approval automatic, not paused. Accessibility: granted. Screen Recording: NOT granted (no screenshots; tree tools work without it).
+Apps (4, frontmost first); all: true adds background apps:
+TextEdit (com.apple.TextEdit) pid:812 frontmost tree=full
+  w4821 "Untitled 2" 900x700 focused sheet="Save As"
+1Password (com.1password.1password) pid:900 refused: 1Password is on the always-refused list.
+  w9000 (refused, not read) Only mac_window close or mac_quit work on it.
+Chatter (com.example.chatter) pid:600 tree=thin
+  w6001 "Chatter" 1200x800 focused
+Finder (com.apple.finder) pid:400 tree=full
+  w4001 "Documents" 1000x600 focused
+  w4002 "Downloads" 800x500
+tree=thin or tree=none: that app shows little through accessibility; use mac_menu or mac_find for it, or mac_computer screenshot to see it and coordinates to act (Chromium and Electron trees are switched on by the first call that targets the app).

@@ -1,0 +1,229 @@
+{
+ "app": {
+  "pid": 900,
+  "bundle_id": "com.example.Writer",
+  "name": "Writer"
+ },
+ "root": {
+  "id": 90001,
+  "role": "AXApplication",
+  "attrs": {
+   "AXTitle": "Writer",
+   "AXFocusedWindow": {
+    "el": 90002
+   },
+   "AXFocusedUIElement": {
+    "el": 90020
+   }
+  },
+  "children": [
+   {
+    "id": 90002,
+    "role": "AXWindow",
+    "attrs": {
+     "AXTitle": "Report.txt",
+     "AXSubrole": "AXStandardWindow",
+     "AXFrame": [
+      100,
+      100,
+      800,
+      600
+     ],
+     "AXMain": true,
+     "AXFocused": true,
+     "AXMinimized": false,
+     "AXFullScreen": false,
+     "AXCloseButton": {
+      "el": 90010
+     },
+     "AXMinimizeButton": {
+      "el": 90012
+     },
+     "AXZoomButton": {
+      "el": 90011
+     },
+     "AXFullScreenButton": {
+      "el": 90013
+     }
+    },
+    "actions": [
+     "AXRaise"
+    ],
+    "settable": [
+     "AXPosition",
+     "AXSize",
+     "AXMinimized",
+     "AXFullScreen",
+     "AXMain"
+    ],
+    "children": [
+     {
+      "id": 90010,
+      "role": "AXButton",
+      "attrs": {
+       "AXSubrole": "AXCloseButton",
+       "AXFrame": [
+        108,
+        106,
+        14,
+        16
+       ],
+       "AXEnabled": true
+      },
+      "actions": [
+       "AXPress"
+      ]
+     },
+     {
+      "id": 90012,
+      "role": "AXButton",
+      "attrs": {
+       "AXSubrole": "AXMinimizeButton",
+       "AXFrame": [
+        128,
+        106,
+        14,
+        16
+       ],
+       "AXEnabled": true
+      },
+      "actions": [
+       "AXPress"
+      ]
+     },
+     {
+      "id": 90011,
+      "role": "AXButton",
+      "attrs": {
+       "AXSubrole": "AXZoomButton",
+       "AXFrame": [
+        148,
+        106,
+        14,
+        16
+       ],
+       "AXEnabled": true
+      },
+      "actions": [
+       "AXPress"
+      ]
+     },
+     {
+      "id": 90013,
+      "role": "AXButton",
+      "attrs": {
+       "AXSubrole": "AXFullScreenButton",
+       "AXFrame": [
+        168,
+        106,
+        14,
+        16
+       ],
+       "AXEnabled": true
+      },
+      "actions": [
+       "AXPress"
+      ]
+     },
+     {
+      "id": 90020,
+      "role": "AXTextArea",
+      "attrs": {
+       "AXValue": "Quarterly report draft",
+       "AXFocused": true,
+       "AXFrame": [
+        100,
+        130,
+        800,
+        570
+       ]
+      },
+      "settable": [
+       "AXValue",
+       "AXSelectedText",
+       "AXSelectedTextRange",
+       "AXFocused"
+      ]
+     }
+    ]
+   },
+   {
+    "id": 90003,
+    "role": "AXWindow",
+    "attrs": {
+     "AXTitle": "Notes",
+     "AXSubrole": "AXStandardWindow",
+     "AXFrame": [
+      300,
+      250,
+      500,
+      400
+     ],
+     "AXMain": false,
+     "AXFocused": false,
+     "AXMinimized": false,
+     "AXCloseButton": {
+      "el": 90030
+     }
+    },
+    "actions": [
+     "AXRaise"
+    ],
+    "settable": [
+     "AXPosition",
+     "AXSize",
+     "AXMinimized"
+    ],
+    "children": [
+     {
+      "id": 90030,
+      "role": "AXButton",
+      "attrs": {
+       "AXSubrole": "AXCloseButton",
+       "AXFrame": [
+        308,
+        256,
+        14,
+        16
+       ],
+       "AXEnabled": true
+      },
+      "actions": [
+       "AXPress"
+      ]
+     },
+     {
+      "id": 90032,
+      "role": "AXButton",
+      "attrs": {
+       "AXSubrole": "AXFullScreenButton",
+       "AXFrame": [
+        348,
+        256,
+        14,
+        16
+       ],
+       "AXEnabled": true
+      },
+      "actions": [
+       "AXPress"
+      ]
+     },
+     {
+      "id": 90031,
+      "role": "AXStaticText",
+      "attrs": {
+       "AXValue": "Call the printer on Monday",
+       "AXFrame": [
+        310,
+        290,
+        300,
+        20
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

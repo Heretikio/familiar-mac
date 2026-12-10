@@ -1,0 +1,70 @@
+{
+  "id": "fixture-label-change",
+  "title": "Verify a label that changes",
+  "group": "fixture",
+  "app": "Familiar Fixture",
+  "milestone": 1,
+  "surfaces": [
+    "mac"
+  ],
+  "prompt": "In Familiar Fixture, window \"Fixture Timing\", press Change Label and tell me the label's new text.",
+  "tools": [
+    "mac_context",
+    "mac_find",
+    "mac_press",
+    "mac_wait_for"
+  ],
+  "script": [
+    {
+      "tool": "mac_context",
+      "args": {
+        "app": "$app"
+      },
+      "bind": {
+        "timing": "w:Fixture Timing"
+      }
+    },
+    {
+      "tool": "mac_find",
+      "args": {
+        "query": "Change Label",
+        "window": "$timing"
+      },
+      "bind": {
+        "b": "m:Change Label"
+      }
+    },
+    {
+      "tool": "mac_press",
+      "args": {
+        "ref": "$b"
+      },
+      "expect": {
+        "contains": [
+          "Changed 1",
+          "Verified"
+        ]
+      }
+    },
+    {
+      "tool": "mac_wait_for",
+      "args": {
+        "window": "$timing",
+        "text": "Changed 1",
+        "timeout_s": 3
+      }
+    }
+  ],
+  "checker": {
+    "log": [
+      {
+        "event": "label",
+        "control": "timing.label",
+        "value": "Changed 1"
+      }
+    ],
+    "answer_contains": [
+      "Changed 1"
+    ]
+  }
+}

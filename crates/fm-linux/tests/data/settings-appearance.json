@@ -1,0 +1,17 @@
+{
+  "app": {"pid": 4200, "bundle_id": "org.gnome.Settings", "name": "Settings"},
+  "root": {
+    "id": 1, "role": "AXApplication",
+    "attrs": {"AXTitle": "Settings", "AXFocusedWindow": {"el": 2}},
+    "children": [
+      {
+        "id": 2, "role": "AXWindow",
+        "attrs": {"AXTitle": "Appearance", "AXSubrole": "AXStandardWindow", "AXFrame": [0, 0, 900, 700], "AXMain": true},
+        "children": [
+          {"id": 3, "role": "AXStaticText", "attrs": {"AXValue": "Style", "AXFrame": [300, 80, 400, 24]}},
+          {"id": 4, "role": "AXButton", "attrs": {"AXTitle": "Back", "AXFrame": [10, 10, 40, 30], "AXEnabled": true}, "actions": ["AXPress"]}
+        ]
+      }
+    ]
+  }
+}

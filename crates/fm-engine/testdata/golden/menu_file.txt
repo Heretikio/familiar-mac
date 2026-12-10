@@ -1,0 +1,6 @@
+Menu "File" in TextEdit:
+  Save… (Cmd+S)
+  Duplicate (Shift+Cmd+S)
+  ---
+  Revert To (disabled)
+  Export as PDF…

@@ -1,0 +1,17 @@
+[package]
+name = "fm-core"
+description = "Familiar: the platform-neutral half of the app (server, sessions, dispatcher, audit, settings, state), shared by the Mac menu bar app and the Linux daemon"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+fm-proto.workspace = true
+fm-ax-api.workspace = true
+fm-sec.workspace = true
+fm-mcp.workspace = true
+fm-engine.workspace = true
+libc.workspace = true
+serde.workspace = true
+serde_json.workspace = true

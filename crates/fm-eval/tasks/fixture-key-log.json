@@ -1,0 +1,70 @@
+{
+  "id": "fixture-key-log",
+  "title": "Send keys to a background app",
+  "group": "fixture",
+  "app": "Familiar Fixture",
+  "milestone": 2,
+  "surfaces": [
+    "mac"
+  ],
+  "prompt": "In Familiar Fixture, window \"Fixture Form\", send the keys h, i and Tab to the Key Log, in the background.",
+  "tools": [
+    "mac_context",
+    "mac_find",
+    "mac_key"
+  ],
+  "script": [
+    {
+      "tool": "mac_context",
+      "args": {
+        "app": "$app"
+      },
+      "bind": {
+        "form": "w:Fixture Form"
+      }
+    },
+    {
+      "tool": "mac_find",
+      "args": {
+        "query": "Key Log",
+        "window": "$form"
+      },
+      "bind": {
+        "keys": "m:Key Log"
+      }
+    },
+    {
+      "tool": "mac_key",
+      "args": {
+        "text": "h i Tab",
+        "ref": "$keys"
+      }
+    }
+  ],
+  "checker": {
+    "log": [
+      {
+        "event": "key",
+        "control": "form.keys",
+        "value": {
+          "chars": "h"
+        }
+      },
+      {
+        "event": "key",
+        "control": "form.keys",
+        "value": {
+          "chars": "i"
+        }
+      },
+      {
+        "event": "key",
+        "control": "form.keys",
+        "value": {
+          "key_code": 48
+        }
+      }
+    ]
+  },
+  "live_only": "pid-targeted key events reach only a real app; the offline model sees no key events. The Key Log is in the form window, the fixture's front window, where those events go; Tab (not Return) keeps clear of the form's default button"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "fixture-checkbox",
+  "title": "Tick a checkbox",
+  "group": "fixture",
+  "app": "Familiar Fixture",
+  "milestone": 1,
+  "surfaces": [
+    "mac"
+  ],
+  "prompt": "In Familiar Fixture, window \"Fixture Form\", tick the checkbox \"I agree\". Leave everything else as it is.",
+  "tools": [
+    "mac_context",
+    "mac_find",
+    "mac_set_value"
+  ],
+  "script": [
+    {
+      "tool": "mac_context",
+      "args": {
+        "app": "$app"
+      },
+      "bind": {
+        "form": "w:Fixture Form"
+      }
+    },
+    {
+      "tool": "mac_find",
+      "args": {
+        "query": "I agree",
+        "window": "$form"
+      },
+      "bind": {
+        "box": "m:I agree"
+      }
+    },
+    {
+      "tool": "mac_set_value",
+      "args": {
+        "ref": "$box",
+        "value": true
+      },
+      "expect": {
+        "contains": [
+          "Verified"
+        ]
+      }
+    }
+  ],
+  "checker": {
+    "log": [
+      {
+        "event": "action",
+        "control": "form.agree",
+        "value": true
+      },
+      {
+        "event": "value",
+        "control": "form.agree",
+        "value": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+window "Invoices" [w6500] app=Ledger focused
+ button "New Invoice" [m1]
+ sort button "Name" [m2]
+ sort button "Date" [m3]
+ sort button "Amount" [m4]
+ table "Invoices" [m5]
+  columns: "Name" | "Date" | "Amount"
+  row 1 [m6]: "Invoice 1001" | "1 Jan" | "$10.00"
+  row 2 [m7]: "Invoice 1002" | "2 Feb" | "$47.00"
+  row 3 [m8] selected: "Invoice 1003" | "3 Mar" | "$84.00"
+  row 4 [m9]: "Invoice 1004" | "4 Apr" | "$121.00"
+  row 5 [m10]: "Invoice 1005" | "5 May" | "$158.00"
+  row 6 [m11]: "Invoice 1006" | "6 Jun" | "$195.00"
+  row 7 [m12]: "Invoice 1007" | "7 Jul" | "$232.00"
+  row 8 [m13]: "Invoice 1008" | "8 Aug" | "$269.00"
+  row 9 [m14]: "Invoice 1009" | "9 Sep" | "$306.00"
+  row 10 [m15]: "Invoice 1010" | "10 Oct" | "$343.00"
+  row 11 [m16]: "Invoice 1011" | "11 Nov" | "$380.00"
+  ... 1 more row: mac_read ref_id=m5 offset=11
+Window frame: (100, 100) 700x300 points. 17 of 89 elements shown (filter auto).

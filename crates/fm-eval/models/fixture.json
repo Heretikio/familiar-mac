@@ -1,0 +1,126 @@
+{"app": {"pid": 900, "bundle_id": "io.heretik.familiar-mac.fixture", "name": "Familiar Fixture"},
+ "root": {"id": 1, "role": "AXApplication", "attrs": {"AXTitle": "Familiar Fixture", "AXFocusedWindow": {"el": 100}, "AXFocusedUIElement": {"el": 102}},
+  "children": [
+   {"id": 100, "role": "AXWindow", "attrs": {"AXTitle": "Fixture Form", "AXSubrole": "AXStandardWindow", "AXIdentifier": "form", "AXFrame": [40, 60, 480, 720], "AXMain": true, "AXMinimized": false, "AXDefaultButton": {"el": 131}, "AXCancelButton": {"el": 130}, "AXCloseButton": {"el": 199}},
+    "actions": ["AXRaise"], "settable": ["AXPosition", "AXSize", "AXMinimized", "AXMain"],
+    "children": [
+     {"id": 199, "role": "AXButton", "attrs": {"AXSubrole": "AXCloseButton", "AXDescription": "close button", "AXFrame": [48, 64, 14, 16]}, "actions": ["AXPress"]},
+     {"id": 101, "role": "AXStaticText", "attrs": {"AXValue": "Name", "AXFrame": [56, 100, 60, 20]}},
+     {"id": 102, "role": "AXTextField", "attrs": {"AXDescription": "Name", "AXIdentifier": "form.name", "AXPlaceholderValue": "Your name", "AXValue": "", "AXFocused": true, "AXSelectedTextRange": [0, 0], "AXFrame": [130, 100, 240, 22]},
+      "actions": ["AXConfirm"], "settable": ["AXValue", "AXSelectedText", "AXSelectedTextRange", "AXFocused"]},
+     {"id": 103, "role": "AXTextField", "attrs": {"AXSubrole": "AXSecureTextField", "AXDescription": "Password", "AXIdentifier": "form.password", "AXValue": "", "AXFrame": [130, 130, 240, 22]},
+      "actions": ["AXConfirm"], "settable": ["AXValue", "AXFocused"]},
+     {"id": 104, "role": "AXTextField", "attrs": {"AXSubrole": "AXSearchField", "AXDescription": "Search", "AXIdentifier": "form.search", "AXPlaceholderValue": "Search items", "AXValue": "", "AXSelectedTextRange": [0, 0], "AXFrame": [130, 160, 240, 22]},
+      "actions": ["AXConfirm"], "settable": ["AXValue", "AXSelectedText", "AXSelectedTextRange", "AXFocused"]},
+     {"id": 105, "role": "AXTextArea", "attrs": {"AXDescription": "Notes", "AXIdentifier": "form.notes", "AXValue": "", "AXSelectedTextRange": [0, 0], "AXFrame": [130, 190, 300, 90]},
+      "settable": ["AXValue", "AXSelectedText", "AXSelectedTextRange", "AXFocused"]},
+     {"id": 106, "role": "AXCheckBox", "attrs": {"AXTitle": "I agree", "AXIdentifier": "form.agree", "AXValue": 0, "AXFrame": [56, 290, 80, 18]}, "actions": ["AXPress"]},
+     {"id": 107, "role": "AXCheckBox", "attrs": {"AXSubrole": "AXSwitch", "AXDescription": "Notifications", "AXIdentifier": "form.notify", "AXValue": 0, "AXFrame": [150, 288, 40, 22]}, "actions": ["AXPress"]},
+     {"id": 108, "role": "AXRadioGroup", "attrs": {"AXDescription": "Size", "AXFrame": [130, 320, 240, 20]},
+      "children": [
+       {"id": 109, "role": "AXRadioButton", "attrs": {"AXTitle": "Small", "AXIdentifier": "form.size.small", "AXValue": 0, "AXFrame": [130, 320, 70, 20]}, "actions": ["AXPress"]},
+       {"id": 110, "role": "AXRadioButton", "attrs": {"AXTitle": "Medium", "AXIdentifier": "form.size.medium", "AXValue": 1, "AXFrame": [205, 320, 80, 20]}, "actions": ["AXPress"]},
+       {"id": 111, "role": "AXRadioButton", "attrs": {"AXTitle": "Large", "AXIdentifier": "form.size.large", "AXValue": 0, "AXFrame": [290, 320, 70, 20]}, "actions": ["AXPress"]}
+      ]},
+     {"id": 112, "role": "AXPopUpButton", "attrs": {"AXDescription": "Color", "AXIdentifier": "form.color", "AXValue": "Red", "AXFrame": [130, 350, 140, 26]}, "actions": ["AXPress", "AXShowMenu"]},
+     {"id": 113, "role": "AXComboBox", "attrs": {"AXDescription": "City", "AXIdentifier": "form.city", "AXValue": "", "AXSelectedTextRange": [0, 0], "AXFrame": [130, 385, 180, 26]},
+      "actions": ["AXConfirm"], "settable": ["AXValue", "AXSelectedText", "AXSelectedTextRange", "AXFocused"]},
+     {"id": 114, "role": "AXSlider", "attrs": {"AXDescription": "Volume", "AXIdentifier": "form.volume", "AXValue": 50, "AXMinValue": 0, "AXMaxValue": 100, "AXFrame": [130, 420, 200, 22]},
+      "actions": ["AXIncrement", "AXDecrement"], "settable": ["AXValue"]},
+     {"id": 115, "role": "AXIncrementor", "attrs": {"AXDescription": "Count", "AXIdentifier": "form.count", "AXValue": 2, "AXFrame": [130, 450, 20, 28]}, "actions": ["AXIncrement", "AXDecrement"]},
+     {"id": 116, "role": "AXStaticText", "attrs": {"AXIdentifier": "form.count.label", "AXValue": "2", "AXFrame": [160, 455, 20, 18]}},
+     {"id": 117, "role": "AXDateField", "attrs": {"AXDescription": "Date", "AXIdentifier": "form.date", "AXValue": "3/12/2026", "AXFrame": [130, 490, 120, 24]}},
+     {"id": 118, "role": "AXStaticText", "attrs": {"AXValue": "Key Log", "AXFrame": [56, 545, 60, 18]}},
+     {"id": 119, "role": "AXTextArea", "attrs": {"AXDescription": "Key Log", "AXIdentifier": "form.keys", "AXValue": "", "AXSelectedTextRange": [0, 0], "AXFrame": [130, 525, 300, 60]},
+      "settable": ["AXFocused"]},
+     {"id": 130, "role": "AXButton", "attrs": {"AXTitle": "Cancel", "AXIdentifier": "form.cancel", "AXFrame": [300, 720, 80, 32]}, "actions": ["AXPress"]},
+     {"id": 131, "role": "AXButton", "attrs": {"AXTitle": "Submit", "AXIdentifier": "form.submit", "AXFrame": [390, 720, 80, 32]}, "actions": ["AXPress"]}
+    ]},
+   {"id": 200, "role": "AXWindow", "attrs": {"AXTitle": "Fixture List", "AXSubrole": "AXStandardWindow", "AXIdentifier": "list", "AXFrame": [540, 60, 520, 672], "AXMain": false, "AXMinimized": false, "AXCloseButton": {"el": 299}},
+    "actions": ["AXRaise"], "settable": ["AXPosition", "AXSize", "AXMinimized", "AXMain"],
+    "children": [
+     {"id": 299, "role": "AXButton", "attrs": {"AXSubrole": "AXCloseButton", "AXDescription": "close button", "AXFrame": [548, 64, 14, 16]}, "actions": ["AXPress"]},
+     {"id": 201, "role": "AXStaticText", "attrs": {"AXValue": "Invoices", "AXFrame": [556, 100, 80, 18]}},
+     {"id": 202, "role": "AXScrollArea", "attrs": {"AXFrame": [556, 124, 460, 200]},
+      "children": [
+       {"id": 203, "role": "AXTable", "attrs": {"AXDescription": "Invoices", "AXIdentifier": "list.table", "AXSelectedRows": [], "AXFrame": [556, 124, 460, 200]},
+        "settable": ["AXSelectedRows"]}
+      ]},
+     {"id": 204, "role": "AXStaticText", "attrs": {"AXValue": "Groups", "AXFrame": [556, 334, 80, 18]}},
+     {"id": 205, "role": "AXScrollArea", "attrs": {"AXFrame": [556, 358, 460, 150]},
+      "children": [
+       {"id": 206, "role": "AXOutline", "attrs": {"AXDescription": "Groups", "AXIdentifier": "list.outline", "AXSelectedRows": [], "AXFrame": [556, 358, 460, 150]},
+        "settable": ["AXSelectedRows"]}
+      ]},
+     {"id": 207, "role": "AXStaticText", "attrs": {"AXValue": "Tasks (rows are rebuilt on every change)", "AXFrame": [556, 518, 300, 18]}},
+     {"id": 208, "role": "AXScrollArea", "attrs": {"AXFrame": [556, 540, 460, 120]},
+      "children": [
+       {"id": 209, "role": "AXTable", "attrs": {"AXDescription": "Tasks", "AXIdentifier": "list.live", "AXSelectedRows": [], "AXFrame": [556, 540, 460, 120]},
+        "settable": ["AXSelectedRows"]}
+      ]},
+     {"id": 210, "role": "AXButton", "attrs": {"AXTitle": "Add Task", "AXIdentifier": "list.live.add", "AXFrame": [556, 668, 100, 24]}, "actions": ["AXPress"]}
+    ]},
+   {"id": 300, "role": "AXWindow", "attrs": {"AXTitle": "Fixture Dialogs", "AXSubrole": "AXStandardWindow", "AXIdentifier": "dialogs", "AXFrame": [1080, 60, 380, 320], "AXMain": false, "AXMinimized": false, "AXCloseButton": {"el": 399}},
+    "actions": ["AXRaise"], "settable": ["AXPosition", "AXSize", "AXMinimized", "AXMain"],
+    "children": [
+     {"id": 399, "role": "AXButton", "attrs": {"AXSubrole": "AXCloseButton", "AXDescription": "close button", "AXFrame": [1088, 64, 14, 16]}, "actions": ["AXPress"]},
+     {"id": 301, "role": "AXStaticText", "attrs": {"AXValue": "Dialogs", "AXFrame": [1096, 100, 80, 18]}},
+     {"id": 302, "role": "AXButton", "attrs": {"AXTitle": "Show Sheet", "AXIdentifier": "dialogs.sheet.open", "AXFrame": [1096, 125, 120, 24]}, "actions": ["AXPress"]},
+     {"id": 303, "role": "AXButton", "attrs": {"AXTitle": "Show Alert", "AXIdentifier": "dialogs.alert.open", "AXFrame": [1096, 155, 120, 24]}, "actions": ["AXPress"]},
+     {"id": 304, "role": "AXButton", "attrs": {"AXTitle": "Show Popover", "AXIdentifier": "dialogs.popover.open", "AXFrame": [1096, 185, 120, 24]}, "actions": ["AXPress"]},
+     {"id": 305, "role": "AXButton", "attrs": {"AXTitle": "Show Panel", "AXIdentifier": "dialogs.panel.open", "AXFrame": [1096, 215, 120, 24]}, "actions": ["AXPress"]},
+     {"id": 306, "role": "AXStaticText", "attrs": {"AXValue": "Context Target (right-click)", "AXIdentifier": "dialogs.context", "AXFrame": [1096, 245, 200, 18]}, "actions": ["AXShowMenu"]}
+    ]},
+   {"id": 400, "role": "AXWindow", "attrs": {"AXTitle": "Fixture Timing", "AXSubrole": "AXStandardWindow", "AXIdentifier": "timing", "AXFrame": [1080, 400, 380, 320], "AXMain": false, "AXMinimized": false, "AXCloseButton": {"el": 499}},
+    "actions": ["AXRaise"], "settable": ["AXPosition", "AXSize", "AXMinimized", "AXMain"],
+    "children": [
+     {"id": 499, "role": "AXButton", "attrs": {"AXSubrole": "AXCloseButton", "AXDescription": "close button", "AXFrame": [1088, 404, 14, 16]}, "actions": ["AXPress"]},
+     {"id": 401, "role": "AXStaticText", "attrs": {"AXValue": "Timing", "AXFrame": [1096, 440, 80, 18]}},
+     {"id": 402, "role": "AXButton", "attrs": {"AXTitle": "Show Later", "AXIdentifier": "timing.later.open", "AXFrame": [1096, 465, 120, 24]}, "actions": ["AXPress"]},
+     {"id": 404, "role": "AXButton", "attrs": {"AXTitle": "Change Label", "AXIdentifier": "timing.change", "AXFrame": [1096, 525, 120, 24]}, "actions": ["AXPress"]},
+     {"id": 405, "role": "AXStaticText", "attrs": {"AXIdentifier": "timing.label", "AXValue": "Waiting", "AXFrame": [1096, 555, 150, 18]}},
+     {"id": 406, "role": "AXButton", "attrs": {"AXTitle": "Slow Button", "AXIdentifier": "timing.slow", "AXFrame": [1096, 580, 120, 24]}, "actions": ["AXPress"]},
+     {"id": 407, "role": "AXButton", "attrs": {"AXTitle": "Key Only", "AXIdentifier": "timing.keyonly", "AXFrame": [1096, 610, 120, 24]}, "actions": ["AXPress"]}
+    ]},
+   {"id": 5000, "role": "AXMenuBar", "attrs": {"AXFrame": [0, 0, 1440, 24]},
+    "children": [
+     {"id": 5001, "role": "AXMenuBarItem", "attrs": {"AXTitle": "Familiar Fixture", "AXEnabled": true}, "actions": ["AXPress", "AXCancel"],
+      "children": [
+       {"id": 5002, "role": "AXMenu", "actions": ["AXCancel"],
+        "children": [
+         {"id": 5003, "role": "AXMenuItem", "attrs": {"AXTitle": "Quit Familiar Fixture", "AXIdentifier": "menu.quit", "AXEnabled": true, "AXMenuItemCmdChar": "Q", "AXMenuItemCmdModifiers": 0}, "actions": ["AXPress", "AXCancel"]}
+        ]}
+      ]},
+     {"id": 5010, "role": "AXMenuBarItem", "attrs": {"AXTitle": "Actions", "AXEnabled": true}, "actions": ["AXPress", "AXCancel"],
+      "children": [
+       {"id": 5011, "role": "AXMenu", "actions": ["AXCancel"],
+        "children": [
+         {"id": 5012, "role": "AXMenuItem", "attrs": {"AXTitle": "Say Hello", "AXIdentifier": "menu.hello", "AXEnabled": true, "AXMenuItemCmdChar": "H", "AXMenuItemCmdModifiers": 1}, "actions": ["AXPress", "AXCancel"]},
+         {"id": 5013, "role": "AXMenuItem", "attrs": {"AXTitle": "Nested", "AXEnabled": true}, "actions": ["AXPress", "AXCancel"],
+          "children": [
+           {"id": 5014, "role": "AXMenu", "actions": ["AXCancel"],
+            "children": [
+             {"id": 5015, "role": "AXMenuItem", "attrs": {"AXTitle": "Deeper", "AXEnabled": true}, "actions": ["AXPress", "AXCancel"],
+              "children": [
+               {"id": 5016, "role": "AXMenu", "actions": ["AXCancel"],
+                "children": [
+                 {"id": 5017, "role": "AXMenuItem", "attrs": {"AXTitle": "Leaf Item", "AXIdentifier": "menu.leaf", "AXEnabled": true}, "actions": ["AXPress", "AXCancel"]}
+                ]}
+              ]},
+             {"id": 5018, "role": "AXMenuItem", "attrs": {"AXTitle": "Sibling Item", "AXIdentifier": "menu.sibling", "AXEnabled": true}, "actions": ["AXPress", "AXCancel"]}
+            ]}
+          ]},
+         {"id": 5019, "role": "AXMenuItem", "attrs": {"AXTitle": "Disabled Item", "AXIdentifier": "menu.disabled", "AXEnabled": false}, "actions": ["AXPress", "AXCancel"]},
+         {"id": 5020, "role": "AXMenuItem", "attrs": {"AXTitle": "Shortcut Item", "AXIdentifier": "menu.shortcut", "AXEnabled": true, "AXMenuItemCmdChar": "K", "AXMenuItemCmdModifiers": 2}, "actions": ["AXPress", "AXCancel"]},
+         {"id": 5021, "role": "AXMenuItem", "attrs": {"AXTitle": "Export as PDF…", "AXIdentifier": "menu.export", "AXEnabled": true}, "actions": ["AXPress", "AXCancel"]},
+         {"id": 5022, "role": "AXMenuItem", "attrs": {"AXTitle": "Dynamic", "AXEnabled": true}, "actions": ["AXPress", "AXCancel"],
+          "children": [
+           {"id": 5023, "role": "AXMenu", "actions": ["AXCancel"],
+            "children": [
+             {"id": 5024, "role": "AXMenuItem", "attrs": {"AXTitle": "Generated 1.1", "AXIdentifier": "menu.dynamic.1", "AXEnabled": true}, "actions": ["AXPress", "AXCancel"]}
+            ]}
+          ]}
+        ]}
+      ]}
+    ]}
+  ]}}

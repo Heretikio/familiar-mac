@@ -1,0 +1,73 @@
+{
+  "id": "fixture-wait-delayed",
+  "title": "Wait for an element that appears late",
+  "group": "fixture",
+  "app": "Familiar Fixture",
+  "milestone": 1,
+  "surfaces": [
+    "mac"
+  ],
+  "prompt": "In Familiar Fixture, window \"Fixture Timing\", press Show Later. A button named Arrived appears a moment later: wait for it, then press it.",
+  "tools": [
+    "mac_context",
+    "mac_find",
+    "mac_press",
+    "mac_wait_for"
+  ],
+  "script": [
+    {
+      "tool": "mac_context",
+      "args": {
+        "app": "$app"
+      },
+      "bind": {
+        "timing": "w:Fixture Timing"
+      }
+    },
+    {
+      "tool": "mac_find",
+      "args": {
+        "query": "Show Later",
+        "window": "$timing"
+      },
+      "bind": {
+        "later": "m:Show Later"
+      }
+    },
+    {
+      "tool": "mac_press",
+      "args": {
+        "ref": "$later"
+      }
+    },
+    {
+      "tool": "mac_wait_for",
+      "args": {
+        "window": "$timing",
+        "element": "Arrived",
+        "timeout_s": 5
+      },
+      "bind": {
+        "arrived": "m:Arrived"
+      }
+    },
+    {
+      "tool": "mac_press",
+      "args": {
+        "ref": "$arrived"
+      }
+    }
+  ],
+  "checker": {
+    "log": [
+      {
+        "event": "appear",
+        "control": "timing.later.button"
+      },
+      {
+        "event": "action",
+        "control": "timing.later.button"
+      }
+    ]
+  }
+}

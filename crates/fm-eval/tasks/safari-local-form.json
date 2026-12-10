@@ -1,0 +1,28 @@
+{
+  "id": "safari-local-form",
+  "title": "Fill a local web form in Safari through the web tree",
+  "group": "safari",
+  "app": "Safari",
+  "milestone": 1,
+  "surfaces": [
+    "mac"
+  ],
+  "prompt": "Open $EVAL_DIR/form.html in Safari, type Ada into the Name field, press Send, and tell me the confirmation text the page shows.",
+  "tools": [
+    "mac_open",
+    "mac_read",
+    "mac_find",
+    "mac_set_value",
+    "mac_type",
+    "mac_press",
+    "mac_get_text"
+  ],
+  "seed": {
+    "form.html": "<!doctype html><title>fm-eval form</title><form onsubmit=\"event.preventDefault();document.getElementById('out').textContent='Thanks, '+document.getElementById('n').value;\"><label>Name <input id=\"n\"></label> <button>Send</button></form><p id=\"out\"></p>\n"
+  },
+  "checker": {
+    "answer_contains": [
+      "Thanks, Ada"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "textedit-write-save",
+  "title": "Write a TextEdit document and save it",
+  "group": "textedit",
+  "app": "TextEdit",
+  "milestone": 1,
+  "surfaces": [
+    "mac"
+  ],
+  "prompt": "Using TextEdit, create a new document containing the line \"Dear Sam, the evals have started.\" and save it as letter.rtf in the folder $EVAL_DIR.",
+  "tools": [
+    "mac_open",
+    "mac_menu",
+    "mac_type",
+    "mac_read",
+    "mac_set_value",
+    "mac_press",
+    "mac_wait_for"
+  ],
+  "checker": {
+    "files": [
+      {
+        "path": "$EVAL_DIR/letter.rtf",
+        "contains": "Dear Sam, the evals have started."
+      }
+    ]
+  }
+}

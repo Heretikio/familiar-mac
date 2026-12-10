@@ -1,0 +1,52 @@
+{
+  "id": "fixture-context-menu",
+  "title": "Pick from a context menu",
+  "group": "fixture",
+  "app": "Familiar Fixture",
+  "milestone": 1,
+  "surfaces": [
+    "mac"
+  ],
+  "prompt": "In Familiar Fixture, window \"Fixture Dialogs\", open the context menu of \"Context Target (right-click)\" and choose Rename Item.",
+  "tools": [
+    "mac_context",
+    "mac_find",
+    "mac_menu"
+  ],
+  "script": [
+    {
+      "tool": "mac_context",
+      "args": {
+        "app": "$app"
+      },
+      "bind": {
+        "dlg": "w:Fixture Dialogs"
+      }
+    },
+    {
+      "tool": "mac_find",
+      "args": {
+        "query": "Context Target",
+        "window": "$dlg"
+      },
+      "bind": {
+        "target": "m:Context Target"
+      }
+    },
+    {
+      "tool": "mac_menu",
+      "args": {
+        "ref": "$target",
+        "path": "Rename Item"
+      }
+    }
+  ],
+  "checker": {
+    "log": [
+      {
+        "event": "menu",
+        "control": "dialogs.context.rename"
+      }
+    ]
+  }
+}

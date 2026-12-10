@@ -1,0 +1,528 @@
+{
+ "app": {
+  "pid": 700,
+  "bundle_id": "io.heretik.familiar-mac.fixture",
+  "name": "Familiar Fixture"
+ },
+ "root": {
+  "id": 1001,
+  "role": "AXApplication",
+  "attrs": {
+   "AXTitle": "Familiar Fixture",
+   "AXFocusedWindow": {
+    "el": 1002
+   },
+   "AXFocusedUIElement": {
+    "el": 1011
+   }
+  },
+  "children": [
+   {
+    "id": 1002,
+    "role": "AXWindow",
+    "attrs": {
+     "AXTitle": "Form",
+     "AXSubrole": "AXStandardWindow",
+     "AXFrame": [
+      100,
+      100,
+      600,
+      520
+     ],
+     "AXMain": true,
+     "AXDefaultButton": {
+      "el": 1041
+     },
+     "AXCancelButton": {
+      "el": 1040
+     }
+    },
+    "actions": [
+     "AXRaise"
+    ],
+    "children": [
+     {
+      "id": 1003,
+      "role": "AXGroup",
+      "attrs": {
+       "AXFrame": [
+        110,
+        130,
+        580,
+        140
+       ]
+      },
+      "children": [
+       {
+        "id": 1010,
+        "role": "AXStaticText",
+        "attrs": {
+         "AXValue": "Name:",
+         "AXFrame": [
+          120,
+          140,
+          60,
+          20
+         ]
+        }
+       },
+       {
+        "id": 1011,
+        "role": "AXTextField",
+        "attrs": {
+         "AXTitleUIElement": {
+          "el": 1010
+         },
+         "AXValue": "",
+         "AXPlaceholderValue": "Your name",
+         "AXFocused": true,
+         "AXSelectedTextRange": [
+          0,
+          0
+         ],
+         "AXFrame": [
+          190,
+          140,
+          300,
+          22
+         ],
+         "AXIdentifier": "nameField"
+        },
+        "actions": [
+         "AXConfirm"
+        ],
+        "settable": [
+         "AXValue",
+         "AXSelectedText",
+         "AXSelectedTextRange",
+         "AXFocused"
+        ]
+       },
+       {
+        "id": 1012,
+        "role": "AXTextField",
+        "attrs": {
+         "AXSubrole": "AXSecureTextField",
+         "AXDescription": "Password",
+         "AXValue": "hunter2",
+         "AXFrame": [
+          190,
+          170,
+          300,
+          22
+         ]
+        },
+        "actions": [
+         "AXConfirm"
+        ],
+        "settable": [
+         "AXValue",
+         "AXFocused"
+        ]
+       },
+       {
+        "id": 1013,
+        "role": "AXTextField",
+        "attrs": {
+         "AXSubrole": "AXSearchField",
+         "AXPlaceholderValue": "Search",
+         "AXValue": "",
+         "AXFrame": [
+          190,
+          200,
+          300,
+          22
+         ]
+        },
+        "actions": [
+         "AXConfirm"
+        ],
+        "settable": [
+         "AXValue",
+         "AXSelectedText",
+         "AXSelectedTextRange",
+         "AXFocused"
+        ]
+       },
+       {
+        "id": 1014,
+        "role": "AXTextArea",
+        "attrs": {
+         "AXDescription": "Notes",
+         "AXValue": "Line one\nLine two",
+         "AXFrame": [
+          190,
+          230,
+          300,
+          36
+         ]
+        },
+        "settable": [
+         "AXValue",
+         "AXSelectedText",
+         "AXSelectedTextRange",
+         "AXFocused"
+        ]
+       }
+      ]
+     },
+     {
+      "id": 1020,
+      "role": "AXCheckBox",
+      "attrs": {
+       "AXTitle": "Subscribe",
+       "AXValue": 1,
+       "AXFrame": [
+        120,
+        280,
+        100,
+        18
+       ]
+      },
+      "actions": [
+       "AXPress"
+      ]
+     },
+     {
+      "id": 1021,
+      "role": "AXCheckBox",
+      "attrs": {
+       "AXSubrole": "AXSwitch",
+       "AXTitle": "Notifications",
+       "AXValue": 0,
+       "AXFrame": [
+        240,
+        280,
+        120,
+        18
+       ]
+      },
+      "actions": [
+       "AXPress"
+      ]
+     },
+     {
+      "id": 1022,
+      "role": "AXRadioGroup",
+      "attrs": {
+       "AXDescription": "Plan",
+       "AXFrame": [
+        120,
+        305,
+        300,
+        20
+       ]
+      },
+      "children": [
+       {
+        "id": 1023,
+        "role": "AXRadioButton",
+        "attrs": {
+         "AXTitle": "Free",
+         "AXValue": 1,
+         "AXFrame": [
+          120,
+          305,
+          60,
+          20
+         ]
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 1024,
+        "role": "AXRadioButton",
+        "attrs": {
+         "AXTitle": "Pro",
+         "AXValue": 0,
+         "AXFrame": [
+          190,
+          305,
+          60,
+          20
+         ]
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 1025,
+        "role": "AXRadioButton",
+        "attrs": {
+         "AXTitle": "Team",
+         "AXValue": 0,
+         "AXFrame": [
+          260,
+          305,
+          60,
+          20
+         ]
+        },
+        "actions": [
+         "AXPress"
+        ]
+       }
+      ]
+     },
+     {
+      "id": 1026,
+      "role": "AXPopUpButton",
+      "attrs": {
+       "AXTitle": "Size",
+       "AXValue": "Medium",
+       "AXFrame": [
+        120,
+        335,
+        150,
+        22
+       ]
+      },
+      "actions": [
+       "AXPress"
+      ]
+     },
+     {
+      "id": 1027,
+      "role": "AXComboBox",
+      "attrs": {
+       "AXDescription": "Color",
+       "AXValue": "Blue",
+       "AXFrame": [
+        290,
+        335,
+        150,
+        22
+       ]
+      },
+      "settable": [
+       "AXValue"
+      ]
+     },
+     {
+      "id": 1028,
+      "role": "AXSlider",
+      "attrs": {
+       "AXDescription": "Volume",
+       "AXValue": 0.5,
+       "AXFrame": [
+        120,
+        365,
+        200,
+        20
+       ]
+      },
+      "actions": [
+       "AXIncrement",
+       "AXDecrement"
+      ],
+      "settable": [
+       "AXValue"
+      ]
+     },
+     {
+      "id": 1029,
+      "role": "AXIncrementor",
+      "attrs": {
+       "AXDescription": "Copies",
+       "AXValue": 1,
+       "AXFrame": [
+        340,
+        365,
+        20,
+        24
+       ]
+      },
+      "actions": [
+       "AXIncrement",
+       "AXDecrement"
+      ]
+     },
+     {
+      "id": 1030,
+      "role": "AXDateField",
+      "attrs": {
+       "AXDescription": "Date",
+       "AXValue": "2026-12-07",
+       "AXFrame": [
+        380,
+        365,
+        120,
+        22
+       ]
+      },
+      "settable": [
+       "AXValue"
+      ]
+     },
+     {
+      "id": 1031,
+      "role": "AXTextField",
+      "attrs": {
+       "AXDescription": "Mirror",
+       "AXValue": "fixed",
+       "AXFrame": [
+        120,
+        395,
+        200,
+        22
+       ]
+      },
+      "settable": [
+       "AXValue"
+      ]
+     },
+     {
+      "id": 1032,
+      "role": "AXStaticText",
+      "attrs": {
+       "AXValue": "Status: ready",
+       "AXFrame": [
+        120,
+        425,
+        200,
+        20
+       ]
+      }
+     },
+     {
+      "id": 1033,
+      "role": "AXButton",
+      "attrs": {
+       "AXTitle": "Archive",
+       "AXEnabled": false,
+       "AXFrame": [
+        340,
+        425,
+        80,
+        24
+       ]
+      },
+      "actions": [
+       "AXPress"
+      ]
+     },
+     {
+      "id": 1034,
+      "role": "AXGroup",
+      "attrs": {
+       "AXFrame": [
+        0,
+        0,
+        0,
+        0
+       ]
+      },
+      "children": [
+       {
+        "id": 1035,
+        "role": "AXButton",
+        "attrs": {
+         "AXTitle": "Help",
+         "AXFrame": [
+          440,
+          425,
+          60,
+          24
+         ]
+        },
+        "actions": [
+         "AXPress"
+        ]
+       }
+      ]
+     },
+     {
+      "id": 1036,
+      "role": "AXButton",
+      "attrs": {
+       "AXTitle": "Way off",
+       "AXFrame": [
+        2000,
+        2000,
+        60,
+        24
+       ]
+      },
+      "actions": [
+       "AXPress"
+      ]
+     },
+     {
+      "id": 1040,
+      "role": "AXButton",
+      "attrs": {
+       "AXTitle": "Cancel",
+       "AXFrame": [
+        480,
+        580,
+        80,
+        24
+       ]
+      },
+      "actions": [
+       "AXPress"
+      ]
+     },
+     {
+      "id": 1041,
+      "role": "AXButton",
+      "attrs": {
+       "AXTitle": "OK",
+       "AXFrame": [
+        580,
+        580,
+        80,
+        24
+       ]
+      },
+      "actions": [
+       "AXPress"
+      ]
+     }
+    ]
+   },
+   {
+    "id": 1090,
+    "role": "AXMenuBar",
+    "children": [
+     {
+      "id": 1091,
+      "role": "AXMenuBarItem",
+      "attrs": {
+       "AXTitle": "Fixture"
+      },
+      "actions": [
+       "AXPress",
+       "AXCancel"
+      ],
+      "children": [
+       {
+        "id": 1092,
+        "role": "AXMenu",
+        "children": [
+         {
+          "id": 1093,
+          "role": "AXMenuItem",
+          "attrs": {
+           "AXTitle": "Quit Familiar Fixture",
+           "AXEnabled": true,
+           "AXMenuItemCmdChar": "Q",
+           "AXMenuItemCmdModifiers": 0
+          },
+          "actions": [
+           "AXPress",
+           "AXCancel"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

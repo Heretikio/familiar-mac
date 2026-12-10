@@ -1,0 +1,31 @@
+{
+  "id": "fixture-menu-path",
+  "title": "Choose a nested menu item",
+  "group": "fixture",
+  "app": "Familiar Fixture",
+  "milestone": 1,
+  "surfaces": [
+    "mac"
+  ],
+  "prompt": "In Familiar Fixture, choose the menu item Actions > Nested > Deeper > Leaf Item.",
+  "tools": [
+    "mac_menu"
+  ],
+  "script": [
+    {
+      "tool": "mac_menu",
+      "args": {
+        "app": "$app",
+        "path": "Actions > Nested > Deeper > Leaf Item"
+      }
+    }
+  ],
+  "checker": {
+    "log": [
+      {
+        "event": "menu",
+        "control": "menu.leaf"
+      }
+    ]
+  }
+}

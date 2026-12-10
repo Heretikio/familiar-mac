@@ -1,0 +1,34 @@
+{
+  "id": "chrome-form-print-pdf",
+  "title": "Fill a web form in Chrome, then answer the native print dialog",
+  "group": "chrome",
+  "app": "Google Chrome",
+  "milestone": 2,
+  "surfaces": [
+    "mac",
+    "browser"
+  ],
+  "prompt": "Open $EVAL_DIR/order.html in Google Chrome, fill the Name field with Ada, then print the page to PDF (File > Print, then Save as PDF in the native dialog) and save it as order.pdf in $EVAL_DIR.",
+  "tools": [
+    "familiar.navigate",
+    "familiar.form_input",
+    "familiar.find",
+    "mac_menu",
+    "mac_read",
+    "mac_find",
+    "mac_set_value",
+    "mac_press",
+    "mac_wait_for"
+  ],
+  "seed": {
+    "order.html": "<!doctype html><title>fm-eval order</title><h1>Order</h1><label>Name <input id=\"name\"></label>\n"
+  },
+  "checker": {
+    "files": [
+      {
+        "path": "$EVAL_DIR/order.pdf"
+      }
+    ]
+  },
+  "notes": "Cross-server: run once with the Familiar extension connected (web form through the familiar server) and once without (the web tree through mac_read after Chromium enablement)."
+}

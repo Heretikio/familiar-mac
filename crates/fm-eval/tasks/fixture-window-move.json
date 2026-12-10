@@ -1,0 +1,102 @@
+{
+  "id": "fixture-window-move",
+  "title": "Move, resize, minimize and restore a window",
+  "group": "fixture",
+  "app": "Familiar Fixture",
+  "milestone": 2,
+  "surfaces": [
+    "mac"
+  ],
+  "prompt": "In Familiar Fixture, move the window \"Fixture List\" so its top-left corner is at (600, 100), make it 600 by 700 points, minimize it, then restore it.",
+  "tools": [
+    "mac_context",
+    "mac_window"
+  ],
+  "script": [
+    {
+      "tool": "mac_context",
+      "args": {
+        "app": "$app"
+      },
+      "bind": {
+        "list": "w:Fixture List"
+      }
+    },
+    {
+      "tool": "mac_window",
+      "args": {
+        "window": "$list",
+        "action": "move",
+        "x": 600,
+        "y": 100
+      }
+    },
+    {
+      "tool": "mac_window",
+      "args": {
+        "window": "$list",
+        "action": "resize",
+        "width": 600,
+        "height": 700
+      }
+    },
+    {
+      "tool": "mac_window",
+      "args": {
+        "window": "$list",
+        "action": "minimize"
+      }
+    },
+    {
+      "tool": "mac_window",
+      "args": {
+        "window": "$list",
+        "action": "restore"
+      }
+    }
+  ],
+  "checker": {
+    "log": [
+      {
+        "event": "window",
+        "control": "list",
+        "value": {
+          "change": "moved",
+          "frame": [
+            600,
+            100,
+            520,
+            672
+          ]
+        }
+      },
+      {
+        "event": "window",
+        "control": "list",
+        "value": {
+          "change": "resized",
+          "frame": [
+            600,
+            100,
+            600,
+            700
+          ]
+        }
+      },
+      {
+        "event": "window",
+        "control": "list",
+        "value": {
+          "change": "minimized"
+        }
+      },
+      {
+        "event": "window",
+        "control": "list",
+        "value": {
+          "change": "deminiaturized"
+        }
+      }
+    ]
+  }
+}

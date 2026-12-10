@@ -1,0 +1,98 @@
+{
+  "id": "fixture-batch-form",
+  "title": "Fill the form in one batch",
+  "group": "fixture",
+  "app": "Familiar Fixture",
+  "milestone": 2,
+  "surfaces": [
+    "mac"
+  ],
+  "prompt": "In Familiar Fixture, window \"Fixture Form\": in as few calls as you can, set Name to Grace Hopper and City to Oslo, tick I agree, and press Submit.",
+  "tools": [
+    "mac_context",
+    "mac_read",
+    "mac_batch",
+    "mac_set_value",
+    "mac_press"
+  ],
+  "script": [
+    {
+      "tool": "mac_context",
+      "args": {
+        "app": "$app"
+      },
+      "bind": {
+        "form": "w:Fixture Form"
+      }
+    },
+    {
+      "tool": "mac_read",
+      "args": {
+        "window": "$form"
+      },
+      "bind": {
+        "name": "m:\"Name\"",
+        "city": "m:\"City\"",
+        "agree": "m:I agree",
+        "submit": "m:\"Submit\""
+      }
+    },
+    {
+      "tool": "mac_batch",
+      "args": {
+        "actions": [
+          {
+            "name": "mac_set_value",
+            "input": {
+              "ref": "$name",
+              "value": "Grace Hopper"
+            }
+          },
+          {
+            "name": "mac_set_value",
+            "input": {
+              "ref": "$city",
+              "value": "Oslo"
+            }
+          },
+          {
+            "name": "mac_set_value",
+            "input": {
+              "ref": "$agree",
+              "value": true
+            }
+          },
+          {
+            "name": "mac_press",
+            "input": {
+              "ref": "$submit"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "checker": {
+    "log": [
+      {
+        "event": "value",
+        "control": "form.name",
+        "value": "Grace Hopper"
+      },
+      {
+        "event": "value",
+        "control": "form.city",
+        "value": "Oslo"
+      },
+      {
+        "event": "value",
+        "control": "form.agree",
+        "value": true
+      },
+      {
+        "event": "action",
+        "control": "form.submit"
+      }
+    ]
+  }
+}

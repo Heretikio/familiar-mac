@@ -1,0 +1,22 @@
+{"app": {"pid": 900, "bundle_id": "io.example.canvas", "name": "Sketch Pad"},
+ "root": {"id": 9001, "role": "AXApplication", "attrs": {"AXTitle": "Sketch Pad"},
+  "children": [
+   {"id": 9002, "role": "AXWindow",
+    "attrs": {"AXTitle": "Canvas", "AXFrame": [100, 50, 900, 700], "AXMain": true, "AXFocused": true},
+    "actions": ["AXRaise"],
+    "children": [
+     {"id": 9003, "role": "AXButton", "attrs": {"AXTitle": "Save", "AXFrame": [120, 60, 80, 24], "AXEnabled": true},
+      "actions": ["AXPress", "AXShowMenu"]},
+     {"id": 9004, "role": "AXButton", "attrs": {"AXTitle": "Clear", "AXFrame": [210, 60, 80, 24], "AXEnabled": true},
+      "actions": ["AXPress"]},
+     {"id": 9005, "role": "AXStaticText", "attrs": {"AXValue": "Clicks: 0", "AXFrame": [700, 60, 120, 20]}},
+     {"id": 9006, "role": "AXGroup", "attrs": {"AXIdentifier": "canvas", "AXFrame": [100, 100, 900, 650]}}
+    ]},
+   {"id": 9010, "role": "AXWindow",
+    "attrs": {"AXTitle": "Poster", "AXFrame": [1100, 0, 1800, 1100]},
+    "actions": ["AXRaise"],
+    "children": [
+     {"id": 9011, "role": "AXButton", "attrs": {"AXTitle": "Print", "AXFrame": [1120, 20, 80, 24], "AXEnabled": true},
+      "actions": ["AXPress"]}
+    ]}
+  ]}}

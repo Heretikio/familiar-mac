@@ -1,0 +1,523 @@
+{
+ "app": {
+  "pid": 812,
+  "bundle_id": "com.apple.TextEdit",
+  "name": "TextEdit"
+ },
+ "root": {
+  "id": 1,
+  "role": "AXApplication",
+  "attrs": {
+   "AXTitle": "TextEdit",
+   "AXFocusedWindow": {
+    "el": 2
+   },
+   "AXFocusedUIElement": {
+    "el": 7
+   }
+  },
+  "children": [
+   {
+    "id": 2,
+    "role": "AXWindow",
+    "attrs": {
+     "AXTitle": "Untitled 2",
+     "AXSubrole": "AXStandardWindow",
+     "AXFrame": [
+      612,
+      140,
+      900,
+      700
+     ],
+     "AXMain": true,
+     "AXFocused": true
+    },
+    "actions": [
+     "AXRaise"
+    ],
+    "settable": [
+     "AXPosition",
+     "AXSize"
+    ],
+    "children": [
+     {
+      "id": 30,
+      "role": "AXButton",
+      "attrs": {
+       "AXSubrole": "AXCloseButton",
+       "AXFrame": [
+        620,
+        146,
+        14,
+        16
+       ]
+      },
+      "actions": [
+       "AXPress"
+      ]
+     },
+     {
+      "id": 31,
+      "role": "AXButton",
+      "attrs": {
+       "AXSubrole": "AXMinimizeButton",
+       "AXFrame": [
+        640,
+        146,
+        14,
+        16
+       ]
+      },
+      "actions": [
+       "AXPress"
+      ]
+     },
+     {
+      "id": 3,
+      "role": "AXToolbar",
+      "attrs": {
+       "AXFrame": [
+        612,
+        168,
+        900,
+        32
+       ]
+      },
+      "children": [
+       {
+        "id": 4,
+        "role": "AXButton",
+        "attrs": {
+         "AXDescription": "Bold",
+         "AXFrame": [
+          620,
+          172,
+          24,
+          24
+         ],
+         "AXEnabled": true
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 5,
+        "role": "AXPopUpButton",
+        "attrs": {
+         "AXTitle": "Font",
+         "AXValue": "Helvetica",
+         "AXFrame": [
+          650,
+          172,
+          120,
+          24
+         ],
+         "AXEnabled": true
+        },
+        "actions": [
+         "AXPress",
+         "AXShowMenu"
+        ]
+       }
+      ]
+     },
+     {
+      "id": 6,
+      "role": "AXScrollArea",
+      "attrs": {
+       "AXFrame": [
+        612,
+        200,
+        900,
+        640
+       ]
+      },
+      "children": [
+       {
+        "id": 7,
+        "role": "AXTextArea",
+        "attrs": {
+         "AXValue": "Dear Sam, thanks for the letter and the photos from the coast. Dear Sam, thanks for the letter and the photos from the coast. Dear Sam, thanks for the letter and the photos from the coast. Dear Sam, thanks for the letter and the photos from the coast. Dear Sam, thanks for the letter and the photos from the coast. Dear Sam, thanks for the letter and the photos from the coast. Dear Sam, thanks for the letter and the photos from the coast. Dear Sam, thanks for the letter and the photos from the coast. Dear Sam, thanks for the letter and the photos from the coast. Dear Sam, thanks for the letter and the photos from the coast. Dear Sam, thanks for the letter and the photos from the coast. Dear Sam, thanks for the letter and the photos from the coast. Dear Sam, thanks for the letter and the photos from the coast. Dear Sam, thanks for the letter and the photos from the coast. Dear Sam, thanks for the letter and the photos from the coast. Dear Sam, thanks for the letter and the photos from the coast. Dear Sam, thanks for the letter and the photos from the coast. Dear Sam, thanks for the letter and the photos from the coast. Dear Sam, thanks for the letter and the photos from the coast. Dear Sa",
+         "AXFocused": true,
+         "AXSelectedTextRange": [
+          0,
+          0
+         ],
+         "AXSelectedText": "",
+         "AXNumberOfCharacters": 1204,
+         "AXFrame": [
+          612,
+          200,
+          885,
+          640
+         ]
+        },
+        "actions": [
+         "AXShowMenu"
+        ],
+        "settable": [
+         "AXValue",
+         "AXSelectedText",
+         "AXSelectedTextRange",
+         "AXFocused"
+        ]
+       },
+       {
+        "id": 8,
+        "role": "AXScrollBar",
+        "attrs": {
+         "AXFrame": [
+          1497,
+          200,
+          15,
+          640
+         ],
+         "AXValue": 0
+        }
+       }
+      ]
+     },
+     {
+      "id": 9,
+      "role": "AXSheet",
+      "attrs": {
+       "AXDescription": "Save As",
+       "AXFrame": [
+        700,
+        162,
+        500,
+        300
+       ],
+       "AXDefaultButton": {
+        "el": 13
+       },
+       "AXCancelButton": {
+        "el": 14
+       }
+      },
+      "children": [
+       {
+        "id": 15,
+        "role": "AXStaticText",
+        "attrs": {
+         "AXValue": "Save As:",
+         "AXFrame": [
+          720,
+          190,
+          70,
+          22
+         ]
+        }
+       },
+       {
+        "id": 10,
+        "role": "AXTextField",
+        "attrs": {
+         "AXDescription": "Save As:",
+         "AXValue": "Untitled 2",
+         "AXFrame": [
+          800,
+          190,
+          300,
+          22
+         ],
+         "AXSelectedTextRange": [
+          0,
+          10
+         ]
+        },
+        "actions": [
+         "AXConfirm"
+        ],
+        "settable": [
+         "AXValue",
+         "AXSelectedText",
+         "AXSelectedTextRange",
+         "AXFocused"
+        ]
+       },
+       {
+        "id": 16,
+        "role": "AXPopUpButton",
+        "attrs": {
+         "AXDescription": "Where",
+         "AXValue": "Documents",
+         "AXFrame": [
+          800,
+          230,
+          300,
+          22
+         ]
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 12,
+        "role": "AXCheckBox",
+        "attrs": {
+         "AXTitle": "Hide extension",
+         "AXValue": 0,
+         "AXFrame": [
+          720,
+          380,
+          140,
+          18
+         ]
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 14,
+        "role": "AXButton",
+        "attrs": {
+         "AXTitle": "Cancel",
+         "AXFrame": [
+          1010,
+          420,
+          80,
+          24
+         ]
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 13,
+        "role": "AXButton",
+        "attrs": {
+         "AXTitle": "Save",
+         "AXFrame": [
+          1100,
+          420,
+          80,
+          24
+         ]
+        },
+        "actions": [
+         "AXPress"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 20,
+    "role": "AXMenuBar",
+    "children": [
+     {
+      "id": 40,
+      "role": "AXMenuBarItem",
+      "attrs": {
+       "AXTitle": "TextEdit"
+      },
+      "actions": [
+       "AXPress",
+       "AXCancel"
+      ],
+      "children": [
+       {
+        "id": 41,
+        "role": "AXMenu",
+        "children": [
+         {
+          "id": 42,
+          "role": "AXMenuItem",
+          "attrs": {
+           "AXTitle": "About TextEdit",
+           "AXEnabled": true
+          },
+          "actions": [
+           "AXPress",
+           "AXCancel"
+          ]
+         },
+         {
+          "id": 43,
+          "role": "AXMenuItem",
+          "attrs": {
+           "AXTitle": "Quit TextEdit",
+           "AXEnabled": true,
+           "AXMenuItemCmdChar": "Q",
+           "AXMenuItemCmdModifiers": 0
+          },
+          "actions": [
+           "AXPress",
+           "AXCancel"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": 21,
+      "role": "AXMenuBarItem",
+      "attrs": {
+       "AXTitle": "File"
+      },
+      "actions": [
+       "AXPress",
+       "AXCancel"
+      ],
+      "children": [
+       {
+        "id": 22,
+        "role": "AXMenu",
+        "children": [
+         {
+          "id": 23,
+          "role": "AXMenuItem",
+          "attrs": {
+           "AXTitle": "Save…",
+           "AXEnabled": true,
+           "AXMenuItemCmdChar": "S",
+           "AXMenuItemCmdModifiers": 0
+          },
+          "actions": [
+           "AXPress",
+           "AXCancel"
+          ]
+         },
+         {
+          "id": 25,
+          "role": "AXMenuItem",
+          "attrs": {
+           "AXTitle": "Duplicate",
+           "AXEnabled": true,
+           "AXMenuItemCmdChar": "S",
+           "AXMenuItemCmdModifiers": 1
+          },
+          "actions": [
+           "AXPress",
+           "AXCancel"
+          ]
+         },
+         {
+          "id": 26,
+          "role": "AXMenuItem",
+          "attrs": {
+           "AXTitle": "",
+           "AXEnabled": false
+          }
+         },
+         {
+          "id": 24,
+          "role": "AXMenuItem",
+          "attrs": {
+           "AXTitle": "Revert To",
+           "AXEnabled": false
+          },
+          "actions": [
+           "AXPress",
+           "AXCancel"
+          ]
+         },
+         {
+          "id": 27,
+          "role": "AXMenuItem",
+          "attrs": {
+           "AXTitle": "Export as PDF…",
+           "AXEnabled": true
+          },
+          "actions": [
+           "AXPress",
+           "AXCancel"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": 50,
+      "role": "AXMenuBarItem",
+      "attrs": {
+       "AXTitle": "Format"
+      },
+      "actions": [
+       "AXPress",
+       "AXCancel"
+      ],
+      "children": [
+       {
+        "id": 51,
+        "role": "AXMenu",
+        "children": [
+         {
+          "id": 52,
+          "role": "AXMenuItem",
+          "attrs": {
+           "AXTitle": "Font",
+           "AXEnabled": true
+          },
+          "actions": [
+           "AXPress",
+           "AXCancel"
+          ],
+          "children": [
+           {
+            "id": 53,
+            "role": "AXMenu",
+            "children": [
+             {
+              "id": 54,
+              "role": "AXMenuItem",
+              "attrs": {
+               "AXTitle": "Bold",
+               "AXEnabled": true,
+               "AXMenuItemCmdChar": "B",
+               "AXMenuItemCmdModifiers": 0
+              },
+              "actions": [
+               "AXPress",
+               "AXCancel"
+              ]
+             },
+             {
+              "id": 55,
+              "role": "AXMenuItem",
+              "attrs": {
+               "AXTitle": "Show Fonts",
+               "AXEnabled": true,
+               "AXMenuItemCmdChar": "T",
+               "AXMenuItemCmdModifiers": 0
+              },
+              "actions": [
+               "AXPress",
+               "AXCancel"
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": 56,
+          "role": "AXMenuItem",
+          "attrs": {
+           "AXTitle": "Make Plain Text",
+           "AXEnabled": true,
+           "AXMenuItemCmdChar": "T",
+           "AXMenuItemCmdModifiers": 1
+          },
+          "actions": [
+           "AXPress",
+           "AXCancel"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

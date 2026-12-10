@@ -1,0 +1,99 @@
+{
+ "app": {
+  "pid": 600,
+  "bundle_id": "com.example.chatter",
+  "name": "Chatter"
+ },
+ "root": {
+  "id": 4001,
+  "role": "AXApplication",
+  "attrs": {
+   "AXTitle": "Chatter",
+   "AXFocusedWindow": {
+    "el": 4002
+   }
+  },
+  "children": [
+   {
+    "id": 4002,
+    "role": "AXWindow",
+    "attrs": {
+     "AXTitle": "Chatter",
+     "AXSubrole": "AXStandardWindow",
+     "AXFrame": [
+      0,
+      25,
+      1200,
+      800
+     ],
+     "AXMain": true
+    },
+    "actions": [
+     "AXRaise"
+    ],
+    "children": [
+     {
+      "id": 4003,
+      "role": "AXGroup",
+      "attrs": {
+       "AXFrame": [
+        0,
+        25,
+        1200,
+        800
+       ]
+      },
+      "children": [
+       {
+        "id": 4004,
+        "role": "AXGroup",
+        "attrs": {
+         "AXFrame": [
+          0,
+          25,
+          1200,
+          800
+         ]
+        },
+        "children": [
+         {
+          "id": 4005,
+          "role": "AXWebArea",
+          "attrs": {
+           "AXFrame": [
+            0,
+            25,
+            1200,
+            800
+           ]
+          },
+          "children": [
+           {
+            "id": 4006,
+            "role": "AXTextArea",
+            "attrs": {
+             "AXDescription": "Message",
+             "AXValue": null,
+             "AXFrame": [
+              20,
+              760,
+              1000,
+              40
+             ]
+            },
+            "settable": [
+             "AXValue",
+             "AXSelectedText"
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

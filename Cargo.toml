@@ -1,0 +1,69 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/fm-proto",
+    "crates/fm-ax-api",
+    "crates/fm-sec",
+    "crates/fm-mcp",
+    "crates/fm-install",
+    "crates/fm-helper",
+    "crates/fm-engine",
+    "crates/fm-ax-live",
+    "crates/fm-core",
+    "crates/fm-app",
+    "crates/fm-atspi-live",
+    "crates/fm-linux",
+    "crates/fm-fixture",
+    "crates/fm-livetest",
+    "crates/fm-eval",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+publish = false
+
+# Every version is pinned exactly (DESIGN 19.1). Packages do not change this
+# table; a needed change goes to the integrator (DESIGN 20).
+[workspace.dependencies]
+objc2 = "=0.6.5"
+objc2-foundation = "=0.3.2"
+objc2-app-kit = "=0.3.2"
+objc2-application-services = "=0.3.2"
+objc2-core-foundation = "=0.3.2"
+objc2-core-graphics = "=0.3.2"
+objc2-web-kit = "=0.3.2"
+objc2-security = "=0.3.2"
+objc2-screen-capture-kit = "=0.3.2"
+block2 = "=0.6.2"
+dispatch2 = "=0.3.1"
+libc = "=0.2.191"
+serde = { version = "=1.0.229", features = ["derive"] }
+serde_json = "=1.0.157"
+
+# Linux only (LINUX-VIABILITY 4.5, DECISIONS 26). Pure Rust, no C library, so
+# the Linux binaries cross-build on the Mac as static musl binaries. zbus stays
+# on 5.x: atspi 0.30 is built on zbus 5, and zbus 6 dropped the blocking API
+# that fits the design's "no async runtime" rule (it runs one small internal
+# executor thread). Used only under cfg(target_os = "linux") tables.
+zbus = "=5.19.0"
+atspi = "=0.30.0"
+
+fm-proto = { path = "crates/fm-proto" }
+fm-ax-api = { path = "crates/fm-ax-api" }
+fm-sec = { path = "crates/fm-sec" }
+fm-mcp = { path = "crates/fm-mcp" }
+fm-install = { path = "crates/fm-install" }
+fm-engine = { path = "crates/fm-engine" }
+fm-ax-live = { path = "crates/fm-ax-live" }
+fm-core = { path = "crates/fm-core" }
+fm-atspi-live = { path = "crates/fm-atspi-live" }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+# Undefined symbols stay visible for the nm lint (scripts/lint.sh).
+strip = "debuginfo"
+# Panics are caught at thread edges and become internal errors (DESIGN 19.2).
+panic = "unwind"

@@ -1,0 +1,17 @@
+window "Projects" [w6501] app=Ledger
+ outline "Projects" [m1]
+  columns: "Name" | "Modified"
+  row 1 [m2] expanded: "Work" | "Today"
+   row 2 [m3] collapsed: "Familiar" | "Today"
+   row 3 [m4] expanded: "Heretik" | "Yesterday"
+    row 4 [m5] selected: "notes.txt" | "3 Dec"
+  row 5 [m6] collapsed: "Home" | "1 Dec"
+ list "Recents" [m7]
+  row 1 [m8]: "Letter.rtf" | "Today"
+  row 2 [m9]: "Budget.numbers" | "Today"
+  row 3 [m10]: "Draft" | "Monday"
+  row 4 [m11]: "Draft" | "Monday"
+  row 5 [m12]: "Draft" | "Monday"
+  row 6 [m13]: "Draft" | "Monday"
+  row 7 [m14]: "Photos" | "Sunday"
+Window frame: (900, 100) 600x600 points. 15 of 55 elements shown (filter auto).

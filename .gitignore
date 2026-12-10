@@ -1,0 +1,5 @@
+target/
+build/
+*.app
+.DS_Store
+node_modules/

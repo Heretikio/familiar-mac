@@ -1,0 +1,11 @@
+window "General" [w5001] app="System Settings" focused
+ outline "Sidebar" [m1]
+  row 1 [m2] selected: "General"
+  row 2 [m3]: "Appearance"
+  row 3 [m4]: "Privacy & Security"
+  row 4 [m5]: "Desktop & Dock"
+ heading "Privacy"
+ button "Accessibility" [m6]
+ button "Full Disk Access" [m7]
+ switch "Allow applications from the App Store" [m8] checked=true
+Window frame: (200, 100) 700x500 points. 10 of 21 elements shown (filter auto).

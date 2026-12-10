@@ -1,0 +1,29 @@
+[package]
+name = "fm-ax-live"
+description = "Familiar for Mac: the live AX backend and platform on objc2"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+fm-proto.workspace = true
+fm-ax-api.workspace = true
+libc.workspace = true
+
+# macOS only (LINUX-VIABILITY 4.5): the objc2 crates do not build elsewhere.
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2.workspace = true
+objc2-foundation.workspace = true
+objc2-app-kit.workspace = true
+objc2-application-services.workspace = true
+objc2-core-foundation.workspace = true
+objc2-core-graphics.workspace = true
+objc2-screen-capture-kit.workspace = true
+block2.workspace = true
+
+# Reads the frontmost app, the cursor and the window list for fm-livetest,
+# which may only use subprocesses (DESIGN 19.3). No AX calls, no permission.
+[[bin]]
+name = "fm-ax-probe"
+path = "src/bin/fm-ax-probe.rs"

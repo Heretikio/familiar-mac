@@ -1,0 +1,12 @@
+window "Untitled 2" [w4821] app=TextEdit focused
+ toolbar
+  button "Bold" [m1]
+  pop up button "Font" [m2] value="Helvetica"
+ text area [m3] focused value="Dear Sam, thanks for the letter and the photos from the coast. Dear Sam, thanks...(1,204 chars)"
+ sheet "Save As" [m4]
+  text field "Save As:" [m5] value="Untitled 2"
+  pop up button "Where" [m6] value="Documents"
+  checkbox "Hide extension" [m7] checked=false
+  button "Cancel" [m8]
+  button "Save" [m9] default
+Window frame: (612, 140) 900x700 points. 11 of 16 elements shown (filter auto). Sheet open: actions outside the sheet are blocked.

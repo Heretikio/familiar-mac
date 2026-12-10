@@ -1,0 +1,20 @@
+# Familiar for Linux: the socket agents' helpers connect to. Written to
+# ~/.config/systemd/user/ by `familiar-desktop setup` (LINUX-VIABILITY 4.8).
+# systemd starts familiar-desktop.service on the first connection.
+#
+# No [Install] section on purpose: the unit is never enabled. Setup starts it,
+# and after a login the helper starts it on the first call
+# (`systemctl --user start familiar-desktop.socket`).
+
+[Unit]
+Description=Familiar for Linux: the agent socket (starts the daemon on the first connection)
+PartOf=graphical-session.target
+
+[Socket]
+# $XDG_RUNTIME_DIR/familiar/desktop.sock (fm_proto::paths). Only this user
+# can reach it: the folder is 0700 and the socket 0600.
+ListenStream=%t/familiar/desktop.sock
+DirectoryMode=0700
+SocketMode=0600
+Accept=no
+RemoveOnStop=yes

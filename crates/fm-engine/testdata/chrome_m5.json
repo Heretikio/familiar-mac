@@ -1,0 +1,735 @@
+{
+ "app": {
+  "pid": 640,
+  "bundle_id": "com.google.Chrome",
+  "name": "Google Chrome"
+ },
+ "root": {
+  "id": 64001,
+  "role": "AXApplication",
+  "attrs": {
+   "AXTitle": "Google Chrome",
+   "AXFocusedWindow": {
+    "el": 64100
+   },
+   "AXFocusedUIElement": {
+    "el": 64122
+   }
+  },
+  "settable": [
+   "AXManualAccessibility",
+   "AXEnhancedUserInterface"
+  ],
+  "children": [
+   {
+    "id": 64100,
+    "role": "AXWindow",
+    "attrs": {
+     "AXTitle": "Inbox - Google Chrome",
+     "AXSubrole": "AXStandardWindow",
+     "AXFrame": [
+      100,
+      60,
+      1100,
+      760
+     ],
+     "AXMain": true
+    },
+    "actions": [
+     "AXRaise"
+    ],
+    "children": [
+     {
+      "id": 64101,
+      "role": "AXTabGroup",
+      "attrs": {
+       "AXFrame": [
+        100,
+        60,
+        1100,
+        34
+       ]
+      },
+      "children": [
+       {
+        "id": 64102,
+        "role": "AXButton",
+        "attrs": {
+         "AXDescription": "Familiar: pi",
+         "AXFrame": [
+          110,
+          62,
+          120,
+          30
+         ]
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 64103,
+        "role": "AXRadioButton",
+        "attrs": {
+         "AXTitle": "Inbox",
+         "AXFrame": [
+          240,
+          62,
+          190,
+          30
+         ],
+         "AXValue": 1
+        },
+        "actions": [
+         "AXPress"
+        ]
+       }
+      ]
+     },
+     {
+      "id": 64104,
+      "role": "AXToolbar",
+      "attrs": {
+       "AXFrame": [
+        100,
+        96,
+        1100,
+        40
+       ]
+      },
+      "children": [
+       {
+        "id": 64105,
+        "role": "AXButton",
+        "attrs": {
+         "AXDescription": "Back",
+         "AXFrame": [
+          110,
+          100,
+          28,
+          28
+         ]
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 64106,
+        "role": "AXTextField",
+        "attrs": {
+         "AXDescription": "Address and search bar",
+         "AXValue": "https://mail.example/inbox",
+         "AXFrame": [
+          160,
+          100,
+          600,
+          28
+         ]
+        },
+        "actions": [
+         "AXConfirm"
+        ],
+        "settable": [
+         "AXValue",
+         "AXFocused"
+        ]
+       }
+      ]
+     },
+     {
+      "id": 64109,
+      "role": "AXGroup",
+      "attrs": {
+       "AXFrame": [
+        100,
+        140,
+        1100,
+        680
+       ]
+      },
+      "children": [
+       {
+        "id": 64110,
+        "role": "AXWebArea",
+        "attrs": {
+         "AXTitle": "Inbox",
+         "AXURL": {
+          "url": "https://mail.example/inbox"
+         },
+         "AXFrame": [
+          100,
+          140,
+          1100,
+          680
+         ]
+        },
+        "children": [
+         {
+          "id": 64120,
+          "role": "AXLink",
+          "attrs": {
+           "AXFrame": [
+            150,
+            180,
+            80,
+            20
+           ],
+           "AXURL": {
+            "url": "https://mail.example/inbox?p=2"
+           }
+          },
+          "actions": [
+           "AXPress"
+          ],
+          "children": [
+           {
+            "id": 64121,
+            "role": "AXStaticText",
+            "attrs": {
+             "AXValue": "Next",
+             "AXFrame": [
+              152,
+              182,
+              40,
+              16
+             ]
+            }
+           }
+          ]
+         },
+         {
+          "id": 64122,
+          "role": "AXTextField",
+          "attrs": {
+           "AXDescription": "Search mail",
+           "AXValue": "",
+           "AXFrame": [
+            300,
+            160,
+            300,
+            24
+           ],
+           "AXFocused": true
+          },
+          "actions": [
+           "AXConfirm"
+          ],
+          "settable": [
+           "AXValue",
+           "AXFocused",
+           "AXSelectedText",
+           "AXSelectedTextRange"
+          ]
+         },
+         {
+          "id": 64123,
+          "role": "AXStaticText",
+          "attrs": {
+           "AXValue": "Plain words",
+           "AXFrame": [
+            150,
+            440,
+            200,
+            20
+           ]
+          }
+         },
+         {
+          "id": 64124,
+          "role": "AXButton",
+          "attrs": {
+           "AXTitle": "More",
+           "AXFrame": [
+            700,
+            180,
+            60,
+            24
+           ]
+          },
+          "actions": [
+           "AXPress",
+           "AXShowMenu"
+          ]
+         },
+         {
+          "id": 64125,
+          "role": "AXTextField",
+          "attrs": {
+           "AXSubrole": "AXSecureTextField",
+           "AXDescription": "Password",
+           "AXFrame": [
+            300,
+            240,
+            300,
+            24
+           ]
+          },
+          "actions": [
+           "AXConfirm"
+          ],
+          "settable": [
+           "AXValue",
+           "AXFocused"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 64200,
+    "role": "AXWindow",
+    "attrs": {
+     "AXTitle": "Inbox - Google Chrome",
+     "AXSubrole": "AXStandardWindow",
+     "AXFrame": [
+      100,
+      60,
+      1100,
+      760
+     ],
+     "AXMain": false
+    },
+    "actions": [
+     "AXRaise"
+    ],
+    "children": [
+     {
+      "id": 64201,
+      "role": "AXTabGroup",
+      "attrs": {
+       "AXFrame": [
+        100,
+        60,
+        1100,
+        34
+       ]
+      },
+      "children": [
+       {
+        "id": 64202,
+        "role": "AXButton",
+        "attrs": {
+         "AXDescription": "Familiar: pi",
+         "AXFrame": [
+          110,
+          62,
+          120,
+          30
+         ]
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 64203,
+        "role": "AXRadioButton",
+        "attrs": {
+         "AXTitle": "Inbox",
+         "AXFrame": [
+          240,
+          62,
+          190,
+          30
+         ],
+         "AXValue": 1
+        },
+        "actions": [
+         "AXPress"
+        ]
+       }
+      ]
+     },
+     {
+      "id": 64204,
+      "role": "AXToolbar",
+      "attrs": {
+       "AXFrame": [
+        100,
+        96,
+        1100,
+        40
+       ]
+      },
+      "children": [
+       {
+        "id": 64205,
+        "role": "AXButton",
+        "attrs": {
+         "AXDescription": "Back",
+         "AXFrame": [
+          110,
+          100,
+          28,
+          28
+         ]
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 64206,
+        "role": "AXTextField",
+        "attrs": {
+         "AXDescription": "Address and search bar",
+         "AXValue": "https://other.example/",
+         "AXFrame": [
+          160,
+          100,
+          600,
+          28
+         ]
+        },
+        "actions": [
+         "AXConfirm"
+        ],
+        "settable": [
+         "AXValue",
+         "AXFocused"
+        ]
+       }
+      ]
+     },
+     {
+      "id": 64209,
+      "role": "AXGroup",
+      "attrs": {
+       "AXFrame": [
+        100,
+        140,
+        1100,
+        680
+       ]
+      },
+      "children": [
+       {
+        "id": 64210,
+        "role": "AXWebArea",
+        "attrs": {
+         "AXTitle": "Inbox",
+         "AXURL": {
+          "url": "https://other.example/"
+         },
+         "AXFrame": [
+          100,
+          140,
+          1100,
+          680
+         ]
+        },
+        "children": [
+         {
+          "id": 64220,
+          "role": "AXStaticText",
+          "attrs": {
+           "AXValue": "Other inbox",
+           "AXFrame": [
+            150,
+            200,
+            100,
+            20
+           ]
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 64300,
+    "role": "AXWindow",
+    "attrs": {
+     "AXTitle": "News - Google Chrome",
+     "AXSubrole": "AXStandardWindow",
+     "AXFrame": [
+      1300,
+      100,
+      800,
+      600
+     ],
+     "AXMain": false
+    },
+    "actions": [
+     "AXRaise"
+    ],
+    "children": [
+     {
+      "id": 64301,
+      "role": "AXTabGroup",
+      "attrs": {
+       "AXFrame": [
+        1300,
+        100,
+        800,
+        34
+       ]
+      },
+      "children": [
+       {
+        "id": 64302,
+        "role": "AXButton",
+        "attrs": {
+         "AXDescription": "Familiar: pi",
+         "AXFrame": [
+          1310,
+          102,
+          120,
+          30
+         ]
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 64303,
+        "role": "AXRadioButton",
+        "attrs": {
+         "AXTitle": "News",
+         "AXFrame": [
+          1440,
+          102,
+          190,
+          30
+         ],
+         "AXValue": 1
+        },
+        "actions": [
+         "AXPress"
+        ]
+       }
+      ]
+     },
+     {
+      "id": 64304,
+      "role": "AXToolbar",
+      "attrs": {
+       "AXFrame": [
+        1300,
+        136,
+        800,
+        40
+       ]
+      },
+      "children": [
+       {
+        "id": 64305,
+        "role": "AXButton",
+        "attrs": {
+         "AXDescription": "Back",
+         "AXFrame": [
+          1310,
+          140,
+          28,
+          28
+         ]
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 64306,
+        "role": "AXTextField",
+        "attrs": {
+         "AXDescription": "Address and search bar",
+         "AXValue": "https://news.example/",
+         "AXFrame": [
+          1360,
+          140,
+          600,
+          28
+         ]
+        },
+        "actions": [
+         "AXConfirm"
+        ],
+        "settable": [
+         "AXValue",
+         "AXFocused"
+        ]
+       }
+      ]
+     },
+     {
+      "id": 64309,
+      "role": "AXGroup",
+      "attrs": {
+       "AXFrame": [
+        1300,
+        180,
+        800,
+        520
+       ]
+      },
+      "children": [
+       {
+        "id": 64310,
+        "role": "AXWebArea",
+        "attrs": {
+         "AXTitle": "News",
+         "AXURL": {
+          "url": "https://news.example/"
+         },
+         "AXFrame": [
+          1300,
+          180,
+          800,
+          520
+         ]
+        },
+        "children": [
+         {
+          "id": 64320,
+          "role": "AXStaticText",
+          "attrs": {
+           "AXValue": "Headlines",
+           "AXFrame": [
+            1350,
+            240,
+            100,
+            20
+           ]
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 64400,
+    "role": "AXWindow",
+    "attrs": {
+     "AXTitle": "Sign in",
+     "AXSubrole": "AXDialog",
+     "AXFrame": [
+      400,
+      200,
+      400,
+      240
+     ]
+    },
+    "children": [
+     {
+      "id": 64401,
+      "role": "AXTextField",
+      "attrs": {
+       "AXDescription": "Username",
+       "AXFrame": [
+        420,
+        260,
+        360,
+        24
+       ]
+      },
+      "settable": [
+       "AXValue"
+      ]
+     },
+     {
+      "id": 64402,
+      "role": "AXButton",
+      "attrs": {
+       "AXTitle": "Sign in",
+       "AXFrame": [
+        700,
+        400,
+        80,
+        24
+       ]
+      },
+      "actions": [
+       "AXPress"
+      ]
+     }
+    ]
+   },
+   {
+    "id": 64500,
+    "role": "AXWindow",
+    "attrs": {
+     "AXTitle": "Familiar: permission needed",
+     "AXSubrole": "AXDialog",
+     "AXFrame": [
+      500,
+      250,
+      420,
+      300
+     ]
+    },
+    "children": [
+     {
+      "id": 64501,
+      "role": "AXButton",
+      "attrs": {
+       "AXTitle": "Allow",
+       "AXFrame": [
+        800,
+        500,
+        80,
+        24
+       ]
+      },
+      "actions": [
+       "AXPress"
+      ]
+     }
+    ]
+   },
+   {
+    "id": 64600,
+    "role": "AXWindow",
+    "attrs": {
+     "AXTitle": "Extension popup",
+     "AXSubrole": "AXDialog",
+     "AXFrame": [
+      600,
+      120,
+      300,
+      400
+     ]
+    },
+    "children": [
+     {
+      "id": 64601,
+      "role": "AXWebArea",
+      "attrs": {
+       "AXURL": {
+        "url": "chrome-extension://abcdef/popup.html"
+       },
+       "AXFrame": [
+        600,
+        120,
+        300,
+        400
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": 64700,
+    "role": "AXWindow",
+    "attrs": {
+     "AXTitle": "Downloads",
+     "AXSubrole": "AXDialog",
+     "AXFrame": [
+      2400,
+      100,
+      300,
+      200
+     ]
+    }
+   }
+  ]
+ }
+}

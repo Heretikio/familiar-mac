@@ -1,0 +1,1369 @@
+{
+  "app": {
+    "pid": 1400858,
+    "bundle_id": "io.heretik.FamiliarFixture",
+    "name": "Familiar Fixture"
+  },
+  "root": {
+    "id": 1,
+    "role": "AXApplication",
+    "attrs": {
+      "AXDescription": "Familiar Fixture",
+      "AXEnabled": true,
+      "AXIdentifier": "io.heretik.FamiliarFixture",
+      "AXRoleDescription": "application",
+      "AXTitle": "Familiar Fixture"
+    },
+    "children": [
+      {
+        "id": 2,
+        "role": "AXWindow",
+        "attrs": {
+          "AXDescription": "Close the window",
+          "AXEnabled": true,
+          "AXFocused": false,
+          "AXFrame": [
+            0.0,
+            0.0,
+            520.0,
+            680.0
+          ],
+          "AXMinimized": false,
+          "AXModal": false,
+          "AXRoleDescription": "filler",
+          "AXSubrole": "AXStandardWindow",
+          "AXTitle": "Fixture Form"
+        },
+        "children": [
+          {
+            "id": 3,
+            "role": "AXGroup",
+            "attrs": {
+              "AXEnabled": true,
+              "AXFocused": false,
+              "AXFrame": [
+                16.0,
+                52.0,
+                488.0,
+                612.0
+              ],
+              "AXRoleDescription": "panel"
+            },
+            "children": [
+              {
+                "id": 4,
+                "role": "AXGroup",
+                "attrs": {
+                  "AXEnabled": true,
+                  "AXFocused": false,
+                  "AXFrame": [
+                    16.0,
+                    52.0,
+                    488.0,
+                    152.0
+                  ],
+                  "AXRoleDescription": "panel"
+                },
+                "children": [
+                  {
+                    "id": 5,
+                    "role": "AXStaticText",
+                    "attrs": {
+                      "AXEnabled": true,
+                      "AXFocused": false,
+                      "AXFrame": [
+                        16.0,
+                        52.0,
+                        68.0,
+                        34.0
+                      ],
+                      "AXNumberOfCharacters": 4,
+                      "AXRoleDescription": "label",
+                      "AXValue": "Name"
+                    },
+                    "settable": [
+                      "AXFocused"
+                    ]
+                  },
+                  {
+                    "id": 6,
+                    "role": "AXTextField",
+                    "attrs": {
+                      "AXEnabled": true,
+                      "AXFocused": false,
+                      "AXFrame": [
+                        96.0,
+                        52.0,
+                        408.0,
+                        34.0
+                      ],
+                      "AXNumberOfCharacters": 0,
+                      "AXRoleDescription": "text",
+                      "AXTitle": "Name",
+                      "AXValue": ""
+                    },
+                    "actions": [
+                      "AXConfirm"
+                    ],
+                    "settable": [
+                      "AXValue",
+                      "AXSelectedText",
+                      "AXFocused"
+                    ]
+                  },
+                  {
+                    "id": 7,
+                    "role": "AXStaticText",
+                    "attrs": {
+                      "AXEnabled": true,
+                      "AXFocused": false,
+                      "AXFrame": [
+                        16.0,
+                        94.0,
+                        68.0,
+                        34.0
+                      ],
+                      "AXNumberOfCharacters": 8,
+                      "AXRoleDescription": "label",
+                      "AXValue": "Password"
+                    },
+                    "settable": [
+                      "AXFocused"
+                    ]
+                  },
+                  {
+                    "id": 8,
+                    "role": "AXTextField",
+                    "attrs": {
+                      "AXEnabled": true,
+                      "AXFocused": false,
+                      "AXFrame": [
+                        96.0,
+                        94.0,
+                        408.0,
+                        34.0
+                      ],
+                      "AXRoleDescription": "password text",
+                      "AXSubrole": "AXSecureTextField",
+                      "AXTitle": "Password"
+                    },
+                    "actions": [
+                      "AXConfirm"
+                    ],
+                    "settable": [
+                      "AXValue",
+                      "AXSelectedText",
+                      "AXFocused"
+                    ]
+                  },
+                  {
+                    "id": 9,
+                    "role": "AXStaticText",
+                    "attrs": {
+                      "AXEnabled": true,
+                      "AXFocused": false,
+                      "AXFrame": [
+                        16.0,
+                        136.0,
+                        68.0,
+                        26.0
+                      ],
+                      "AXNumberOfCharacters": 6,
+                      "AXRoleDescription": "label",
+                      "AXValue": "Notify"
+                    },
+                    "settable": [
+                      "AXFocused"
+                    ]
+                  },
+                  {
+                    "id": 10,
+                    "role": "AXCheckBox",
+                    "attrs": {
+                      "AXEnabled": true,
+                      "AXFocused": false,
+                      "AXFrame": [
+                        96.0,
+                        136.0,
+                        46.0,
+                        26.0
+                      ],
+                      "AXRoleDescription": "switch",
+                      "AXSubrole": "AXSwitch",
+                      "AXTitle": "Notify",
+                      "AXValue": 0
+                    },
+                    "actions": [
+                      "AXPress"
+                    ],
+                    "settable": [
+                      "AXValue",
+                      "AXFocused"
+                    ]
+                  },
+                  {
+                    "id": 11,
+                    "role": "AXStaticText",
+                    "attrs": {
+                      "AXEnabled": true,
+                      "AXFocused": false,
+                      "AXFrame": [
+                        16.0,
+                        170.0,
+                        68.0,
+                        34.0
+                      ],
+                      "AXNumberOfCharacters": 4,
+                      "AXRoleDescription": "label",
+                      "AXValue": "Size"
+                    },
+                    "settable": [
+                      "AXFocused"
+                    ]
+                  },
+                  {
+                    "id": 12,
+                    "role": "AXPopUpButton",
+                    "attrs": {
+                      "AXEnabled": true,
+                      "AXExpanded": false,
+                      "AXFocused": false,
+                      "AXFrame": [
+                        96.0,
+                        170.0,
+                        408.0,
+                        34.0
+                      ],
+                      "AXIdentifier": "GtkDropDown",
+                      "AXRoleDescription": "combo box",
+                      "AXTitle": "Size"
+                    },
+                    "children": [
+                      {
+                        "id": 13,
+                        "role": "AXCheckBox",
+                        "attrs": {
+                          "AXEnabled": true,
+                          "AXFocused": false,
+                          "AXFrame": [
+                            96.0,
+                            170.0,
+                            408.0,
+                            34.0
+                          ],
+                          "AXIdentifier": "button",
+                          "AXRoleDescription": "toggle button",
+                          "AXSubrole": "AXToggle",
+                          "AXTitle": "Size",
+                          "AXValue": 0
+                        },
+                        "actions": [
+                          "AXPress"
+                        ],
+                        "settable": [
+                          "AXValue",
+                          "AXFocused"
+                        ],
+                        "children": [
+                          {
+                            "id": 14,
+                            "role": "AXGroup",
+                            "attrs": {
+                              "AXEnabled": true,
+                              "AXFocused": false,
+                              "AXFrame": [
+                                96.0,
+                                170.0,
+                                388.0,
+                                24.0
+                              ],
+                              "AXIdentifier": "___object_1___",
+                              "AXRoleDescription": "panel"
+                            },
+                            "children": [
+                              {
+                                "id": 15,
+                                "role": "AXGroup",
+                                "attrs": {
+                                  "AXEnabled": true,
+                                  "AXFocused": false,
+                                  "AXFrame": [
+                                    96.0,
+                                    170.0,
+                                    366.0,
+                                    24.0
+                                  ],
+                                  "AXIdentifier": "button_stack",
+                                  "AXRoleDescription": "panel"
+                                },
+                                "children": [
+                                  {
+                                    "id": 16,
+                                    "role": "AXGroup",
+                                    "attrs": {
+                                      "AXEnabled": true,
+                                      "AXFocused": false,
+                                      "AXFrame": [
+                                        96.0,
+                                        170.0,
+                                        366.0,
+                                        24.0
+                                      ],
+                                      "AXRoleDescription": "panel"
+                                    },
+                                    "children": [
+                                      {
+                                        "id": 17,
+                                        "role": "AXGroup",
+                                        "attrs": {
+                                          "AXEnabled": true,
+                                          "AXFocused": false,
+                                          "AXFrame": [
+                                            96.0,
+                                            170.0,
+                                            366.0,
+                                            24.0
+                                          ],
+                                          "AXIdentifier": "button_item",
+                                          "AXRoleDescription": "panel",
+                                          "AXSelected": false
+                                        },
+                                        "settable": [
+                                          "AXFocused"
+                                        ],
+                                        "children": [
+                                          {
+                                            "id": 18,
+                                            "role": "AXGroup",
+                                            "attrs": {
+                                              "AXEnabled": true,
+                                              "AXFocused": false,
+                                              "AXFrame": [
+                                                96.0,
+                                                170.0,
+                                                366.0,
+                                                24.0
+                                              ],
+                                              "AXRoleDescription": "panel"
+                                            },
+                                            "children": [
+                                              {
+                                                "id": 19,
+                                                "role": "AXStaticText",
+                                                "attrs": {
+                                                  "AXEnabled": true,
+                                                  "AXFocused": false,
+                                                  "AXFrame": [
+                                                    96.0,
+                                                    170.0,
+                                                    41.0,
+                                                    24.0
+                                                  ],
+                                                  "AXNumberOfCharacters": 5,
+                                                  "AXRoleDescription": "label",
+                                                  "AXValue": "Small"
+                                                },
+                                                "settable": [
+                                                  "AXFocused"
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": 20,
+                "role": "AXCheckBox",
+                "attrs": {
+                  "AXEnabled": true,
+                  "AXFocused": false,
+                  "AXFrame": [
+                    16.0,
+                    212.0,
+                    488.0,
+                    28.0
+                  ],
+                  "AXRoleDescription": "check box",
+                  "AXTitle": "I agree",
+                  "AXValue": 0
+                },
+                "settable": [
+                  "AXValue",
+                  "AXFocused"
+                ],
+                "children": [
+                  {
+                    "id": 21,
+                    "role": "AXGroup",
+                    "attrs": {
+                      "AXEnabled": true,
+                      "AXFocused": false,
+                      "AXFrame": [
+                        16.0,
+                        212.0,
+                        20.0,
+                        20.0
+                      ],
+                      "AXRoleDescription": "panel"
+                    }
+                  },
+                  {
+                    "id": 22,
+                    "role": "AXStaticText",
+                    "attrs": {
+                      "AXEnabled": true,
+                      "AXFocused": false,
+                      "AXFrame": [
+                        40.0,
+                        212.0,
+                        456.0,
+                        20.0
+                      ],
+                      "AXNumberOfCharacters": 7,
+                      "AXRoleDescription": "label",
+                      "AXValue": "I agree"
+                    },
+                    "settable": [
+                      "AXFocused"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": 23,
+                "role": "AXStaticText",
+                "attrs": {
+                  "AXEnabled": true,
+                  "AXFocused": false,
+                  "AXFrame": [
+                    16.0,
+                    248.0,
+                    488.0,
+                    18.0
+                  ],
+                  "AXNumberOfCharacters": 5,
+                  "AXRoleDescription": "label",
+                  "AXValue": "Notes"
+                },
+                "settable": [
+                  "AXFocused"
+                ]
+              },
+              {
+                "id": 24,
+                "role": "AXScrollArea",
+                "attrs": {
+                  "AXEnabled": true,
+                  "AXFocused": false,
+                  "AXFrame": [
+                    16.0,
+                    274.0,
+                    488.0,
+                    120.0
+                  ],
+                  "AXRoleDescription": "scroll pane"
+                },
+                "settable": [
+                  "AXFocused"
+                ],
+                "children": [
+                  {
+                    "id": 25,
+                    "role": "AXTextArea",
+                    "attrs": {
+                      "AXEnabled": true,
+                      "AXFocused": false,
+                      "AXFrame": [
+                        16.0,
+                        274.0,
+                        488.0,
+                        120.0
+                      ],
+                      "AXNumberOfCharacters": 23,
+                      "AXRoleDescription": "text",
+                      "AXTitle": "Notes",
+                      "AXValue": "Hello from the fixture."
+                    },
+                    "settable": [
+                      "AXValue",
+                      "AXSelectedText",
+                      "AXFocused"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": 26,
+                "role": "AXGroup",
+                "attrs": {
+                  "AXEnabled": true,
+                  "AXFocused": false,
+                  "AXFrame": [
+                    16.0,
+                    402.0,
+                    488.0,
+                    34.0
+                  ],
+                  "AXRoleDescription": "panel"
+                },
+                "children": [
+                  {
+                    "id": 27,
+                    "role": "AXButton",
+                    "attrs": {
+                      "AXEnabled": true,
+                      "AXFocused": false,
+                      "AXFrame": [
+                        16.0,
+                        402.0,
+                        56.0,
+                        34.0
+                      ],
+                      "AXRoleDescription": "button",
+                      "AXTitle": "OK"
+                    },
+                    "actions": [
+                      "AXPress"
+                    ],
+                    "settable": [
+                      "AXFocused"
+                    ],
+                    "children": [
+                      {
+                        "id": 28,
+                        "role": "AXStaticText",
+                        "attrs": {
+                          "AXEnabled": true,
+                          "AXFocused": false,
+                          "AXFrame": [
+                            16.0,
+                            402.0,
+                            22.0,
+                            24.0
+                          ],
+                          "AXNumberOfCharacters": 2,
+                          "AXRoleDescription": "label",
+                          "AXValue": "OK"
+                        },
+                        "settable": [
+                          "AXFocused"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": 29,
+                    "role": "AXButton",
+                    "attrs": {
+                      "AXEnabled": true,
+                      "AXFocused": false,
+                      "AXFrame": [
+                        80.0,
+                        402.0,
+                        85.0,
+                        34.0
+                      ],
+                      "AXRoleDescription": "button",
+                      "AXTitle": "Cancel"
+                    },
+                    "actions": [
+                      "AXPress"
+                    ],
+                    "settable": [
+                      "AXFocused"
+                    ],
+                    "children": [
+                      {
+                        "id": 30,
+                        "role": "AXStaticText",
+                        "attrs": {
+                          "AXEnabled": true,
+                          "AXFocused": false,
+                          "AXFrame": [
+                            80.0,
+                            402.0,
+                            51.0,
+                            24.0
+                          ],
+                          "AXNumberOfCharacters": 6,
+                          "AXRoleDescription": "label",
+                          "AXValue": "Cancel"
+                        },
+                        "settable": [
+                          "AXFocused"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": 31,
+                    "role": "AXButton",
+                    "attrs": {
+                      "AXEnabled": true,
+                      "AXFocused": false,
+                      "AXFrame": [
+                        173.0,
+                        402.0,
+                        85.0,
+                        34.0
+                      ],
+                      "AXRoleDescription": "button",
+                      "AXTitle": "Submit"
+                    },
+                    "actions": [
+                      "AXPress"
+                    ],
+                    "settable": [
+                      "AXFocused"
+                    ],
+                    "children": [
+                      {
+                        "id": 32,
+                        "role": "AXStaticText",
+                        "attrs": {
+                          "AXEnabled": true,
+                          "AXFocused": false,
+                          "AXFrame": [
+                            173.0,
+                            402.0,
+                            51.0,
+                            24.0
+                          ],
+                          "AXNumberOfCharacters": 6,
+                          "AXRoleDescription": "label",
+                          "AXValue": "Submit"
+                        },
+                        "settable": [
+                          "AXFocused"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": 33,
+                    "role": "AXButton",
+                    "attrs": {
+                      "AXEnabled": true,
+                      "AXFocused": false,
+                      "AXFrame": [
+                        266.0,
+                        402.0,
+                        122.0,
+                        34.0
+                      ],
+                      "AXRoleDescription": "button",
+                      "AXTitle": "Open Dialog"
+                    },
+                    "actions": [
+                      "AXPress"
+                    ],
+                    "settable": [
+                      "AXFocused"
+                    ],
+                    "children": [
+                      {
+                        "id": 34,
+                        "role": "AXStaticText",
+                        "attrs": {
+                          "AXEnabled": true,
+                          "AXFocused": false,
+                          "AXFrame": [
+                            266.0,
+                            402.0,
+                            88.0,
+                            24.0
+                          ],
+                          "AXNumberOfCharacters": 11,
+                          "AXRoleDescription": "label",
+                          "AXValue": "Open Dialog"
+                        },
+                        "settable": [
+                          "AXFocused"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": 35,
+                "role": "AXButton",
+                "attrs": {
+                  "AXEnabled": true,
+                  "AXFocused": false,
+                  "AXFrame": [
+                    16.0,
+                    444.0,
+                    93.0,
+                    34.0
+                  ],
+                  "AXRoleDescription": "button",
+                  "AXTitle": "Actions"
+                },
+                "children": [
+                  {
+                    "id": 36,
+                    "role": "AXCheckBox",
+                    "attrs": {
+                      "AXEnabled": true,
+                      "AXFocused": true,
+                      "AXFrame": [
+                        16.0,
+                        444.0,
+                        93.0,
+                        34.0
+                      ],
+                      "AXRoleDescription": "toggle button",
+                      "AXSubrole": "AXToggle",
+                      "AXTitle": "Actions",
+                      "AXValue": 0
+                    },
+                    "actions": [
+                      "AXPress"
+                    ],
+                    "settable": [
+                      "AXValue",
+                      "AXFocused"
+                    ],
+                    "children": [
+                      {
+                        "id": 37,
+                        "role": "AXGroup",
+                        "attrs": {
+                          "AXEnabled": true,
+                          "AXFocused": false,
+                          "AXFrame": [
+                            16.0,
+                            444.0,
+                            75.0,
+                            24.0
+                          ],
+                          "AXRoleDescription": "panel"
+                        },
+                        "children": [
+                          {
+                            "id": 38,
+                            "role": "AXStaticText",
+                            "attrs": {
+                              "AXEnabled": true,
+                              "AXFocused": false,
+                              "AXFrame": [
+                                16.0,
+                                444.0,
+                                55.0,
+                                24.0
+                              ],
+                              "AXNumberOfCharacters": 7,
+                              "AXRoleDescription": "label",
+                              "AXValue": "Actions"
+                            },
+                            "settable": [
+                              "AXFocused"
+                            ]
+                          },
+                          {
+                            "id": 39,
+                            "role": "AXGroup",
+                            "attrs": {
+                              "AXEnabled": true,
+                              "AXFocused": false,
+                              "AXFrame": [
+                                75.0,
+                                444.0,
+                                16.0,
+                                24.0
+                              ],
+                              "AXRoleDescription": "panel"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": 40,
+                "role": "AXStaticText",
+                "attrs": {
+                  "AXEnabled": true,
+                  "AXFocused": false,
+                  "AXFrame": [
+                    16.0,
+                    486.0,
+                    488.0,
+                    18.0
+                  ],
+                  "AXNumberOfCharacters": 22,
+                  "AXRoleDescription": "label",
+                  "AXValue": "status: dialog confirm"
+                },
+                "settable": [
+                  "AXFocused"
+                ]
+              }
+            ]
+          },
+          {
+            "id": 41,
+            "role": "AXGroup",
+            "attrs": {
+              "AXEnabled": true,
+              "AXFocused": false,
+              "AXFrame": [
+                -1.0,
+                0.0,
+                522.0,
+                36.0
+              ],
+              "AXRoleDescription": "grouping"
+            },
+            "children": [
+              {
+                "id": 42,
+                "role": "AXGroup",
+                "attrs": {
+                  "AXEnabled": true,
+                  "AXFocused": false,
+                  "AXFrame": [
+                    -1.0,
+                    0.0,
+                    522.0,
+                    36.0
+                  ],
+                  "AXRoleDescription": "panel"
+                },
+                "children": [
+                  {
+                    "id": 43,
+                    "role": "AXGroup",
+                    "attrs": {
+                      "AXEnabled": true,
+                      "AXFocused": false,
+                      "AXFrame": [
+                        -1.0,
+                        0.0,
+                        522.0,
+                        36.0
+                      ],
+                      "AXRoleDescription": "panel"
+                    },
+                    "children": [
+                      {
+                        "id": 44,
+                        "role": "AXGroup",
+                        "attrs": {
+                          "AXEnabled": true,
+                          "AXFocused": false,
+                          "AXFrame": [
+                            -1.0,
+                            0.0,
+                            0.0,
+                            30.0
+                          ],
+                          "AXRoleDescription": "panel"
+                        }
+                      },
+                      {
+                        "id": 45,
+                        "role": "AXStaticText",
+                        "attrs": {
+                          "AXEnabled": true,
+                          "AXFocused": false,
+                          "AXFrame": [
+                            199.0,
+                            6.0,
+                            115.0,
+                            18.0
+                          ],
+                          "AXNumberOfCharacters": 12,
+                          "AXRoleDescription": "label",
+                          "AXValue": "Fixture Form"
+                        },
+                        "settable": [
+                          "AXFocused"
+                        ]
+                      },
+                      {
+                        "id": 46,
+                        "role": "AXGroup",
+                        "attrs": {
+                          "AXEnabled": true,
+                          "AXFocused": false,
+                          "AXFrame": [
+                            483.0,
+                            0.0,
+                            30.0,
+                            30.0
+                          ],
+                          "AXRoleDescription": "panel"
+                        },
+                        "children": [
+                          {
+                            "id": 47,
+                            "role": "AXGroup",
+                            "attrs": {
+                              "AXEnabled": true,
+                              "AXFocused": false,
+                              "AXFrame": [
+                                483.0,
+                                0.0,
+                                30.0,
+                                30.0
+                              ],
+                              "AXRoleDescription": "grouping"
+                            },
+                            "children": [
+                              {
+                                "id": 48,
+                                "role": "AXButton",
+                                "attrs": {
+                                  "AXDescription": "Close the window",
+                                  "AXEnabled": true,
+                                  "AXFocused": false,
+                                  "AXFrame": [
+                                    483.0,
+                                    0.0,
+                                    30.0,
+                                    30.0
+                                  ],
+                                  "AXRoleDescription": "button",
+                                  "AXTitle": "Close"
+                                },
+                                "actions": [
+                                  "AXPress"
+                                ],
+                                "settable": [
+                                  "AXFocused"
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 49,
+        "role": "AXWindow",
+        "attrs": {
+          "AXDescription": "Close the window",
+          "AXEnabled": true,
+          "AXFocused": false,
+          "AXFrame": [
+            0.0,
+            0.0,
+            360.0,
+            320.0
+          ],
+          "AXMinimized": false,
+          "AXModal": false,
+          "AXRoleDescription": "filler",
+          "AXSubrole": "AXStandardWindow",
+          "AXTitle": "Fixture List"
+        },
+        "children": [
+          {
+            "id": 50,
+            "role": "AXScrollArea",
+            "attrs": {
+              "AXEnabled": true,
+              "AXFocused": false,
+              "AXFrame": [
+                12.0,
+                48.0,
+                336.0,
+                260.0
+              ],
+              "AXRoleDescription": "scroll pane"
+            },
+            "settable": [
+              "AXFocused"
+            ],
+            "children": [
+              {
+                "id": 51,
+                "role": "AXGroup",
+                "attrs": {
+                  "AXEnabled": true,
+                  "AXFocused": false,
+                  "AXFrame": [
+                    12.0,
+                    48.0,
+                    336.0,
+                    260.0
+                  ],
+                  "AXRoleDescription": "panel"
+                },
+                "children": [
+                  {
+                    "id": 52,
+                    "role": "AXList",
+                    "attrs": {
+                      "AXEnabled": true,
+                      "AXFocused": false,
+                      "AXFrame": [
+                        12.0,
+                        48.0,
+                        336.0,
+                        260.0
+                      ],
+                      "AXRoleDescription": "list",
+                      "AXTitle": "Fruit"
+                    },
+                    "settable": [
+                      "AXFocused"
+                    ],
+                    "children": [
+                      {
+                        "id": 53,
+                        "role": "AXRow",
+                        "attrs": {
+                          "AXEnabled": true,
+                          "AXFocused": false,
+                          "AXFrame": [
+                            12.0,
+                            48.0,
+                            336.0,
+                            34.0
+                          ],
+                          "AXRoleDescription": "list item",
+                          "AXSelected": false,
+                          "AXTitle": "Apples"
+                        },
+                        "actions": [
+                          "AXPress"
+                        ],
+                        "settable": [
+                          "AXFocused"
+                        ],
+                        "children": [
+                          {
+                            "id": 54,
+                            "role": "AXStaticText",
+                            "attrs": {
+                              "AXEnabled": true,
+                              "AXFocused": false,
+                              "AXFrame": [
+                                20.0,
+                                54.0,
+                                316.0,
+                                18.0
+                              ],
+                              "AXNumberOfCharacters": 6,
+                              "AXRoleDescription": "label",
+                              "AXValue": "Apples"
+                            },
+                            "settable": [
+                              "AXFocused"
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": 55,
+                        "role": "AXRow",
+                        "attrs": {
+                          "AXEnabled": true,
+                          "AXFocused": false,
+                          "AXFrame": [
+                            12.0,
+                            82.0,
+                            336.0,
+                            34.0
+                          ],
+                          "AXRoleDescription": "list item",
+                          "AXSelected": false,
+                          "AXTitle": "Bananas"
+                        },
+                        "actions": [
+                          "AXPress"
+                        ],
+                        "settable": [
+                          "AXFocused"
+                        ],
+                        "children": [
+                          {
+                            "id": 56,
+                            "role": "AXStaticText",
+                            "attrs": {
+                              "AXEnabled": true,
+                              "AXFocused": false,
+                              "AXFrame": [
+                                20.0,
+                                88.0,
+                                316.0,
+                                18.0
+                              ],
+                              "AXNumberOfCharacters": 7,
+                              "AXRoleDescription": "label",
+                              "AXValue": "Bananas"
+                            },
+                            "settable": [
+                              "AXFocused"
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": 57,
+                        "role": "AXRow",
+                        "attrs": {
+                          "AXEnabled": true,
+                          "AXFocused": false,
+                          "AXFrame": [
+                            12.0,
+                            116.0,
+                            336.0,
+                            34.0
+                          ],
+                          "AXRoleDescription": "list item",
+                          "AXSelected": true,
+                          "AXTitle": "Cherries"
+                        },
+                        "actions": [
+                          "AXPress"
+                        ],
+                        "settable": [
+                          "AXFocused"
+                        ],
+                        "children": [
+                          {
+                            "id": 58,
+                            "role": "AXStaticText",
+                            "attrs": {
+                              "AXEnabled": true,
+                              "AXFocused": false,
+                              "AXFrame": [
+                                20.0,
+                                122.0,
+                                316.0,
+                                18.0
+                              ],
+                              "AXNumberOfCharacters": 8,
+                              "AXRoleDescription": "label",
+                              "AXValue": "Cherries"
+                            },
+                            "settable": [
+                              "AXFocused"
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": 59,
+                        "role": "AXRow",
+                        "attrs": {
+                          "AXEnabled": true,
+                          "AXFocused": false,
+                          "AXFrame": [
+                            12.0,
+                            150.0,
+                            336.0,
+                            34.0
+                          ],
+                          "AXRoleDescription": "list item",
+                          "AXSelected": false,
+                          "AXTitle": "Dates"
+                        },
+                        "actions": [
+                          "AXPress"
+                        ],
+                        "settable": [
+                          "AXFocused"
+                        ],
+                        "children": [
+                          {
+                            "id": 60,
+                            "role": "AXStaticText",
+                            "attrs": {
+                              "AXEnabled": true,
+                              "AXFocused": false,
+                              "AXFrame": [
+                                20.0,
+                                156.0,
+                                316.0,
+                                18.0
+                              ],
+                              "AXNumberOfCharacters": 5,
+                              "AXRoleDescription": "label",
+                              "AXValue": "Dates"
+                            },
+                            "settable": [
+                              "AXFocused"
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 61,
+            "role": "AXGroup",
+            "attrs": {
+              "AXEnabled": true,
+              "AXFocused": false,
+              "AXFrame": [
+                -1.0,
+                0.0,
+                362.0,
+                36.0
+              ],
+              "AXRoleDescription": "grouping"
+            },
+            "children": [
+              {
+                "id": 62,
+                "role": "AXGroup",
+                "attrs": {
+                  "AXEnabled": true,
+                  "AXFocused": false,
+                  "AXFrame": [
+                    -1.0,
+                    0.0,
+                    362.0,
+                    36.0
+                  ],
+                  "AXRoleDescription": "panel"
+                },
+                "children": [
+                  {
+                    "id": 63,
+                    "role": "AXGroup",
+                    "attrs": {
+                      "AXEnabled": true,
+                      "AXFocused": false,
+                      "AXFrame": [
+                        -1.0,
+                        0.0,
+                        362.0,
+                        36.0
+                      ],
+                      "AXRoleDescription": "panel"
+                    },
+                    "children": [
+                      {
+                        "id": 64,
+                        "role": "AXGroup",
+                        "attrs": {
+                          "AXEnabled": true,
+                          "AXFocused": false,
+                          "AXFrame": [
+                            -1.0,
+                            0.0,
+                            0.0,
+                            30.0
+                          ],
+                          "AXRoleDescription": "panel"
+                        }
+                      },
+                      {
+                        "id": 65,
+                        "role": "AXStaticText",
+                        "attrs": {
+                          "AXEnabled": true,
+                          "AXFocused": false,
+                          "AXFrame": [
+                            124.0,
+                            6.0,
+                            104.0,
+                            18.0
+                          ],
+                          "AXNumberOfCharacters": 12,
+                          "AXRoleDescription": "label",
+                          "AXValue": "Fixture List"
+                        },
+                        "settable": [
+                          "AXFocused"
+                        ]
+                      },
+                      {
+                        "id": 66,
+                        "role": "AXGroup",
+                        "attrs": {
+                          "AXEnabled": true,
+                          "AXFocused": false,
+                          "AXFrame": [
+                            323.0,
+                            0.0,
+                            30.0,
+                            30.0
+                          ],
+                          "AXRoleDescription": "panel"
+                        },
+                        "children": [
+                          {
+                            "id": 67,
+                            "role": "AXGroup",
+                            "attrs": {
+                              "AXEnabled": true,
+                              "AXFocused": false,
+                              "AXFrame": [
+                                323.0,
+                                0.0,
+                                30.0,
+                                30.0
+                              ],
+                              "AXRoleDescription": "grouping"
+                            },
+                            "children": [
+                              {
+                                "id": 68,
+                                "role": "AXButton",
+                                "attrs": {
+                                  "AXDescription": "Close the window",
+                                  "AXEnabled": true,
+                                  "AXFocused": false,
+                                  "AXFrame": [
+                                    323.0,
+                                    0.0,
+                                    30.0,
+                                    30.0
+                                  ],
+                                  "AXRoleDescription": "button",
+                                  "AXTitle": "Close"
+                                },
+                                "actions": [
+                                  "AXPress"
+                                ],
+                                "settable": [
+                                  "AXFocused"
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

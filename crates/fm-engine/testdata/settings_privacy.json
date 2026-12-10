@@ -1,0 +1,324 @@
+{
+ "app": {
+  "pid": 500,
+  "bundle_id": "com.apple.systempreferences",
+  "name": "System Settings"
+ },
+ "root": {
+  "id": 3001,
+  "role": "AXApplication",
+  "attrs": {
+   "AXTitle": "System Settings",
+   "AXFocusedWindow": {
+    "el": 3002
+   }
+  },
+  "children": [
+   {
+    "id": 3002,
+    "role": "AXWindow",
+    "attrs": {
+     "AXTitle": "Privacy & Security",
+     "AXSubrole": "AXStandardWindow",
+     "AXFrame": [
+      200,
+      100,
+      700,
+      500
+     ],
+     "AXMain": true
+    },
+    "actions": [
+     "AXRaise"
+    ],
+    "children": [
+     {
+      "id": 3003,
+      "role": "AXSplitGroup",
+      "attrs": {
+       "AXFrame": [
+        200,
+        100,
+        700,
+        500
+       ]
+      },
+      "children": [
+       {
+        "id": 3004,
+        "role": "AXScrollArea",
+        "attrs": {
+         "AXFrame": [
+          200,
+          130,
+          200,
+          470
+         ]
+        },
+        "children": [
+         {
+          "id": 3005,
+          "role": "AXOutline",
+          "attrs": {
+           "AXDescription": "Sidebar",
+           "AXFrame": [
+            200,
+            130,
+            200,
+            470
+           ]
+          },
+          "children": [
+           {
+            "id": 3010,
+            "role": "AXRow",
+            "attrs": {
+             "AXFrame": [
+              210,
+              140,
+              180,
+              24
+             ]
+            },
+            "children": [
+             {
+              "id": 3011,
+              "role": "AXCell",
+              "attrs": {
+               "AXFrame": [
+                210,
+                140,
+                180,
+                24
+               ]
+              },
+              "children": [
+               {
+                "id": 3012,
+                "role": "AXStaticText",
+                "attrs": {
+                 "AXValue": "General",
+                 "AXFrame": [
+                  240,
+                  143,
+                  140,
+                  18
+                 ]
+                }
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "id": 3020,
+            "role": "AXRow",
+            "attrs": {
+             "AXFrame": [
+              210,
+              164,
+              180,
+              24
+             ]
+            },
+            "children": [
+             {
+              "id": 3021,
+              "role": "AXCell",
+              "attrs": {
+               "AXFrame": [
+                210,
+                164,
+                180,
+                24
+               ]
+              },
+              "children": [
+               {
+                "id": 3022,
+                "role": "AXStaticText",
+                "attrs": {
+                 "AXValue": "Appearance",
+                 "AXFrame": [
+                  240,
+                  167,
+                  140,
+                  18
+                 ]
+                }
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "id": 3030,
+            "role": "AXRow",
+            "attrs": {
+             "AXFrame": [
+              210,
+              188,
+              180,
+              24
+             ],
+             "AXSelected": true
+            },
+            "children": [
+             {
+              "id": 3031,
+              "role": "AXCell",
+              "attrs": {
+               "AXFrame": [
+                210,
+                188,
+                180,
+                24
+               ]
+              },
+              "children": [
+               {
+                "id": 3032,
+                "role": "AXStaticText",
+                "attrs": {
+                 "AXValue": "Privacy & Security",
+                 "AXFrame": [
+                  240,
+                  191,
+                  140,
+                  18
+                 ]
+                }
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "id": 3040,
+            "role": "AXRow",
+            "attrs": {
+             "AXFrame": [
+              210,
+              212,
+              180,
+              24
+             ]
+            },
+            "children": [
+             {
+              "id": 3041,
+              "role": "AXCell",
+              "attrs": {
+               "AXFrame": [
+                210,
+                212,
+                180,
+                24
+               ]
+              },
+              "children": [
+               {
+                "id": 3042,
+                "role": "AXStaticText",
+                "attrs": {
+                 "AXValue": "Desktop & Dock",
+                 "AXFrame": [
+                  240,
+                  215,
+                  140,
+                  18
+                 ]
+                }
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": 3050,
+        "role": "AXGroup",
+        "attrs": {
+         "AXFrame": [
+          400,
+          130,
+          500,
+          470
+         ]
+        },
+        "children": [
+         {
+          "id": 3051,
+          "role": "AXHeading",
+          "attrs": {
+           "AXTitle": "Privacy",
+           "AXFrame": [
+            420,
+            140,
+            200,
+            24
+           ]
+          }
+         },
+         {
+          "id": 3052,
+          "role": "AXButton",
+          "attrs": {
+           "AXTitle": "Accessibility",
+           "AXFrame": [
+            420,
+            170,
+            460,
+            30
+           ]
+          },
+          "actions": [
+           "AXPress"
+          ]
+         },
+         {
+          "id": 3053,
+          "role": "AXButton",
+          "attrs": {
+           "AXTitle": "Full Disk Access",
+           "AXFrame": [
+            420,
+            202,
+            460,
+            30
+           ]
+          },
+          "actions": [
+           "AXPress"
+          ]
+         },
+         {
+          "id": 3054,
+          "role": "AXCheckBox",
+          "attrs": {
+           "AXSubrole": "AXSwitch",
+           "AXTitle": "Allow applications from the App Store",
+           "AXValue": 1,
+           "AXFrame": [
+            420,
+            250,
+            460,
+            24
+           ]
+          },
+          "actions": [
+           "AXPress"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

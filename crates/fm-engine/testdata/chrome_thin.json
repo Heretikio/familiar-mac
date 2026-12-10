@@ -1,0 +1,69 @@
+{
+ "app": {
+  "pid": 610,
+  "bundle_id": "com.google.Chrome",
+  "name": "Google Chrome"
+ },
+ "root": {
+  "id": 61001,
+  "role": "AXApplication",
+  "attrs": {
+   "AXTitle": "Google Chrome",
+   "AXFocusedWindow": {
+    "el": 61002
+   }
+  },
+  "settable": [
+   "AXManualAccessibility",
+   "AXEnhancedUserInterface"
+  ],
+  "children": [
+   {
+    "id": 61002,
+    "role": "AXWindow",
+    "attrs": {
+     "AXTitle": "New Tab",
+     "AXSubrole": "AXStandardWindow",
+     "AXFrame": [
+      100,
+      60,
+      1100,
+      760
+     ],
+     "AXMain": true
+    },
+    "actions": [
+     "AXRaise"
+    ],
+    "children": [
+     {
+      "id": 61003,
+      "role": "AXGroup",
+      "attrs": {
+       "AXFrame": [
+        100,
+        60,
+        1100,
+        760
+       ]
+      },
+      "children": [
+       {
+        "id": 61004,
+        "role": "AXWebArea",
+        "attrs": {
+         "AXFrame": [
+          100,
+          140,
+          1100,
+          680
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

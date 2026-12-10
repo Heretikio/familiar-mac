@@ -1,0 +1,853 @@
+{
+ "app": {
+  "pid": 400,
+  "bundle_id": "com.apple.finder",
+  "name": "Finder"
+ },
+ "root": {
+  "id": 2001,
+  "role": "AXApplication",
+  "attrs": {
+   "AXTitle": "Finder",
+   "AXFocusedWindow": {
+    "el": 2002
+   }
+  },
+  "children": [
+   {
+    "id": 2002,
+    "role": "AXWindow",
+    "attrs": {
+     "AXTitle": "Documents",
+     "AXSubrole": "AXStandardWindow",
+     "AXFrame": [
+      100,
+      100,
+      1000,
+      600
+     ],
+     "AXMain": true
+    },
+    "actions": [
+     "AXRaise"
+    ],
+    "children": [
+     {
+      "id": 2003,
+      "role": "AXToolbar",
+      "attrs": {
+       "AXFrame": [
+        100,
+        100,
+        1000,
+        52
+       ]
+      },
+      "children": [
+       {
+        "id": 2004,
+        "role": "AXButton",
+        "attrs": {
+         "AXDescription": "Back",
+         "AXFrame": [
+          180,
+          112,
+          28,
+          28
+         ]
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 2005,
+        "role": "AXButton",
+        "attrs": {
+         "AXDescription": "Forward",
+         "AXEnabled": false,
+         "AXFrame": [
+          210,
+          112,
+          28,
+          28
+         ]
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 2006,
+        "role": "AXTextField",
+        "attrs": {
+         "AXSubrole": "AXSearchField",
+         "AXPlaceholderValue": "Search",
+         "AXValue": "",
+         "AXFrame": [
+          880,
+          116,
+          200,
+          24
+         ]
+        },
+        "actions": [
+         "AXConfirm"
+        ],
+        "settable": [
+         "AXValue",
+         "AXSelectedText",
+         "AXSelectedTextRange",
+         "AXFocused"
+        ]
+       }
+      ]
+     },
+     {
+      "id": 2010,
+      "role": "AXSplitGroup",
+      "attrs": {
+       "AXFrame": [
+        100,
+        152,
+        1000,
+        520
+       ]
+      },
+      "children": [
+       {
+        "id": 2011,
+        "role": "AXScrollArea",
+        "attrs": {
+         "AXFrame": [
+          100,
+          152,
+          200,
+          520
+         ]
+        },
+        "children": [
+         {
+          "id": 2012,
+          "role": "AXOutline",
+          "attrs": {
+           "AXDescription": "Sidebar",
+           "AXFrame": [
+            100,
+            152,
+            200,
+            520
+           ]
+          },
+          "children": [
+           {
+            "id": 2020,
+            "role": "AXRow",
+            "attrs": {
+             "AXFrame": [
+              110,
+              170,
+              180,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 2021,
+              "role": "AXCell",
+              "attrs": {
+               "AXFrame": [
+                110,
+                170,
+                180,
+                22
+               ]
+              },
+              "children": [
+               {
+                "id": 2022,
+                "role": "AXStaticText",
+                "attrs": {
+                 "AXValue": "Desktop",
+                 "AXFrame": [
+                  130,
+                  172,
+                  150,
+                  18
+                 ]
+                }
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "id": 2030,
+            "role": "AXRow",
+            "attrs": {
+             "AXFrame": [
+              110,
+              194,
+              180,
+              22
+             ],
+             "AXSelected": true
+            },
+            "children": [
+             {
+              "id": 2031,
+              "role": "AXCell",
+              "attrs": {
+               "AXFrame": [
+                110,
+                194,
+                180,
+                22
+               ]
+              },
+              "children": [
+               {
+                "id": 2032,
+                "role": "AXStaticText",
+                "attrs": {
+                 "AXValue": "Documents",
+                 "AXFrame": [
+                  130,
+                  196,
+                  150,
+                  18
+                 ]
+                }
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "id": 2040,
+            "role": "AXRow",
+            "attrs": {
+             "AXFrame": [
+              110,
+              218,
+              180,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 2041,
+              "role": "AXCell",
+              "attrs": {
+               "AXFrame": [
+                110,
+                218,
+                180,
+                22
+               ]
+              },
+              "children": [
+               {
+                "id": 2042,
+                "role": "AXStaticText",
+                "attrs": {
+                 "AXValue": "Downloads",
+                 "AXFrame": [
+                  130,
+                  220,
+                  150,
+                  18
+                 ]
+                }
+               }
+              ]
+             }
+            ]
+           }
+          ],
+          "settable": [
+           "AXSelectedRows"
+          ]
+         }
+        ]
+       },
+       {
+        "id": 2013,
+        "role": "AXSplitter",
+        "attrs": {
+         "AXFrame": [
+          300,
+          152,
+          1,
+          520
+         ]
+        }
+       },
+       {
+        "id": 2014,
+        "role": "AXScrollArea",
+        "attrs": {
+         "AXFrame": [
+          301,
+          152,
+          799,
+          520
+         ]
+        },
+        "children": [
+         {
+          "id": 2015,
+          "role": "AXOutline",
+          "attrs": {
+           "AXDescription": "Files",
+           "AXFrame": [
+            301,
+            152,
+            799,
+            1200
+           ]
+          },
+          "children": [
+           {
+            "id": 2100,
+            "role": "AXRow",
+            "attrs": {
+             "AXFrame": [
+              310,
+              170,
+              760,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 2101,
+              "role": "AXCell",
+              "attrs": {
+               "AXFrame": [
+                310,
+                170,
+                760,
+                22
+               ]
+              },
+              "children": [
+               {
+                "id": 2102,
+                "role": "AXStaticText",
+                "attrs": {
+                 "AXValue": "Letter.rtf",
+                 "AXFrame": [
+                  330,
+                  172,
+                  730,
+                  18
+                 ]
+                }
+               }
+              ]
+             }
+            ],
+            "settable": [
+             "AXSelected"
+            ]
+           },
+           {
+            "id": 2110,
+            "role": "AXRow",
+            "attrs": {
+             "AXFrame": [
+              310,
+              194,
+              760,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 2111,
+              "role": "AXCell",
+              "attrs": {
+               "AXFrame": [
+                310,
+                194,
+                760,
+                22
+               ]
+              },
+              "children": [
+               {
+                "id": 2112,
+                "role": "AXStaticText",
+                "attrs": {
+                 "AXValue": "Budget 2026.numbers",
+                 "AXFrame": [
+                  330,
+                  196,
+                  730,
+                  18
+                 ]
+                }
+               }
+              ]
+             }
+            ],
+            "settable": [
+             "AXSelected"
+            ]
+           },
+           {
+            "id": 2120,
+            "role": "AXRow",
+            "attrs": {
+             "AXFrame": [
+              310,
+              218,
+              760,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 2121,
+              "role": "AXCell",
+              "attrs": {
+               "AXFrame": [
+                310,
+                218,
+                760,
+                22
+               ]
+              },
+              "children": [
+               {
+                "id": 2122,
+                "role": "AXStaticText",
+                "attrs": {
+                 "AXValue": "Invoice 1042.pdf",
+                 "AXFrame": [
+                  330,
+                  220,
+                  730,
+                  18
+                 ]
+                }
+               }
+              ]
+             }
+            ],
+            "settable": [
+             "AXSelected"
+            ]
+           },
+           {
+            "id": 2130,
+            "role": "AXRow",
+            "attrs": {
+             "AXFrame": [
+              310,
+              242,
+              760,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 2131,
+              "role": "AXCell",
+              "attrs": {
+               "AXFrame": [
+                310,
+                242,
+                760,
+                22
+               ]
+              },
+              "children": [
+               {
+                "id": 2132,
+                "role": "AXStaticText",
+                "attrs": {
+                 "AXValue": "Notes.txt",
+                 "AXFrame": [
+                  330,
+                  244,
+                  730,
+                  18
+                 ]
+                }
+               }
+              ]
+             }
+            ],
+            "settable": [
+             "AXSelected"
+            ]
+           },
+           {
+            "id": 2140,
+            "role": "AXRow",
+            "attrs": {
+             "AXFrame": [
+              310,
+              266,
+              760,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 2141,
+              "role": "AXCell",
+              "attrs": {
+               "AXFrame": [
+                310,
+                266,
+                760,
+                22
+               ]
+              },
+              "children": [
+               {
+                "id": 2142,
+                "role": "AXStaticText",
+                "attrs": {
+                 "AXValue": "Photos",
+                 "AXFrame": [
+                  330,
+                  268,
+                  730,
+                  18
+                 ]
+                }
+               }
+              ]
+             }
+            ],
+            "settable": [
+             "AXSelected"
+            ]
+           },
+           {
+            "id": 2150,
+            "role": "AXRow",
+            "attrs": {
+             "AXFrame": [
+              310,
+              290,
+              760,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 2151,
+              "role": "AXCell",
+              "attrs": {
+               "AXFrame": [
+                310,
+                290,
+                760,
+                22
+               ]
+              },
+              "children": [
+               {
+                "id": 2152,
+                "role": "AXStaticText",
+                "attrs": {
+                 "AXValue": "Taxes",
+                 "AXFrame": [
+                  330,
+                  292,
+                  730,
+                  18
+                 ]
+                }
+               }
+              ]
+             }
+            ],
+            "settable": [
+             "AXSelected"
+            ]
+           },
+           {
+            "id": 2160,
+            "role": "AXRow",
+            "attrs": {
+             "AXFrame": [
+              310,
+              1044,
+              760,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 2161,
+              "role": "AXCell",
+              "attrs": {
+               "AXFrame": [
+                310,
+                1044,
+                760,
+                22
+               ]
+              },
+              "children": [
+               {
+                "id": 2162,
+                "role": "AXStaticText",
+                "attrs": {
+                 "AXValue": "Trip plan.pages",
+                 "AXFrame": [
+                  330,
+                  1046,
+                  730,
+                  18
+                 ]
+                }
+               }
+              ]
+             }
+            ],
+            "settable": [
+             "AXSelected"
+            ]
+           },
+           {
+            "id": 2170,
+            "role": "AXRow",
+            "attrs": {
+             "AXFrame": [
+              310,
+              1068,
+              760,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 2171,
+              "role": "AXCell",
+              "attrs": {
+               "AXFrame": [
+                310,
+                1068,
+                760,
+                22
+               ]
+              },
+              "children": [
+               {
+                "id": 2172,
+                "role": "AXStaticText",
+                "attrs": {
+                 "AXValue": "Zebra.png",
+                 "AXFrame": [
+                  330,
+                  1070,
+                  730,
+                  18
+                 ]
+                }
+               }
+              ]
+             }
+            ],
+            "settable": [
+             "AXSelected"
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": 2090,
+      "role": "AXStaticText",
+      "attrs": {
+       "AXValue": "8 items, 120 GB available",
+       "AXFrame": [
+        500,
+        676,
+        200,
+        18
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": 2202,
+    "role": "AXWindow",
+    "attrs": {
+     "AXTitle": "Downloads",
+     "AXSubrole": "AXStandardWindow",
+     "AXFrame": [
+      150,
+      150,
+      800,
+      500
+     ]
+    },
+    "actions": [
+     "AXRaise"
+    ],
+    "children": [
+     {
+      "id": 2203,
+      "role": "AXOutline",
+      "attrs": {
+       "AXDescription": "Files",
+       "AXFrame": [
+        150,
+        200,
+        800,
+        400
+       ]
+      },
+      "children": [
+       {
+        "id": 2210,
+        "role": "AXRow",
+        "attrs": {
+         "AXFrame": [
+          160,
+          210,
+          700,
+          22
+         ]
+        },
+        "children": [
+         {
+          "id": 2211,
+          "role": "AXCell",
+          "attrs": {
+           "AXFrame": [
+            160,
+            210,
+            700,
+            22
+           ]
+          },
+          "children": [
+           {
+            "id": 2212,
+            "role": "AXStaticText",
+            "attrs": {
+             "AXValue": "Installer.dmg",
+             "AXFrame": [
+              180,
+              212,
+              670,
+              18
+             ]
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": 2220,
+        "role": "AXRow",
+        "attrs": {
+         "AXFrame": [
+          160,
+          234,
+          700,
+          22
+         ]
+        },
+        "children": [
+         {
+          "id": 2221,
+          "role": "AXCell",
+          "attrs": {
+           "AXFrame": [
+            160,
+            234,
+            700,
+            22
+           ]
+          },
+          "children": [
+           {
+            "id": 2222,
+            "role": "AXStaticText",
+            "attrs": {
+             "AXValue": "Song.mp3",
+             "AXFrame": [
+              180,
+              236,
+              670,
+              18
+             ]
+            }
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2290,
+    "role": "AXMenuBar",
+    "children": [
+     {
+      "id": 2291,
+      "role": "AXMenuBarItem",
+      "attrs": {
+       "AXTitle": "File"
+      },
+      "actions": [
+       "AXPress",
+       "AXCancel"
+      ],
+      "children": [
+       {
+        "id": 2292,
+        "role": "AXMenu",
+        "children": [
+         {
+          "id": 2293,
+          "role": "AXMenuItem",
+          "attrs": {
+           "AXTitle": "New Finder Window",
+           "AXEnabled": true,
+           "AXMenuItemCmdChar": "N",
+           "AXMenuItemCmdModifiers": 0
+          },
+          "actions": [
+           "AXPress",
+           "AXCancel"
+          ]
+         },
+         {
+          "id": 2294,
+          "role": "AXMenuItem",
+          "attrs": {
+           "AXTitle": "Rename",
+           "AXEnabled": false
+          },
+          "actions": [
+           "AXPress",
+           "AXCancel"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

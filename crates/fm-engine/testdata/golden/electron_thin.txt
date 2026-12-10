@@ -1,0 +1,4 @@
+window "Chatter" [w6001] app=Chatter focused
+ web area [m1]
+  text area "Message" [m2]
+Window frame: (0, 25) 1200x800 points. 3 of 5 elements shown (filter auto). Few elements (tree=thin): if a control you expect is missing, this app does not show it through accessibility; use mac_menu or mac_find for it, or mac_computer screenshot to see it and coordinates to act (Chromium and Electron trees are switched on by the first call that targets the app).

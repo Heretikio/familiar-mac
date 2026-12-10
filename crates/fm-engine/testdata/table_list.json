@@ -1,0 +1,2191 @@
+{
+ "app": {
+  "pid": 650,
+  "bundle_id": "com.example.ledger",
+  "name": "Ledger"
+ },
+ "root": {
+  "id": 100001,
+  "role": "AXApplication",
+  "attrs": {
+   "AXTitle": "Ledger",
+   "AXFocusedWindow": {
+    "el": 100002
+   }
+  },
+  "children": [
+   {
+    "id": 100002,
+    "role": "AXWindow",
+    "attrs": {
+     "AXTitle": "Invoices",
+     "AXSubrole": "AXStandardWindow",
+     "AXFrame": [
+      100,
+      100,
+      700,
+      300
+     ],
+     "AXMain": true
+    },
+    "actions": [
+     "AXRaise"
+    ],
+    "children": [
+     {
+      "id": 100003,
+      "role": "AXButton",
+      "attrs": {
+       "AXTitle": "New Invoice",
+       "AXFrame": [
+        600,
+        110,
+        100,
+        24
+       ]
+      },
+      "actions": [
+       "AXPress"
+      ]
+     },
+     {
+      "id": 100004,
+      "role": "AXScrollArea",
+      "attrs": {
+       "AXFrame": [
+        100,
+        138,
+        700,
+        262
+       ]
+      },
+      "children": [
+       {
+        "id": 100005,
+        "role": "AXGroup",
+        "attrs": {
+         "AXFrame": [
+          100,
+          138,
+          680,
+          22
+         ]
+        },
+        "children": [
+         {
+          "id": 100006,
+          "role": "AXButton",
+          "attrs": {
+           "AXSubrole": "AXSortButton",
+           "AXTitle": "Name",
+           "AXFrame": [
+            110,
+            138,
+            260,
+            22
+           ]
+          },
+          "actions": [
+           "AXPress"
+          ]
+         },
+         {
+          "id": 100007,
+          "role": "AXButton",
+          "attrs": {
+           "AXSubrole": "AXSortButton",
+           "AXTitle": "Date",
+           "AXFrame": [
+            370,
+            138,
+            140,
+            22
+           ]
+          },
+          "actions": [
+           "AXPress"
+          ]
+         },
+         {
+          "id": 100008,
+          "role": "AXButton",
+          "attrs": {
+           "AXSubrole": "AXSortButton",
+           "AXTitle": "Amount",
+           "AXFrame": [
+            510,
+            138,
+            160,
+            22
+           ]
+          },
+          "actions": [
+           "AXPress"
+          ]
+         }
+        ]
+       },
+       {
+        "id": 100010,
+        "role": "AXTable",
+        "attrs": {
+         "AXDescription": "Invoices",
+         "AXFrame": [
+          100,
+          160,
+          680,
+          11000
+         ]
+        },
+        "settable": [
+         "AXSelectedRows"
+        ],
+        "children": [
+         {
+          "id": 110000,
+          "role": "AXRow",
+          "attrs": {
+           "AXFrame": [
+            100,
+            160,
+            680,
+            22
+           ]
+          },
+          "settable": [
+           "AXSelected"
+          ],
+          "children": [
+           {
+            "id": 110001,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "NameCell",
+             "AXFrame": [
+              110,
+              160,
+              260,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110002,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "Invoice 1001",
+               "AXFrame": [
+                114,
+                162,
+                252,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110003,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "DateCell",
+             "AXFrame": [
+              370,
+              160,
+              140,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110004,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "1 Jan",
+               "AXFrame": [
+                374,
+                162,
+                132,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110005,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "AmountCell",
+             "AXFrame": [
+              510,
+              160,
+              160,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110006,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "$10.00",
+               "AXFrame": [
+                514,
+                162,
+                152,
+                18
+               ]
+              }
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": 110010,
+          "role": "AXRow",
+          "attrs": {
+           "AXFrame": [
+            100,
+            182,
+            680,
+            22
+           ]
+          },
+          "settable": [
+           "AXSelected"
+          ],
+          "children": [
+           {
+            "id": 110011,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "NameCell",
+             "AXFrame": [
+              110,
+              182,
+              260,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110012,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "Invoice 1002",
+               "AXFrame": [
+                114,
+                184,
+                252,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110013,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "DateCell",
+             "AXFrame": [
+              370,
+              182,
+              140,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110014,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "2 Feb",
+               "AXFrame": [
+                374,
+                184,
+                132,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110015,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "AmountCell",
+             "AXFrame": [
+              510,
+              182,
+              160,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110016,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "$47.00",
+               "AXFrame": [
+                514,
+                184,
+                152,
+                18
+               ]
+              }
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": 110020,
+          "role": "AXRow",
+          "attrs": {
+           "AXFrame": [
+            100,
+            204,
+            680,
+            22
+           ],
+           "AXSelected": true
+          },
+          "settable": [
+           "AXSelected"
+          ],
+          "children": [
+           {
+            "id": 110021,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "NameCell",
+             "AXFrame": [
+              110,
+              204,
+              260,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110022,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "Invoice 1003",
+               "AXFrame": [
+                114,
+                206,
+                252,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110023,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "DateCell",
+             "AXFrame": [
+              370,
+              204,
+              140,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110024,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "3 Mar",
+               "AXFrame": [
+                374,
+                206,
+                132,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110025,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "AmountCell",
+             "AXFrame": [
+              510,
+              204,
+              160,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110026,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "$84.00",
+               "AXFrame": [
+                514,
+                206,
+                152,
+                18
+               ]
+              }
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": 110030,
+          "role": "AXRow",
+          "attrs": {
+           "AXFrame": [
+            100,
+            226,
+            680,
+            22
+           ]
+          },
+          "settable": [
+           "AXSelected"
+          ],
+          "children": [
+           {
+            "id": 110031,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "NameCell",
+             "AXFrame": [
+              110,
+              226,
+              260,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110032,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "Invoice 1004",
+               "AXFrame": [
+                114,
+                228,
+                252,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110033,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "DateCell",
+             "AXFrame": [
+              370,
+              226,
+              140,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110034,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "4 Apr",
+               "AXFrame": [
+                374,
+                228,
+                132,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110035,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "AmountCell",
+             "AXFrame": [
+              510,
+              226,
+              160,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110036,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "$121.00",
+               "AXFrame": [
+                514,
+                228,
+                152,
+                18
+               ]
+              }
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": 110040,
+          "role": "AXRow",
+          "attrs": {
+           "AXFrame": [
+            100,
+            248,
+            680,
+            22
+           ]
+          },
+          "settable": [
+           "AXSelected"
+          ],
+          "children": [
+           {
+            "id": 110041,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "NameCell",
+             "AXFrame": [
+              110,
+              248,
+              260,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110042,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "Invoice 1005",
+               "AXFrame": [
+                114,
+                250,
+                252,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110043,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "DateCell",
+             "AXFrame": [
+              370,
+              248,
+              140,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110044,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "5 May",
+               "AXFrame": [
+                374,
+                250,
+                132,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110045,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "AmountCell",
+             "AXFrame": [
+              510,
+              248,
+              160,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110046,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "$158.00",
+               "AXFrame": [
+                514,
+                250,
+                152,
+                18
+               ]
+              }
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": 110050,
+          "role": "AXRow",
+          "attrs": {
+           "AXFrame": [
+            100,
+            270,
+            680,
+            22
+           ]
+          },
+          "settable": [
+           "AXSelected"
+          ],
+          "children": [
+           {
+            "id": 110051,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "NameCell",
+             "AXFrame": [
+              110,
+              270,
+              260,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110052,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "Invoice 1006",
+               "AXFrame": [
+                114,
+                272,
+                252,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110053,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "DateCell",
+             "AXFrame": [
+              370,
+              270,
+              140,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110054,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "6 Jun",
+               "AXFrame": [
+                374,
+                272,
+                132,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110055,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "AmountCell",
+             "AXFrame": [
+              510,
+              270,
+              160,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110056,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "$195.00",
+               "AXFrame": [
+                514,
+                272,
+                152,
+                18
+               ]
+              }
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": 110060,
+          "role": "AXRow",
+          "attrs": {
+           "AXFrame": [
+            100,
+            292,
+            680,
+            22
+           ]
+          },
+          "settable": [
+           "AXSelected"
+          ],
+          "children": [
+           {
+            "id": 110061,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "NameCell",
+             "AXFrame": [
+              110,
+              292,
+              260,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110062,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "Invoice 1007",
+               "AXFrame": [
+                114,
+                294,
+                252,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110063,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "DateCell",
+             "AXFrame": [
+              370,
+              292,
+              140,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110064,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "7 Jul",
+               "AXFrame": [
+                374,
+                294,
+                132,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110065,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "AmountCell",
+             "AXFrame": [
+              510,
+              292,
+              160,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110066,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "$232.00",
+               "AXFrame": [
+                514,
+                294,
+                152,
+                18
+               ]
+              }
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": 110070,
+          "role": "AXRow",
+          "attrs": {
+           "AXFrame": [
+            100,
+            314,
+            680,
+            22
+           ]
+          },
+          "settable": [
+           "AXSelected"
+          ],
+          "children": [
+           {
+            "id": 110071,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "NameCell",
+             "AXFrame": [
+              110,
+              314,
+              260,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110072,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "Invoice 1008",
+               "AXFrame": [
+                114,
+                316,
+                252,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110073,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "DateCell",
+             "AXFrame": [
+              370,
+              314,
+              140,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110074,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "8 Aug",
+               "AXFrame": [
+                374,
+                316,
+                132,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110075,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "AmountCell",
+             "AXFrame": [
+              510,
+              314,
+              160,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110076,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "$269.00",
+               "AXFrame": [
+                514,
+                316,
+                152,
+                18
+               ]
+              }
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": 110080,
+          "role": "AXRow",
+          "attrs": {
+           "AXFrame": [
+            100,
+            336,
+            680,
+            22
+           ]
+          },
+          "settable": [
+           "AXSelected"
+          ],
+          "children": [
+           {
+            "id": 110081,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "NameCell",
+             "AXFrame": [
+              110,
+              336,
+              260,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110082,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "Invoice 1009",
+               "AXFrame": [
+                114,
+                338,
+                252,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110083,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "DateCell",
+             "AXFrame": [
+              370,
+              336,
+              140,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110084,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "9 Sep",
+               "AXFrame": [
+                374,
+                338,
+                132,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110085,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "AmountCell",
+             "AXFrame": [
+              510,
+              336,
+              160,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110086,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "$306.00",
+               "AXFrame": [
+                514,
+                338,
+                152,
+                18
+               ]
+              }
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": 110090,
+          "role": "AXRow",
+          "attrs": {
+           "AXFrame": [
+            100,
+            358,
+            680,
+            22
+           ]
+          },
+          "settable": [
+           "AXSelected"
+          ],
+          "children": [
+           {
+            "id": 110091,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "NameCell",
+             "AXFrame": [
+              110,
+              358,
+              260,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110092,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "Invoice 1010",
+               "AXFrame": [
+                114,
+                360,
+                252,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110093,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "DateCell",
+             "AXFrame": [
+              370,
+              358,
+              140,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110094,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "10 Oct",
+               "AXFrame": [
+                374,
+                360,
+                132,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110095,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "AmountCell",
+             "AXFrame": [
+              510,
+              358,
+              160,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110096,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "$343.00",
+               "AXFrame": [
+                514,
+                360,
+                152,
+                18
+               ]
+              }
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": 110100,
+          "role": "AXRow",
+          "attrs": {
+           "AXFrame": [
+            100,
+            380,
+            680,
+            22
+           ]
+          },
+          "settable": [
+           "AXSelected"
+          ],
+          "children": [
+           {
+            "id": 110101,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "NameCell",
+             "AXFrame": [
+              110,
+              380,
+              260,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110102,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "Invoice 1011",
+               "AXFrame": [
+                114,
+                382,
+                252,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110103,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "DateCell",
+             "AXFrame": [
+              370,
+              380,
+              140,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110104,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "11 Nov",
+               "AXFrame": [
+                374,
+                382,
+                132,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110105,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "AmountCell",
+             "AXFrame": [
+              510,
+              380,
+              160,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110106,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "$380.00",
+               "AXFrame": [
+                514,
+                382,
+                152,
+                18
+               ]
+              }
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": 110110,
+          "role": "AXRow",
+          "attrs": {
+           "AXFrame": [
+            100,
+            402,
+            680,
+            22
+           ]
+          },
+          "settable": [
+           "AXSelected"
+          ],
+          "children": [
+           {
+            "id": 110111,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "NameCell",
+             "AXFrame": [
+              110,
+              402,
+              260,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110112,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "Invoice 1012",
+               "AXFrame": [
+                114,
+                404,
+                252,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110113,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "DateCell",
+             "AXFrame": [
+              370,
+              402,
+              140,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110114,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "12 Dec",
+               "AXFrame": [
+                374,
+                404,
+                132,
+                18
+               ]
+              }
+             }
+            ]
+           },
+           {
+            "id": 110115,
+            "role": "AXCell",
+            "attrs": {
+             "AXIdentifier": "AmountCell",
+             "AXFrame": [
+              510,
+              402,
+              160,
+              22
+             ]
+            },
+            "children": [
+             {
+              "id": 110116,
+              "role": "AXStaticText",
+              "attrs": {
+               "AXValue": "$417.00",
+               "AXFrame": [
+                514,
+                404,
+                152,
+                18
+               ]
+              }
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": 100020,
+          "role": "AXColumn",
+          "attrs": {
+           "AXTitle": "Name",
+           "AXFrame": [
+            110,
+            160,
+            260,
+            11000
+           ]
+          }
+         },
+         {
+          "id": 100021,
+          "role": "AXColumn",
+          "attrs": {
+           "AXTitle": "Date",
+           "AXFrame": [
+            370,
+            160,
+            140,
+            11000
+           ]
+          }
+         },
+         {
+          "id": 100022,
+          "role": "AXColumn",
+          "attrs": {
+           "AXTitle": "Amount",
+           "AXFrame": [
+            510,
+            160,
+            160,
+            11000
+           ]
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": 120000,
+    "role": "AXWindow",
+    "attrs": {
+     "AXTitle": "Projects",
+     "AXSubrole": "AXStandardWindow",
+     "AXFrame": [
+      900,
+      100,
+      600,
+      600
+     ]
+    },
+    "actions": [
+     "AXRaise"
+    ],
+    "children": [
+     {
+      "id": 120001,
+      "role": "AXOutline",
+      "attrs": {
+       "AXDescription": "Projects",
+       "AXFrame": [
+        900,
+        150,
+        580,
+        120
+       ]
+      },
+      "settable": [
+       "AXSelectedRows"
+      ],
+      "children": [
+       {
+        "id": 120100,
+        "role": "AXRow",
+        "attrs": {
+         "AXFrame": [
+          900,
+          150,
+          580,
+          24
+         ],
+         "AXDisclosureLevel": 0,
+         "AXDisclosing": true
+        },
+        "settable": [
+         "AXSelected"
+        ],
+        "children": [
+         {
+          "id": 120101,
+          "role": "AXCell",
+          "attrs": {
+           "AXFrame": [
+            900,
+            150,
+            380,
+            24
+           ]
+          },
+          "children": [
+           {
+            "id": 120109,
+            "role": "AXDisclosureTriangle",
+            "attrs": {
+             "AXValue": 1,
+             "AXFrame": [
+              910,
+              154,
+              14,
+              14
+             ]
+            },
+            "actions": [
+             "AXPress"
+            ]
+           },
+           {
+            "id": 120102,
+            "role": "AXStaticText",
+            "attrs": {
+             "AXValue": "Work",
+             "AXFrame": [
+              930,
+              153,
+              200,
+              18
+             ]
+            }
+           }
+          ]
+         },
+         {
+          "id": 120103,
+          "role": "AXCell",
+          "attrs": {
+           "AXFrame": [
+            1280,
+            150,
+            200,
+            24
+           ]
+          },
+          "children": [
+           {
+            "id": 120104,
+            "role": "AXStaticText",
+            "attrs": {
+             "AXValue": "Today",
+             "AXFrame": [
+              1284,
+              153,
+              190,
+              18
+             ]
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": 120110,
+        "role": "AXRow",
+        "attrs": {
+         "AXFrame": [
+          900,
+          174,
+          580,
+          24
+         ],
+         "AXDisclosureLevel": 1,
+         "AXDisclosing": false
+        },
+        "settable": [
+         "AXSelected"
+        ],
+        "children": [
+         {
+          "id": 120111,
+          "role": "AXCell",
+          "attrs": {
+           "AXFrame": [
+            900,
+            174,
+            380,
+            24
+           ]
+          },
+          "children": [
+           {
+            "id": 120119,
+            "role": "AXDisclosureTriangle",
+            "attrs": {
+             "AXValue": 0,
+             "AXFrame": [
+              926,
+              178,
+              14,
+              14
+             ]
+            },
+            "actions": [
+             "AXPress"
+            ]
+           },
+           {
+            "id": 120112,
+            "role": "AXStaticText",
+            "attrs": {
+             "AXValue": "Familiar",
+             "AXFrame": [
+              946,
+              177,
+              200,
+              18
+             ]
+            }
+           }
+          ]
+         },
+         {
+          "id": 120113,
+          "role": "AXCell",
+          "attrs": {
+           "AXFrame": [
+            1280,
+            174,
+            200,
+            24
+           ]
+          },
+          "children": [
+           {
+            "id": 120114,
+            "role": "AXStaticText",
+            "attrs": {
+             "AXValue": "Today",
+             "AXFrame": [
+              1284,
+              177,
+              190,
+              18
+             ]
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": 120120,
+        "role": "AXRow",
+        "attrs": {
+         "AXFrame": [
+          900,
+          198,
+          580,
+          24
+         ],
+         "AXDisclosureLevel": 1,
+         "AXDisclosing": true
+        },
+        "settable": [
+         "AXSelected"
+        ],
+        "children": [
+         {
+          "id": 120121,
+          "role": "AXCell",
+          "attrs": {
+           "AXFrame": [
+            900,
+            198,
+            380,
+            24
+           ]
+          },
+          "children": [
+           {
+            "id": 120129,
+            "role": "AXDisclosureTriangle",
+            "attrs": {
+             "AXValue": 1,
+             "AXFrame": [
+              926,
+              202,
+              14,
+              14
+             ]
+            },
+            "actions": [
+             "AXPress"
+            ]
+           },
+           {
+            "id": 120122,
+            "role": "AXStaticText",
+            "attrs": {
+             "AXValue": "Heretik",
+             "AXFrame": [
+              946,
+              201,
+              200,
+              18
+             ]
+            }
+           }
+          ]
+         },
+         {
+          "id": 120123,
+          "role": "AXCell",
+          "attrs": {
+           "AXFrame": [
+            1280,
+            198,
+            200,
+            24
+           ]
+          },
+          "children": [
+           {
+            "id": 120124,
+            "role": "AXStaticText",
+            "attrs": {
+             "AXValue": "Yesterday",
+             "AXFrame": [
+              1284,
+              201,
+              190,
+              18
+             ]
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": 120130,
+        "role": "AXRow",
+        "attrs": {
+         "AXFrame": [
+          900,
+          222,
+          580,
+          24
+         ],
+         "AXDisclosureLevel": 2,
+         "AXSelected": true
+        },
+        "settable": [
+         "AXSelected"
+        ],
+        "children": [
+         {
+          "id": 120131,
+          "role": "AXCell",
+          "attrs": {
+           "AXFrame": [
+            900,
+            222,
+            380,
+            24
+           ]
+          },
+          "children": [
+           {
+            "id": 120132,
+            "role": "AXStaticText",
+            "attrs": {
+             "AXValue": "notes.txt",
+             "AXFrame": [
+              962,
+              225,
+              200,
+              18
+             ]
+            }
+           }
+          ]
+         },
+         {
+          "id": 120133,
+          "role": "AXCell",
+          "attrs": {
+           "AXFrame": [
+            1280,
+            222,
+            200,
+            24
+           ]
+          },
+          "children": [
+           {
+            "id": 120134,
+            "role": "AXStaticText",
+            "attrs": {
+             "AXValue": "3 Dec",
+             "AXFrame": [
+              1284,
+              225,
+              190,
+              18
+             ]
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": 120140,
+        "role": "AXRow",
+        "attrs": {
+         "AXFrame": [
+          900,
+          246,
+          580,
+          24
+         ],
+         "AXDisclosureLevel": 0,
+         "AXDisclosing": false
+        },
+        "settable": [
+         "AXSelected"
+        ],
+        "children": [
+         {
+          "id": 120141,
+          "role": "AXCell",
+          "attrs": {
+           "AXFrame": [
+            900,
+            246,
+            380,
+            24
+           ]
+          },
+          "children": [
+           {
+            "id": 120149,
+            "role": "AXDisclosureTriangle",
+            "attrs": {
+             "AXValue": 0,
+             "AXFrame": [
+              910,
+              250,
+              14,
+              14
+             ]
+            },
+            "actions": [
+             "AXPress"
+            ]
+           },
+           {
+            "id": 120142,
+            "role": "AXStaticText",
+            "attrs": {
+             "AXValue": "Home",
+             "AXFrame": [
+              930,
+              249,
+              200,
+              18
+             ]
+            }
+           }
+          ]
+         },
+         {
+          "id": 120143,
+          "role": "AXCell",
+          "attrs": {
+           "AXFrame": [
+            1280,
+            246,
+            200,
+            24
+           ]
+          },
+          "children": [
+           {
+            "id": 120144,
+            "role": "AXStaticText",
+            "attrs": {
+             "AXValue": "1 Dec",
+             "AXFrame": [
+              1284,
+              249,
+              190,
+              18
+             ]
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": 120010,
+        "role": "AXColumn",
+        "attrs": {
+         "AXTitle": "Name",
+         "AXFrame": [
+          900,
+          150,
+          380,
+          120
+         ]
+        }
+       },
+       {
+        "id": 120011,
+        "role": "AXColumn",
+        "attrs": {
+         "AXTitle": "Modified",
+         "AXFrame": [
+          1280,
+          150,
+          200,
+          120
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "id": 130001,
+      "role": "AXList",
+      "attrs": {
+       "AXDescription": "Recents",
+       "AXFrame": [
+        900,
+        320,
+        580,
+        200
+       ]
+      },
+      "children": [
+       {
+        "id": 130100,
+        "role": "AXGroup",
+        "attrs": {
+         "AXFrame": [
+          900,
+          320,
+          580,
+          26
+         ]
+        },
+        "children": [
+         {
+          "id": 130101,
+          "role": "AXStaticText",
+          "attrs": {
+           "AXValue": "Letter.rtf",
+           "AXFrame": [
+            910,
+            324,
+            300,
+            18
+           ]
+          }
+         },
+         {
+          "id": 130102,
+          "role": "AXStaticText",
+          "attrs": {
+           "AXValue": "Today",
+           "AXFrame": [
+            1300,
+            324,
+            150,
+            18
+           ]
+          }
+         }
+        ]
+       },
+       {
+        "id": 130110,
+        "role": "AXGroup",
+        "attrs": {
+         "AXFrame": [
+          900,
+          346,
+          580,
+          26
+         ]
+        },
+        "children": [
+         {
+          "id": 130111,
+          "role": "AXStaticText",
+          "attrs": {
+           "AXValue": "Budget.numbers",
+           "AXFrame": [
+            910,
+            350,
+            300,
+            18
+           ]
+          }
+         },
+         {
+          "id": 130112,
+          "role": "AXStaticText",
+          "attrs": {
+           "AXValue": "Today",
+           "AXFrame": [
+            1300,
+            350,
+            150,
+            18
+           ]
+          }
+         }
+        ]
+       },
+       {
+        "id": 130120,
+        "role": "AXGroup",
+        "attrs": {
+         "AXFrame": [
+          900,
+          372,
+          580,
+          26
+         ]
+        },
+        "children": [
+         {
+          "id": 130121,
+          "role": "AXStaticText",
+          "attrs": {
+           "AXValue": "Draft",
+           "AXFrame": [
+            910,
+            376,
+            300,
+            18
+           ]
+          }
+         },
+         {
+          "id": 130122,
+          "role": "AXStaticText",
+          "attrs": {
+           "AXValue": "Monday",
+           "AXFrame": [
+            1300,
+            376,
+            150,
+            18
+           ]
+          }
+         }
+        ]
+       },
+       {
+        "id": 130130,
+        "role": "AXGroup",
+        "attrs": {
+         "AXFrame": [
+          900,
+          398,
+          580,
+          26
+         ]
+        },
+        "children": [
+         {
+          "id": 130131,
+          "role": "AXStaticText",
+          "attrs": {
+           "AXValue": "Draft",
+           "AXFrame": [
+            910,
+            402,
+            300,
+            18
+           ]
+          }
+         },
+         {
+          "id": 130132,
+          "role": "AXStaticText",
+          "attrs": {
+           "AXValue": "Monday",
+           "AXFrame": [
+            1300,
+            402,
+            150,
+            18
+           ]
+          }
+         }
+        ]
+       },
+       {
+        "id": 130140,
+        "role": "AXGroup",
+        "attrs": {
+         "AXFrame": [
+          900,
+          424,
+          580,
+          26
+         ]
+        },
+        "children": [
+         {
+          "id": 130141,
+          "role": "AXStaticText",
+          "attrs": {
+           "AXValue": "Draft",
+           "AXFrame": [
+            910,
+            428,
+            300,
+            18
+           ]
+          }
+         },
+         {
+          "id": 130142,
+          "role": "AXStaticText",
+          "attrs": {
+           "AXValue": "Monday",
+           "AXFrame": [
+            1300,
+            428,
+            150,
+            18
+           ]
+          }
+         }
+        ]
+       },
+       {
+        "id": 130150,
+        "role": "AXGroup",
+        "attrs": {
+         "AXFrame": [
+          900,
+          450,
+          580,
+          26
+         ]
+        },
+        "children": [
+         {
+          "id": 130151,
+          "role": "AXStaticText",
+          "attrs": {
+           "AXValue": "Draft",
+           "AXFrame": [
+            910,
+            454,
+            300,
+            18
+           ]
+          }
+         },
+         {
+          "id": 130152,
+          "role": "AXStaticText",
+          "attrs": {
+           "AXValue": "Monday",
+           "AXFrame": [
+            1300,
+            454,
+            150,
+            18
+           ]
+          }
+         }
+        ]
+       },
+       {
+        "id": 130160,
+        "role": "AXGroup",
+        "attrs": {
+         "AXFrame": [
+          900,
+          476,
+          580,
+          26
+         ]
+        },
+        "children": [
+         {
+          "id": 130161,
+          "role": "AXStaticText",
+          "attrs": {
+           "AXValue": "Photos",
+           "AXFrame": [
+            910,
+            480,
+            300,
+            18
+           ]
+          }
+         },
+         {
+          "id": 130162,
+          "role": "AXStaticText",
+          "attrs": {
+           "AXValue": "Sunday",
+           "AXFrame": [
+            1300,
+            480,
+            150,
+            18
+           ]
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

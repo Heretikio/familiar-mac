@@ -1,0 +1,19 @@
+window "Documents" [w4001] app=Finder focused
+ toolbar
+  button "Back" [m1]
+  button "Forward" [m2] disabled
+  search field "Search" [m3]
+ outline "Sidebar" [m4]
+  row 1 [m5]: "Desktop"
+  row 2 [m6] selected: "Documents"
+  row 3 [m7]: "Downloads"
+ outline "Files" [m8]
+  row 1 [m9]: "Letter.rtf"
+  row 2 [m10]: "Budget 2026.numbers"
+  row 3 [m11]: "Invoice 1042.pdf"
+  row 4 [m12]: "Notes.txt"
+  row 5 [m13]: "Photos"
+  row 6 [m14]: "Taxes"
+  ... 2 more rows: mac_read ref_id=m8 offset=6
+ text "8 items, 120 GB available"
+Window frame: (100, 100) 1000x600 points. 17 of 41 elements shown (filter auto).

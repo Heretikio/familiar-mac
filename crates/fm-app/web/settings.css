@@ -1,0 +1,26 @@
+/* The settings page; colours and base styles come from onboarding.css. */
+.notice { color: var(--muted); min-height: 1.4em; }
+.notice.error { color: var(--bad); }
+.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin: 8px 0 14px; }
+.tabs button {
+  border: none; background: none; color: var(--muted); padding: 6px 10px;
+  border-bottom: 2px solid transparent; font: inherit; cursor: default;
+}
+.tabs button[aria-selected="true"] { color: var(--text); border-bottom-color: var(--accent); }
+.field { margin-bottom: 14px; }
+.field label { display: block; font-weight: 600; margin-bottom: 4px; }
+.field.check { display: flex; gap: 8px; align-items: center; }
+.field.check label { display: inline; font-weight: normal; margin: 0; }
+.hint { color: var(--muted); font-size: 12px; margin-top: 4px; }
+select, input[type="text"], input[type="number"] {
+  font: inherit; padding: 3px 6px; border: 1px solid var(--line); border-radius: 6px;
+  background: var(--card); color: var(--text);
+}
+.list { list-style: none; padding: 0; margin: 0 0 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+.list li { display: flex; align-items: center; justify-content: space-between; padding: 5px 10px; border-top: 1px solid var(--line); }
+.list li:first-child { border-top: none; }
+.list li .sub { color: var(--muted); font-size: 12px; margin-left: 6px; }
+.list li.empty { color: var(--muted); }
+.list.fixed li { color: var(--muted); }
+.add { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 16px; }
+#held ul { margin: 4px 0 8px 18px; padding: 0; }

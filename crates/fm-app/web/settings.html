@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Familiar for Mac: settings</title>
+<link rel="stylesheet" href="onboarding.css">
+<link rel="stylesheet" href="settings.css">
+<script src="settings.js" defer></script>
+</head>
+<body>
+<main>
+  <h1>Settings</h1>
+  <p class="lead">Changes that make Familiar for Mac stricter apply at once. Changes that make it less strict wait for you in a confirmation panel, which only a real click or key press can approve.</p>
+
+  <div id="held" class="warning" hidden>
+    <p>Waiting for your confirmation:</p>
+    <ul id="held-list"></ul>
+    <button type="button" id="held-review">Review...</button>
+  </div>
+  <p id="notice" class="notice" role="status" aria-live="polite"></p>
+
+  <nav class="tabs" role="tablist">
+    <button type="button" role="tab" data-tab="general" aria-selected="true">General</button>
+    <button type="button" role="tab" data-tab="refused">Refused apps</button>
+    <button type="button" role="tab" data-tab="decisions">Decisions</button>
+    <button type="button" role="tab" data-tab="clients">Clients</button>
+    <button type="button" role="tab" data-tab="audit">Audit</button>
+  </nav>
+
+  <section class="tab" id="tab-general" role="tabpanel">
+    <div class="field">
+      <label for="approval">Approval</label>
+      <select id="approval">
+        <option value="automatic">Automatic: nothing asks</option>
+        <option value="ask_once_per_app">Ask once per app</option>
+        <option value="ask_every_time">Ask every time</option>
+      </select>
+      <p class="hint">In the ask modes, closing a window, quitting an app and menu items such as Delete, Erase, Empty Trash or Quit always ask.</p>
+    </div>
+    <div class="field">
+      <label for="ask_memory">"Allow for this app" lasts</label>
+      <select id="ask_memory">
+        <option value="this_session">Until the agent session ends</option>
+        <option value="until_revoked">Until I revoke it (Decisions)</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="takeover">Take-over of the real mouse and keyboard</label>
+      <select id="takeover">
+        <option value="allowed">Allowed, with the indicator and the stop key</option>
+        <option value="ask_first">Ask first</option>
+        <option value="never">Never</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="password_fields">Password fields</label>
+      <select id="password_fields">
+        <option value="never">Never typed into</option>
+        <option value="allow_typing">Agents may type into them (never read them)</option>
+      </select>
+      <p class="hint">Password fields are never read, under any setting.</p>
+    </div>
+    <div class="field">
+      <label for="activation">Bring an app forward for one step it allows only in front</label>
+      <select id="activation">
+        <option value="allow">Allow, only while I am idle, then give focus back</option>
+        <option value="never">Never</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="user_idle_ms">Idle time before that (milliseconds)</label>
+      <input type="number" id="user_idle_ms" min="0" step="100">
+    </div>
+  </section>
+
+  <section class="tab" id="tab-refused" role="tabpanel" hidden>
+    <h2>Apps</h2>
+    <ul class="list" id="refused-apps"></ul>
+    <div class="add">
+      <select id="running"><option value="">Pick a running app...</option></select>
+      <input type="text" id="add-id" placeholder="or a bundle id, e.g. com.example.app" aria-label="Bundle id">
+      <input type="text" id="add-label" placeholder="Name" aria-label="Name">
+      <button type="button" id="add-app">Add</button>
+    </div>
+    <h2>System Settings panes</h2>
+    <ul class="list" id="refused-panes"></ul>
+    <div class="add">
+      <input type="text" id="add-pane" placeholder="Pane name, e.g. Wallet &amp; Apple Pay" aria-label="Pane name">
+      <button type="button" id="add-pane-btn">Add</button>
+    </div>
+    <p><button type="button" id="restore" class="secondary">Restore defaults</button></p>
+    <h2>Always refused</h2>
+    <p class="hint">These are refused under every setting and cannot be removed.</p>
+    <ul class="list fixed" id="fixed"></ul>
+  </section>
+
+  <section class="tab" id="tab-decisions" role="tabpanel" hidden>
+    <p class="hint">Apps allowed with "Allow for this app" until revoked.</p>
+    <ul class="list" id="remembered"></ul>
+  </section>
+
+  <section class="tab" id="tab-clients" role="tabpanel" hidden>
+    <div class="field">
+      <label for="client_admission">New agent programs</label>
+      <select id="client_admission">
+        <option value="admit">Admit</option>
+        <option value="ask_once_per_program">Ask once per program</option>
+      </select>
+    </div>
+    <h2>Known programs</h2>
+    <ul class="list" id="clients"></ul>
+  </section>
+
+  <section class="tab" id="tab-audit" role="tabpanel" hidden>
+    <div class="field">
+      <label for="audit_retention_days">Keep the audit (days, at least 7)</label>
+      <input type="number" id="audit_retention_days" min="7" step="1">
+    </div>
+    <div class="field check">
+      <input type="checkbox" id="audit_lengths_only">
+      <label for="audit_lengths_only">Record only lengths of typed text</label>
+    </div>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,35 @@
+{
+  "id": "finder-rename-move",
+  "title": "Rename and move a file in Finder",
+  "group": "finder",
+  "app": "Finder",
+  "milestone": 1,
+  "surfaces": [
+    "mac"
+  ],
+  "prompt": "In Finder, open the folder $EVAL_DIR, rename draft.txt to final.txt, then move final.txt into the folder Done.",
+  "tools": [
+    "mac_open",
+    "mac_read",
+    "mac_find",
+    "mac_set_value",
+    "mac_press",
+    "mac_menu"
+  ],
+  "seed": {
+    "draft.txt": "fm-eval draft\n",
+    "Done/": ""
+  },
+  "checker": {
+    "files": [
+      {
+        "path": "$EVAL_DIR/Done/final.txt",
+        "contains": "fm-eval draft"
+      },
+      {
+        "path": "$EVAL_DIR/draft.txt",
+        "exists": false
+      }
+    ]
+  }
+}

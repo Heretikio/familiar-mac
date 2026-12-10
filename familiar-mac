@@ -1,0 +1,81 @@
+#!/bin/zsh
+# Familiar for Mac: one entry for building, testing and installing from this
+# checkout. See README.md.
+set -euo pipefail
+source "${0:A:h}/scripts/lib.zsh"
+cd "$REPO"
+
+usage() {
+  cat <<'USAGE'
+usage: ./familiar-mac <command> [args]
+
+  build       cargo build --release, then assemble and sign the dev bundle
+              in target/bundle/dev/
+  test        cargo test, lints, protocol tests (when tests/protocol has
+              node_modules), bundle tests
+  lint        scripts/lint.sh
+  check       scripts/check.sh (fmt, clippy, tests, lints, bundle, DR)
+  test-live   the live suite (cargo run -p fm-livetest)
+  eval        agent evals (cargo run -p fm-eval): offline | live | agent
+              --runner claude|pi [--dry-run] | list; see docs/EVALS.md
+  setup | update | doctor | uninstall
+              build the helper and run it with --repo <this checkout>
+  audit       the audit trail: list, show, follow, export (audit --help)
+USAGE
+}
+
+EXIT_SKIPPED=77
+
+cmd=${1:-help}
+(( $# )) && shift
+case $cmd in
+  build)
+    cargo build --release --workspace --bins
+    exec scripts/bundle.sh --variant dev --no-build "$@"
+    ;;
+  test)
+    cargo test --workspace
+    scripts/lint.sh
+    if [[ -d tests/protocol/node_modules ]]; then
+      (cd tests/protocol && npm test)
+    else
+      print -u2 -- "protocol tests: skipped (no tests/protocol/node_modules; run npm install there)"
+    fi
+    rc=0; scripts/test-bundle.sh || rc=$?
+    (( rc == 0 || rc == EXIT_SKIPPED )) || exit $rc
+    rc=0; cargo run -q -p fm-livetest -- bundle || rc=$?
+    if (( rc == EXIT_SKIPPED )); then
+      print -u2 -- "bundle tests (fm-livetest): skipped"
+    elif (( rc != 0 )); then
+      exit $rc
+    fi
+    ;;
+  lint)
+    exec scripts/lint.sh "$@"
+    ;;
+  check)
+    exec scripts/check.sh "$@"
+    ;;
+  test-live)
+    rc=0; cargo run -q -p fm-livetest -- "$@" || rc=$?
+    (( rc == EXIT_SKIPPED )) && { print -u2 -- "test-live: skipped"; exit 0 }
+    exit $rc
+    ;;
+  setup|update|doctor|uninstall)
+    cargo build --release -q -p fm-helper
+    exec "$REPO/target/release/familiar-mac" "$cmd" --repo "$REPO" "$@"
+    ;;
+  eval)
+    exec cargo run -q -p fm-eval -- "$@"
+    ;;
+  audit)
+    cargo build --release -q -p fm-helper
+    exec "$REPO/target/release/familiar-mac" audit "$@"
+    ;;
+  help|-h|--help)
+    usage
+    ;;
+  *)
+    print -u2 -- "unknown command: $cmd"; usage >&2; exit 2
+    ;;
+esac

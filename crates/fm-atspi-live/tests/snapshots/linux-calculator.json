@@ -1,0 +1,2162 @@
+{
+  "app": {
+    "pid": 1402723,
+    "bundle_id": "org.gnome.Calculator",
+    "name": "Calculator"
+  },
+  "root": {
+    "id": 1,
+    "role": "AXApplication",
+    "attrs": {
+      "AXDescription": "gnome-calculator",
+      "AXEnabled": true,
+      "AXIdentifier": "org.gnome.Calculator",
+      "AXRoleDescription": "application",
+      "AXTitle": "gnome-calculator"
+    },
+    "children": [
+      {
+        "id": 2,
+        "role": "AXWindow",
+        "attrs": {
+          "AXDescription": "Clear Display [Escape] Superscript Mode [Ctrl] Subscript Mode [Alt] Variables and Constants Additional Functions Divide [/] Multiply [*] Subtract [-] Add [+] Modulus Divide Percentage [%] Group [()] Calculate Result Mode Selection Close the window",
+          "AXEnabled": true,
+          "AXFocused": false,
+          "AXFrame": [
+            0.0,
+            0.0,
+            360.0,
+            616.0
+          ],
+          "AXIdentifier": "MathWindow",
+          "AXMinimized": false,
+          "AXModal": false,
+          "AXRoleDescription": "filler",
+          "AXSubrole": "AXStandardWindow",
+          "AXTitle": "Calculator"
+        },
+        "children": [
+          {
+            "id": 3,
+            "role": "AXGroup",
+            "attrs": {
+              "AXEnabled": true,
+              "AXFocused": false,
+              "AXFrame": [
+                0.0,
+                0.0,
+                360.0,
+                616.0
+              ],
+              "AXRoleDescription": "panel"
+            },
+            "children": [
+              {
+                "id": 4,
+                "role": "AXGroup",
+                "attrs": {
+                  "AXEnabled": true,
+                  "AXFocused": false,
+                  "AXFrame": [
+                    0.0,
+                    0.0,
+                    360.0,
+                    616.0
+                  ],
+                  "AXRoleDescription": "panel"
+                },
+                "children": [
+                  {
+                    "id": 5,
+                    "role": "AXGroup",
+                    "attrs": {
+                      "AXEnabled": true,
+                      "AXFocused": false,
+                      "AXFrame": [
+                        0.0,
+                        0.0,
+                        360.0,
+                        616.0
+                      ],
+                      "AXRoleDescription": "panel"
+                    },
+                    "children": [
+                      {
+                        "id": 6,
+                        "role": "AXGroup",
+                        "attrs": {
+                          "AXEnabled": true,
+                          "AXFocused": false,
+                          "AXFrame": [
+                            0.0,
+                            0.0,
+                            360.0,
+                            616.0
+                          ],
+                          "AXIdentifier": "___object_1___",
+                          "AXRoleDescription": "grouping"
+                        },
+                        "children": [
+                          {
+                            "id": 7,
+                            "role": "AXGroup",
+                            "attrs": {
+                              "AXEnabled": true,
+                              "AXFocused": false,
+                              "AXFrame": [
+                                0.0,
+                                46.0,
+                                360.0,
+                                570.0
+                              ],
+                              "AXIdentifier": "___object_2___",
+                              "AXRoleDescription": "grouping"
+                            },
+                            "children": [
+                              {
+                                "id": 8,
+                                "role": "AXGroup",
+                                "attrs": {
+                                  "AXEnabled": true,
+                                  "AXFocused": false,
+                                  "AXFrame": [
+                                    0.0,
+                                    46.0,
+                                    360.0,
+                                    570.0
+                                  ],
+                                  "AXIdentifier": "___object_3___",
+                                  "AXRoleDescription": "panel"
+                                },
+                                "children": [
+                                  {
+                                    "id": 9,
+                                    "role": "AXGroup",
+                                    "attrs": {
+                                      "AXEnabled": true,
+                                      "AXFocused": false,
+                                      "AXFrame": [
+                                        0.0,
+                                        46.0,
+                                        360.0,
+                                        310.0
+                                      ],
+                                      "AXIdentifier": "display_box",
+                                      "AXRoleDescription": "panel"
+                                    },
+                                    "children": [
+                                      {
+                                        "id": 10,
+                                        "role": "AXGroup",
+                                        "attrs": {
+                                          "AXEnabled": true,
+                                          "AXFocused": false,
+                                          "AXFrame": [
+                                            0.0,
+                                            46.0,
+                                            360.0,
+                                            241.0
+                                          ],
+                                          "AXIdentifier": "history",
+                                          "AXRoleDescription": "panel"
+                                        },
+                                        "children": [
+                                          {
+                                            "id": 11,
+                                            "role": "AXScrollArea",
+                                            "attrs": {
+                                              "AXEnabled": true,
+                                              "AXFocused": false,
+                                              "AXFrame": [
+                                                0.0,
+                                                46.0,
+                                                360.0,
+                                                241.0
+                                              ],
+                                              "AXIdentifier": "scrolled_window",
+                                              "AXRoleDescription": "scroll pane"
+                                            },
+                                            "settable": [
+                                              "AXFocused"
+                                            ],
+                                            "children": [
+                                              {
+                                                "id": 12,
+                                                "role": "AXGroup",
+                                                "attrs": {
+                                                  "AXEnabled": true,
+                                                  "AXFocused": false,
+                                                  "AXFrame": [
+                                                    0.0,
+                                                    46.0,
+                                                    360.0,
+                                                    241.0
+                                                  ],
+                                                  "AXIdentifier": "viewport",
+                                                  "AXRoleDescription": "panel"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "id": 13,
+                                                    "role": "AXList",
+                                                    "attrs": {
+                                                      "AXEnabled": true,
+                                                      "AXFocused": false,
+                                                      "AXFrame": [
+                                                        0.0,
+                                                        287.0,
+                                                        360.0,
+                                                        0.0
+                                                      ],
+                                                      "AXIdentifier": "listbox",
+                                                      "AXRoleDescription": "list"
+                                                    },
+                                                    "settable": [
+                                                      "AXFocused"
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "id": 14,
+                                        "role": "AXGroup",
+                                        "attrs": {
+                                          "AXEnabled": true,
+                                          "AXFocused": false,
+                                          "AXFrame": [
+                                            0.0,
+                                            287.0,
+                                            360.0,
+                                            69.0
+                                          ],
+                                          "AXIdentifier": "_display",
+                                          "AXRoleDescription": "panel"
+                                        },
+                                        "children": [
+                                          {
+                                            "id": 15,
+                                            "role": "AXGroup",
+                                            "attrs": {
+                                              "AXEnabled": true,
+                                              "AXFocused": false,
+                                              "AXFrame": [
+                                                0.0,
+                                                287.0,
+                                                360.0,
+                                                46.0
+                                              ],
+                                              "AXIdentifier": "___object_1___",
+                                              "AXRoleDescription": "panel"
+                                            },
+                                            "children": [
+                                              {
+                                                "id": 16,
+                                                "role": "AXScrollArea",
+                                                "attrs": {
+                                                  "AXEnabled": true,
+                                                  "AXFocused": false,
+                                                  "AXFrame": [
+                                                    0.0,
+                                                    287.0,
+                                                    314.0,
+                                                    46.0
+                                                  ],
+                                                  "AXIdentifier": "display_scrolled",
+                                                  "AXRoleDescription": "scroll pane"
+                                                },
+                                                "settable": [
+                                                  "AXFocused"
+                                                ],
+                                                "children": [
+                                                  {
+                                                    "id": 17,
+                                                    "role": "AXTextArea",
+                                                    "attrs": {
+                                                      "AXEnabled": true,
+                                                      "AXFocused": false,
+                                                      "AXFrame": [
+                                                        0.0,
+                                                        287.0,
+                                                        314.0,
+                                                        46.0
+                                                      ],
+                                                      "AXIdentifier": "source_view",
+                                                      "AXNumberOfCharacters": 0,
+                                                      "AXRoleDescription": "text",
+                                                      "AXValue": ""
+                                                    },
+                                                    "settable": [
+                                                      "AXValue",
+                                                      "AXSelectedText",
+                                                      "AXFocused"
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "id": 18,
+                                                "role": "AXButton",
+                                                "attrs": {
+                                                  "AXEnabled": true,
+                                                  "AXFocused": false,
+                                                  "AXFrame": [
+                                                    320.0,
+                                                    293.0,
+                                                    34.0,
+                                                    34.0
+                                                  ],
+                                                  "AXIdentifier": "backspace_button",
+                                                  "AXRoleDescription": "button",
+                                                  "AXTitle": "Backspace"
+                                                },
+                                                "actions": [
+                                                  "AXPress"
+                                                ],
+                                                "settable": [
+                                                  "AXFocused"
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "id": 19,
+                                            "role": "AXGroup",
+                                            "attrs": {
+                                              "AXEnabled": true,
+                                              "AXFocused": false,
+                                              "AXFrame": [
+                                                0.0,
+                                                333.0,
+                                                360.0,
+                                                22.0
+                                              ],
+                                              "AXIdentifier": "info_box",
+                                              "AXRoleDescription": "panel"
+                                            },
+                                            "children": [
+                                              {
+                                                "id": 20,
+                                                "role": "AXStaticText",
+                                                "attrs": {
+                                                  "AXEnabled": true,
+                                                  "AXFocused": false,
+                                                  "AXFrame": [
+                                                    0.0,
+                                                    333.0,
+                                                    360.0,
+                                                    22.0
+                                                  ],
+                                                  "AXIdentifier": "info_view",
+                                                  "AXNumberOfCharacters": 0,
+                                                  "AXRoleDescription": "text"
+                                                },
+                                                "settable": [
+                                                  "AXFocused"
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "id": 21,
+                                    "role": "AXGroup",
+                                    "attrs": {
+                                      "AXEnabled": true,
+                                      "AXFocused": false,
+                                      "AXFrame": [
+                                        0.0,
+                                        356.0,
+                                        360.0,
+                                        260.0
+                                      ],
+                                      "AXIdentifier": "_buttons",
+                                      "AXRoleDescription": "panel"
+                                    },
+                                    "children": [
+                                      {
+                                        "id": 22,
+                                        "role": "AXGroup",
+                                        "attrs": {
+                                          "AXEnabled": true,
+                                          "AXFocused": false,
+                                          "AXFrame": [
+                                            0.0,
+                                            356.0,
+                                            360.0,
+                                            260.0
+                                          ],
+                                          "AXRoleDescription": "grouping"
+                                        },
+                                        "children": [
+                                          {
+                                            "id": 23,
+                                            "role": "AXGroup",
+                                            "attrs": {
+                                              "AXEnabled": true,
+                                              "AXFocused": false,
+                                              "AXFrame": [
+                                                12.0,
+                                                368.0,
+                                                336.0,
+                                                236.0
+                                              ],
+                                              "AXRoleDescription": "panel"
+                                            },
+                                            "children": [
+                                              {
+                                                "id": 24,
+                                                "role": "AXGroup",
+                                                "attrs": {
+                                                  "AXEnabled": true,
+                                                  "AXFocused": false,
+                                                  "AXFrame": [
+                                                    24.0,
+                                                    380.0,
+                                                    336.0,
+                                                    236.0
+                                                  ],
+                                                  "AXIdentifier": "BasicButtonPanel",
+                                                  "AXRoleDescription": "panel"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "id": 25,
+                                                    "role": "AXGroup",
+                                                    "attrs": {
+                                                      "AXEnabled": true,
+                                                      "AXFocused": false,
+                                                      "AXFrame": [
+                                                        24.0,
+                                                        380.0,
+                                                        336.0,
+                                                        236.0
+                                                      ],
+                                                      "AXIdentifier": "basic",
+                                                      "AXRoleDescription": "panel"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "id": 26,
+                                                        "role": "AXButton",
+                                                        "attrs": {
+                                                          "AXDescription": "Clear Display [Escape]",
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            24.0,
+                                                            380.0,
+                                                            64.0,
+                                                            44.0
+                                                          ],
+                                                          "AXIdentifier": "calc_clear_button",
+                                                          "AXRoleDescription": "button",
+                                                          "AXTitle": "C"
+                                                        },
+                                                        "actions": [
+                                                          "AXPress"
+                                                        ],
+                                                        "settable": [
+                                                          "AXFocused"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "id": 27,
+                                                            "role": "AXStaticText",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                24.0,
+                                                                380.0,
+                                                                56.0,
+                                                                40.0
+                                                              ],
+                                                              "AXNumberOfCharacters": 1,
+                                                              "AXRoleDescription": "label",
+                                                              "AXValue": "C"
+                                                            },
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "id": 28,
+                                                        "role": "AXCheckBox",
+                                                        "attrs": {
+                                                          "AXDescription": "Superscript Mode [Ctrl]",
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            92.0,
+                                                            380.0,
+                                                            64.0,
+                                                            44.0
+                                                          ],
+                                                          "AXIdentifier": "calc_superscript_button",
+                                                          "AXRoleDescription": "toggle button",
+                                                          "AXSubrole": "AXToggle",
+                                                          "AXTitle": "↑n",
+                                                          "AXValue": 0
+                                                        },
+                                                        "actions": [
+                                                          "AXPress"
+                                                        ],
+                                                        "settable": [
+                                                          "AXValue",
+                                                          "AXFocused"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "id": 29,
+                                                            "role": "AXStaticText",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                92.0,
+                                                                380.0,
+                                                                56.0,
+                                                                40.0
+                                                              ],
+                                                              "AXNumberOfCharacters": 2,
+                                                              "AXRoleDescription": "label",
+                                                              "AXValue": "↑n"
+                                                            },
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "id": 30,
+                                                        "role": "AXCheckBox",
+                                                        "attrs": {
+                                                          "AXDescription": "Subscript Mode [Alt]",
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            160.0,
+                                                            380.0,
+                                                            64.0,
+                                                            44.0
+                                                          ],
+                                                          "AXIdentifier": "calc_subscript_button",
+                                                          "AXRoleDescription": "toggle button",
+                                                          "AXSubrole": "AXToggle",
+                                                          "AXTitle": "↓n",
+                                                          "AXValue": 0
+                                                        },
+                                                        "actions": [
+                                                          "AXPress"
+                                                        ],
+                                                        "settable": [
+                                                          "AXValue",
+                                                          "AXFocused"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "id": 31,
+                                                            "role": "AXStaticText",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                160.0,
+                                                                380.0,
+                                                                56.0,
+                                                                40.0
+                                                              ],
+                                                              "AXNumberOfCharacters": 2,
+                                                              "AXRoleDescription": "label",
+                                                              "AXValue": "↓n"
+                                                            },
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "id": 32,
+                                                        "role": "AXButton",
+                                                        "attrs": {
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            24.0,
+                                                            428.0,
+                                                            64.0,
+                                                            44.0
+                                                          ],
+                                                          "AXIdentifier": "calc_7_button",
+                                                          "AXRoleDescription": "button",
+                                                          "AXTitle": "7"
+                                                        },
+                                                        "actions": [
+                                                          "AXPress"
+                                                        ],
+                                                        "settable": [
+                                                          "AXFocused"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "id": 33,
+                                                            "role": "AXStaticText",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                24.0,
+                                                                428.0,
+                                                                56.0,
+                                                                40.0
+                                                              ],
+                                                              "AXNumberOfCharacters": 1,
+                                                              "AXRoleDescription": "label",
+                                                              "AXValue": "7"
+                                                            },
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "id": 34,
+                                                        "role": "AXButton",
+                                                        "attrs": {
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            92.0,
+                                                            428.0,
+                                                            64.0,
+                                                            44.0
+                                                          ],
+                                                          "AXIdentifier": "calc_8_button",
+                                                          "AXRoleDescription": "button",
+                                                          "AXTitle": "8"
+                                                        },
+                                                        "actions": [
+                                                          "AXPress"
+                                                        ],
+                                                        "settable": [
+                                                          "AXFocused"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "id": 35,
+                                                            "role": "AXStaticText",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                92.0,
+                                                                428.0,
+                                                                56.0,
+                                                                40.0
+                                                              ],
+                                                              "AXNumberOfCharacters": 1,
+                                                              "AXRoleDescription": "label",
+                                                              "AXValue": "8"
+                                                            },
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "id": 36,
+                                                        "role": "AXButton",
+                                                        "attrs": {
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            160.0,
+                                                            428.0,
+                                                            64.0,
+                                                            44.0
+                                                          ],
+                                                          "AXIdentifier": "calc_9_button",
+                                                          "AXRoleDescription": "button",
+                                                          "AXTitle": "9"
+                                                        },
+                                                        "actions": [
+                                                          "AXPress"
+                                                        ],
+                                                        "settable": [
+                                                          "AXFocused"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "id": 37,
+                                                            "role": "AXStaticText",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                160.0,
+                                                                428.0,
+                                                                56.0,
+                                                                40.0
+                                                              ],
+                                                              "AXNumberOfCharacters": 1,
+                                                              "AXRoleDescription": "label",
+                                                              "AXValue": "9"
+                                                            },
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "id": 38,
+                                                        "role": "AXButton",
+                                                        "attrs": {
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            24.0,
+                                                            476.0,
+                                                            64.0,
+                                                            44.0
+                                                          ],
+                                                          "AXIdentifier": "calc_4_button",
+                                                          "AXRoleDescription": "button",
+                                                          "AXTitle": "4"
+                                                        },
+                                                        "actions": [
+                                                          "AXPress"
+                                                        ],
+                                                        "settable": [
+                                                          "AXFocused"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "id": 39,
+                                                            "role": "AXStaticText",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                24.0,
+                                                                476.0,
+                                                                56.0,
+                                                                40.0
+                                                              ],
+                                                              "AXNumberOfCharacters": 1,
+                                                              "AXRoleDescription": "label",
+                                                              "AXValue": "4"
+                                                            },
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "id": 40,
+                                                        "role": "AXButton",
+                                                        "attrs": {
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            92.0,
+                                                            476.0,
+                                                            64.0,
+                                                            44.0
+                                                          ],
+                                                          "AXIdentifier": "calc_5_button",
+                                                          "AXRoleDescription": "button",
+                                                          "AXTitle": "5"
+                                                        },
+                                                        "actions": [
+                                                          "AXPress"
+                                                        ],
+                                                        "settable": [
+                                                          "AXFocused"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "id": 41,
+                                                            "role": "AXStaticText",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                92.0,
+                                                                476.0,
+                                                                56.0,
+                                                                40.0
+                                                              ],
+                                                              "AXNumberOfCharacters": 1,
+                                                              "AXRoleDescription": "label",
+                                                              "AXValue": "5"
+                                                            },
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "id": 42,
+                                                        "role": "AXButton",
+                                                        "attrs": {
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            160.0,
+                                                            476.0,
+                                                            64.0,
+                                                            44.0
+                                                          ],
+                                                          "AXIdentifier": "calc_6_button",
+                                                          "AXRoleDescription": "button",
+                                                          "AXTitle": "6"
+                                                        },
+                                                        "actions": [
+                                                          "AXPress"
+                                                        ],
+                                                        "settable": [
+                                                          "AXFocused"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "id": 43,
+                                                            "role": "AXStaticText",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                160.0,
+                                                                476.0,
+                                                                56.0,
+                                                                40.0
+                                                              ],
+                                                              "AXNumberOfCharacters": 1,
+                                                              "AXRoleDescription": "label",
+                                                              "AXValue": "6"
+                                                            },
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "id": 44,
+                                                        "role": "AXButton",
+                                                        "attrs": {
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            24.0,
+                                                            524.0,
+                                                            64.0,
+                                                            44.0
+                                                          ],
+                                                          "AXIdentifier": "calc_1_button",
+                                                          "AXRoleDescription": "button",
+                                                          "AXTitle": "1"
+                                                        },
+                                                        "actions": [
+                                                          "AXPress"
+                                                        ],
+                                                        "settable": [
+                                                          "AXFocused"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "id": 45,
+                                                            "role": "AXStaticText",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                24.0,
+                                                                524.0,
+                                                                56.0,
+                                                                40.0
+                                                              ],
+                                                              "AXNumberOfCharacters": 1,
+                                                              "AXRoleDescription": "label",
+                                                              "AXValue": "1"
+                                                            },
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "id": 46,
+                                                        "role": "AXButton",
+                                                        "attrs": {
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            92.0,
+                                                            524.0,
+                                                            64.0,
+                                                            44.0
+                                                          ],
+                                                          "AXIdentifier": "calc_2_button",
+                                                          "AXRoleDescription": "button",
+                                                          "AXTitle": "2"
+                                                        },
+                                                        "actions": [
+                                                          "AXPress"
+                                                        ],
+                                                        "settable": [
+                                                          "AXFocused"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "id": 47,
+                                                            "role": "AXStaticText",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                92.0,
+                                                                524.0,
+                                                                56.0,
+                                                                40.0
+                                                              ],
+                                                              "AXNumberOfCharacters": 1,
+                                                              "AXRoleDescription": "label",
+                                                              "AXValue": "2"
+                                                            },
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "id": 48,
+                                                        "role": "AXButton",
+                                                        "attrs": {
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            160.0,
+                                                            524.0,
+                                                            64.0,
+                                                            44.0
+                                                          ],
+                                                          "AXIdentifier": "calc_3_button",
+                                                          "AXRoleDescription": "button",
+                                                          "AXTitle": "3"
+                                                        },
+                                                        "actions": [
+                                                          "AXPress"
+                                                        ],
+                                                        "settable": [
+                                                          "AXFocused"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "id": 49,
+                                                            "role": "AXStaticText",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                160.0,
+                                                                524.0,
+                                                                56.0,
+                                                                40.0
+                                                              ],
+                                                              "AXNumberOfCharacters": 1,
+                                                              "AXRoleDescription": "label",
+                                                              "AXValue": "3"
+                                                            },
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "id": 50,
+                                                        "role": "AXButton",
+                                                        "attrs": {
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            24.0,
+                                                            572.0,
+                                                            64.0,
+                                                            44.0
+                                                          ],
+                                                          "AXIdentifier": "calc_0_button",
+                                                          "AXRoleDescription": "button",
+                                                          "AXTitle": "0"
+                                                        },
+                                                        "actions": [
+                                                          "AXPress"
+                                                        ],
+                                                        "settable": [
+                                                          "AXFocused"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "id": 51,
+                                                            "role": "AXStaticText",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                24.0,
+                                                                572.0,
+                                                                56.0,
+                                                                40.0
+                                                              ],
+                                                              "AXNumberOfCharacters": 1,
+                                                              "AXRoleDescription": "label",
+                                                              "AXValue": "0"
+                                                            },
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "id": 52,
+                                                        "role": "AXButton",
+                                                        "attrs": {
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            92.0,
+                                                            572.0,
+                                                            64.0,
+                                                            44.0
+                                                          ],
+                                                          "AXIdentifier": "calc_numeric_point_button",
+                                                          "AXRoleDescription": "button",
+                                                          "AXTitle": "."
+                                                        },
+                                                        "actions": [
+                                                          "AXPress"
+                                                        ],
+                                                        "settable": [
+                                                          "AXFocused"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "id": 53,
+                                                            "role": "AXStaticText",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                92.0,
+                                                                572.0,
+                                                                56.0,
+                                                                40.0
+                                                              ],
+                                                              "AXNumberOfCharacters": 1,
+                                                              "AXRoleDescription": "label",
+                                                              "AXValue": "."
+                                                            },
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "id": 54,
+                                                        "role": "AXButton",
+                                                        "attrs": {
+                                                          "AXDescription": "Variables and Constants",
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            160.0,
+                                                            572.0,
+                                                            64.0,
+                                                            44.0
+                                                          ],
+                                                          "AXIdentifier": "calc_memory_button",
+                                                          "AXRoleDescription": "button",
+                                                          "AXTitle": "x"
+                                                        },
+                                                        "children": [
+                                                          {
+                                                            "id": 55,
+                                                            "role": "AXCheckBox",
+                                                            "attrs": {
+                                                              "AXDescription": "Variables and Constants",
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                160.0,
+                                                                572.0,
+                                                                64.0,
+                                                                44.0
+                                                              ],
+                                                              "AXRoleDescription": "toggle button",
+                                                              "AXSubrole": "AXToggle",
+                                                              "AXTitle": "x",
+                                                              "AXValue": 0
+                                                            },
+                                                            "actions": [
+                                                              "AXPress"
+                                                            ],
+                                                            "settable": [
+                                                              "AXValue",
+                                                              "AXFocused"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "id": 56,
+                                                                "role": "AXGroup",
+                                                                "attrs": {
+                                                                  "AXEnabled": true,
+                                                                  "AXFocused": false,
+                                                                  "AXFrame": [
+                                                                    160.0,
+                                                                    572.0,
+                                                                    56.0,
+                                                                    40.0
+                                                                  ],
+                                                                  "AXRoleDescription": "panel"
+                                                                },
+                                                                "children": [
+                                                                  {
+                                                                    "id": 57,
+                                                                    "role": "AXStaticText",
+                                                                    "attrs": {
+                                                                      "AXEnabled": true,
+                                                                      "AXFocused": false,
+                                                                      "AXFrame": [
+                                                                        160.0,
+                                                                        572.0,
+                                                                        36.0,
+                                                                        40.0
+                                                                      ],
+                                                                      "AXNumberOfCharacters": 1,
+                                                                      "AXRoleDescription": "label",
+                                                                      "AXValue": "x"
+                                                                    },
+                                                                    "settable": [
+                                                                      "AXFocused"
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "id": 58,
+                                                                    "role": "AXGroup",
+                                                                    "attrs": {
+                                                                      "AXEnabled": true,
+                                                                      "AXFocused": false,
+                                                                      "AXFrame": [
+                                                                        200.0,
+                                                                        572.0,
+                                                                        16.0,
+                                                                        40.0
+                                                                      ],
+                                                                      "AXRoleDescription": "panel"
+                                                                    }
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "id": 59,
+                                                        "role": "AXButton",
+                                                        "attrs": {
+                                                          "AXDescription": "Additional Functions",
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            228.0,
+                                                            572.0,
+                                                            64.0,
+                                                            44.0
+                                                          ],
+                                                          "AXIdentifier": "calc_function_button",
+                                                          "AXRoleDescription": "button",
+                                                          "AXTitle": "f(x)"
+                                                        },
+                                                        "children": [
+                                                          {
+                                                            "id": 60,
+                                                            "role": "AXCheckBox",
+                                                            "attrs": {
+                                                              "AXDescription": "Additional Functions",
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                228.0,
+                                                                572.0,
+                                                                64.0,
+                                                                44.0
+                                                              ],
+                                                              "AXRoleDescription": "toggle button",
+                                                              "AXSubrole": "AXToggle",
+                                                              "AXTitle": "f(x)",
+                                                              "AXValue": 0
+                                                            },
+                                                            "actions": [
+                                                              "AXPress"
+                                                            ],
+                                                            "settable": [
+                                                              "AXValue",
+                                                              "AXFocused"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "id": 61,
+                                                                "role": "AXGroup",
+                                                                "attrs": {
+                                                                  "AXEnabled": true,
+                                                                  "AXFocused": false,
+                                                                  "AXFrame": [
+                                                                    228.0,
+                                                                    572.0,
+                                                                    56.0,
+                                                                    40.0
+                                                                  ],
+                                                                  "AXRoleDescription": "panel"
+                                                                },
+                                                                "children": [
+                                                                  {
+                                                                    "id": 62,
+                                                                    "role": "AXStaticText",
+                                                                    "attrs": {
+                                                                      "AXEnabled": true,
+                                                                      "AXFocused": false,
+                                                                      "AXFrame": [
+                                                                        228.0,
+                                                                        572.0,
+                                                                        36.0,
+                                                                        40.0
+                                                                      ],
+                                                                      "AXNumberOfCharacters": 4,
+                                                                      "AXRoleDescription": "label",
+                                                                      "AXValue": "f(x)"
+                                                                    },
+                                                                    "settable": [
+                                                                      "AXFocused"
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "id": 63,
+                                                                    "role": "AXGroup",
+                                                                    "attrs": {
+                                                                      "AXEnabled": true,
+                                                                      "AXFocused": false,
+                                                                      "AXFrame": [
+                                                                        268.0,
+                                                                        572.0,
+                                                                        16.0,
+                                                                        40.0
+                                                                      ],
+                                                                      "AXRoleDescription": "panel"
+                                                                    }
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "id": 64,
+                                                        "role": "AXButton",
+                                                        "attrs": {
+                                                          "AXDescription": "Divide [/]",
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            228.0,
+                                                            380.0,
+                                                            64.0,
+                                                            44.0
+                                                          ],
+                                                          "AXIdentifier": "calc_divide_button",
+                                                          "AXRoleDescription": "button",
+                                                          "AXTitle": "÷"
+                                                        },
+                                                        "actions": [
+                                                          "AXPress"
+                                                        ],
+                                                        "settable": [
+                                                          "AXFocused"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "id": 65,
+                                                            "role": "AXStaticText",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                228.0,
+                                                                380.0,
+                                                                56.0,
+                                                                40.0
+                                                              ],
+                                                              "AXNumberOfCharacters": 1,
+                                                              "AXRoleDescription": "label",
+                                                              "AXValue": "÷"
+                                                            },
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "id": 66,
+                                                        "role": "AXButton",
+                                                        "attrs": {
+                                                          "AXDescription": "Multiply [*]",
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            228.0,
+                                                            428.0,
+                                                            64.0,
+                                                            44.0
+                                                          ],
+                                                          "AXIdentifier": "calc_multiply_button",
+                                                          "AXRoleDescription": "button",
+                                                          "AXTitle": "×"
+                                                        },
+                                                        "actions": [
+                                                          "AXPress"
+                                                        ],
+                                                        "settable": [
+                                                          "AXFocused"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "id": 67,
+                                                            "role": "AXStaticText",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                228.0,
+                                                                428.0,
+                                                                56.0,
+                                                                40.0
+                                                              ],
+                                                              "AXNumberOfCharacters": 1,
+                                                              "AXRoleDescription": "label",
+                                                              "AXValue": "×"
+                                                            },
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "id": 68,
+                                                        "role": "AXButton",
+                                                        "attrs": {
+                                                          "AXDescription": "Subtract [-]",
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            228.0,
+                                                            476.0,
+                                                            64.0,
+                                                            44.0
+                                                          ],
+                                                          "AXIdentifier": "calc_subtract_button",
+                                                          "AXRoleDescription": "button",
+                                                          "AXTitle": "−"
+                                                        },
+                                                        "actions": [
+                                                          "AXPress"
+                                                        ],
+                                                        "settable": [
+                                                          "AXFocused"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "id": 69,
+                                                            "role": "AXStaticText",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                228.0,
+                                                                476.0,
+                                                                56.0,
+                                                                40.0
+                                                              ],
+                                                              "AXNumberOfCharacters": 1,
+                                                              "AXRoleDescription": "label",
+                                                              "AXValue": "−"
+                                                            },
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "id": 70,
+                                                        "role": "AXButton",
+                                                        "attrs": {
+                                                          "AXDescription": "Add [+]",
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            228.0,
+                                                            524.0,
+                                                            64.0,
+                                                            44.0
+                                                          ],
+                                                          "AXIdentifier": "calc_add_button",
+                                                          "AXRoleDescription": "button",
+                                                          "AXTitle": "+"
+                                                        },
+                                                        "actions": [
+                                                          "AXPress"
+                                                        ],
+                                                        "settable": [
+                                                          "AXFocused"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "id": 71,
+                                                            "role": "AXStaticText",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                228.0,
+                                                                524.0,
+                                                                56.0,
+                                                                40.0
+                                                              ],
+                                                              "AXNumberOfCharacters": 1,
+                                                              "AXRoleDescription": "label",
+                                                              "AXValue": "+"
+                                                            },
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "id": 72,
+                                                        "role": "AXButton",
+                                                        "attrs": {
+                                                          "AXDescription": "Modulus Divide",
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            296.0,
+                                                            380.0,
+                                                            64.0,
+                                                            44.0
+                                                          ],
+                                                          "AXIdentifier": "calc_modulus_divide_button",
+                                                          "AXRoleDescription": "button",
+                                                          "AXTitle": "mod"
+                                                        },
+                                                        "actions": [
+                                                          "AXPress"
+                                                        ],
+                                                        "settable": [
+                                                          "AXFocused"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "id": 73,
+                                                            "role": "AXStaticText",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                296.0,
+                                                                380.0,
+                                                                56.0,
+                                                                40.0
+                                                              ],
+                                                              "AXNumberOfCharacters": 3,
+                                                              "AXRoleDescription": "label",
+                                                              "AXValue": "mod"
+                                                            },
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "id": 74,
+                                                        "role": "AXButton",
+                                                        "attrs": {
+                                                          "AXDescription": "Percentage [%]",
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            296.0,
+                                                            428.0,
+                                                            64.0,
+                                                            44.0
+                                                          ],
+                                                          "AXIdentifier": "calc_percentage_button",
+                                                          "AXRoleDescription": "button",
+                                                          "AXTitle": "%"
+                                                        },
+                                                        "actions": [
+                                                          "AXPress"
+                                                        ],
+                                                        "settable": [
+                                                          "AXFocused"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "id": 75,
+                                                            "role": "AXStaticText",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                296.0,
+                                                                428.0,
+                                                                56.0,
+                                                                40.0
+                                                              ],
+                                                              "AXNumberOfCharacters": 1,
+                                                              "AXRoleDescription": "label",
+                                                              "AXValue": "%"
+                                                            },
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "id": 76,
+                                                        "role": "AXButton",
+                                                        "attrs": {
+                                                          "AXDescription": "Group [()]",
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            296.0,
+                                                            476.0,
+                                                            64.0,
+                                                            44.0
+                                                          ],
+                                                          "AXIdentifier": "calc_group_button",
+                                                          "AXRoleDescription": "button",
+                                                          "AXTitle": "‎( )"
+                                                        },
+                                                        "actions": [
+                                                          "AXPress"
+                                                        ],
+                                                        "settable": [
+                                                          "AXFocused"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "id": 77,
+                                                            "role": "AXStaticText",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                296.0,
+                                                                476.0,
+                                                                56.0,
+                                                                40.0
+                                                              ],
+                                                              "AXNumberOfCharacters": 4,
+                                                              "AXRoleDescription": "label",
+                                                              "AXValue": "‎( )"
+                                                            },
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      },
+                                                      {
+                                                        "id": 78,
+                                                        "role": "AXButton",
+                                                        "attrs": {
+                                                          "AXDescription": "Calculate Result",
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            296.0,
+                                                            524.0,
+                                                            64.0,
+                                                            92.0
+                                                          ],
+                                                          "AXIdentifier": "calc_result_button",
+                                                          "AXRoleDescription": "button",
+                                                          "AXTitle": "="
+                                                        },
+                                                        "actions": [
+                                                          "AXPress"
+                                                        ],
+                                                        "settable": [
+                                                          "AXFocused"
+                                                        ],
+                                                        "children": [
+                                                          {
+                                                            "id": 79,
+                                                            "role": "AXStaticText",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                296.0,
+                                                                524.0,
+                                                                56.0,
+                                                                88.0
+                                                              ],
+                                                              "AXNumberOfCharacters": 1,
+                                                              "AXRoleDescription": "label",
+                                                              "AXValue": "="
+                                                            },
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "id": 80,
+                            "role": "AXGroup",
+                            "attrs": {
+                              "AXEnabled": true,
+                              "AXFocused": false,
+                              "AXFrame": [
+                                0.0,
+                                0.0,
+                                360.0,
+                                46.0
+                              ],
+                              "AXRoleDescription": "grouping"
+                            },
+                            "children": [
+                              {
+                                "id": 81,
+                                "role": "AXGroup",
+                                "attrs": {
+                                  "AXEnabled": true,
+                                  "AXFocused": false,
+                                  "AXFrame": [
+                                    0.0,
+                                    0.0,
+                                    360.0,
+                                    46.0
+                                  ],
+                                  "AXRoleDescription": "panel"
+                                },
+                                "children": [
+                                  {
+                                    "id": 82,
+                                    "role": "AXGroup",
+                                    "attrs": {
+                                      "AXEnabled": true,
+                                      "AXFocused": false,
+                                      "AXFrame": [
+                                        0.0,
+                                        0.0,
+                                        360.0,
+                                        46.0
+                                      ],
+                                      "AXRoleDescription": "panel"
+                                    },
+                                    "children": [
+                                      {
+                                        "id": 83,
+                                        "role": "AXGroup",
+                                        "attrs": {
+                                          "AXEnabled": true,
+                                          "AXFocused": false,
+                                          "AXFrame": [
+                                            -1.0,
+                                            0.0,
+                                            362.0,
+                                            46.0
+                                          ],
+                                          "AXIdentifier": "headerbar",
+                                          "AXRoleDescription": "grouping"
+                                        },
+                                        "children": [
+                                          {
+                                            "id": 84,
+                                            "role": "AXGroup",
+                                            "attrs": {
+                                              "AXEnabled": true,
+                                              "AXFocused": false,
+                                              "AXFrame": [
+                                                -1.0,
+                                                0.0,
+                                                362.0,
+                                                46.0
+                                              ],
+                                              "AXRoleDescription": "panel"
+                                            },
+                                            "children": [
+                                              {
+                                                "id": 85,
+                                                "role": "AXGroup",
+                                                "attrs": {
+                                                  "AXEnabled": true,
+                                                  "AXFocused": false,
+                                                  "AXFrame": [
+                                                    -1.0,
+                                                    0.0,
+                                                    362.0,
+                                                    46.0
+                                                  ],
+                                                  "AXRoleDescription": "panel"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "id": 86,
+                                                    "role": "AXGroup",
+                                                    "attrs": {
+                                                      "AXEnabled": true,
+                                                      "AXFocused": false,
+                                                      "AXFrame": [
+                                                        -1.0,
+                                                        0.0,
+                                                        80.0,
+                                                        34.0
+                                                      ],
+                                                      "AXRoleDescription": "panel"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "id": 87,
+                                                        "role": "AXGroup",
+                                                        "attrs": {
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            -1.0,
+                                                            0.0,
+                                                            74.0,
+                                                            34.0
+                                                          ],
+                                                          "AXRoleDescription": "panel"
+                                                        },
+                                                        "children": [
+                                                          {
+                                                            "id": 88,
+                                                            "role": "AXButton",
+                                                            "attrs": {
+                                                              "AXEnabled": false,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                -1.0,
+                                                                0.0,
+                                                                34.0,
+                                                                34.0
+                                                              ],
+                                                              "AXIdentifier": "undo_button",
+                                                              "AXRoleDescription": "button",
+                                                              "AXTitle": "Undo"
+                                                            },
+                                                            "actions": [
+                                                              "AXPress"
+                                                            ],
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          },
+                                                          {
+                                                            "id": 89,
+                                                            "role": "AXButton",
+                                                            "attrs": {
+                                                              "AXEnabled": false,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                39.0,
+                                                                0.0,
+                                                                34.0,
+                                                                34.0
+                                                              ],
+                                                              "AXIdentifier": "redo_button",
+                                                              "AXRoleDescription": "button",
+                                                              "AXTitle": "Redo"
+                                                            },
+                                                            "actions": [
+                                                              "AXPress"
+                                                            ],
+                                                            "settable": [
+                                                              "AXFocused"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "id": 90,
+                                                    "role": "AXGroup",
+                                                    "attrs": {
+                                                      "AXEnabled": true,
+                                                      "AXFocused": false,
+                                                      "AXFrame": [
+                                                        134.0,
+                                                        0.0,
+                                                        78.0,
+                                                        34.0
+                                                      ],
+                                                      "AXRoleDescription": "panel"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "id": 91,
+                                                        "role": "AXButton",
+                                                        "attrs": {
+                                                          "AXDescription": "Mode Selection",
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            134.0,
+                                                            0.0,
+                                                            78.0,
+                                                            34.0
+                                                          ],
+                                                          "AXIdentifier": "menu_button",
+                                                          "AXRoleDescription": "button",
+                                                          "AXTitle": "Basic"
+                                                        },
+                                                        "children": [
+                                                          {
+                                                            "id": 92,
+                                                            "role": "AXCheckBox",
+                                                            "attrs": {
+                                                              "AXDescription": "Mode Selection",
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                134.0,
+                                                                0.0,
+                                                                78.0,
+                                                                34.0
+                                                              ],
+                                                              "AXRoleDescription": "toggle button",
+                                                              "AXSubrole": "AXToggle",
+                                                              "AXTitle": "Basic",
+                                                              "AXValue": 0
+                                                            },
+                                                            "actions": [
+                                                              "AXPress"
+                                                            ],
+                                                            "settable": [
+                                                              "AXValue",
+                                                              "AXFocused"
+                                                            ],
+                                                            "children": [
+                                                              {
+                                                                "id": 93,
+                                                                "role": "AXGroup",
+                                                                "attrs": {
+                                                                  "AXEnabled": true,
+                                                                  "AXFocused": false,
+                                                                  "AXFrame": [
+                                                                    134.0,
+                                                                    0.0,
+                                                                    60.0,
+                                                                    24.0
+                                                                  ],
+                                                                  "AXRoleDescription": "panel"
+                                                                },
+                                                                "children": [
+                                                                  {
+                                                                    "id": 94,
+                                                                    "role": "AXStaticText",
+                                                                    "attrs": {
+                                                                      "AXEnabled": true,
+                                                                      "AXFocused": false,
+                                                                      "AXFrame": [
+                                                                        134.0,
+                                                                        0.0,
+                                                                        40.0,
+                                                                        24.0
+                                                                      ],
+                                                                      "AXNumberOfCharacters": 5,
+                                                                      "AXRoleDescription": "label",
+                                                                      "AXValue": "Basic"
+                                                                    },
+                                                                    "settable": [
+                                                                      "AXFocused"
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "id": 95,
+                                                                    "role": "AXGroup",
+                                                                    "attrs": {
+                                                                      "AXEnabled": true,
+                                                                      "AXFocused": false,
+                                                                      "AXFrame": [
+                                                                        178.0,
+                                                                        0.0,
+                                                                        16.0,
+                                                                        24.0
+                                                                      ],
+                                                                      "AXRoleDescription": "panel"
+                                                                    }
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "id": 96,
+                                                    "role": "AXGroup",
+                                                    "attrs": {
+                                                      "AXEnabled": true,
+                                                      "AXFocused": false,
+                                                      "AXFrame": [
+                                                        267.0,
+                                                        0.0,
+                                                        80.0,
+                                                        34.0
+                                                      ],
+                                                      "AXRoleDescription": "panel"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "id": 97,
+                                                        "role": "AXGroup",
+                                                        "attrs": {
+                                                          "AXEnabled": true,
+                                                          "AXFocused": false,
+                                                          "AXFrame": [
+                                                            273.0,
+                                                            0.0,
+                                                            74.0,
+                                                            34.0
+                                                          ],
+                                                          "AXRoleDescription": "panel"
+                                                        },
+                                                        "children": [
+                                                          {
+                                                            "id": 98,
+                                                            "role": "AXButton",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                273.0,
+                                                                0.0,
+                                                                34.0,
+                                                                34.0
+                                                              ],
+                                                              "AXIdentifier": "primary_menu_button",
+                                                              "AXRoleDescription": "button",
+                                                              "AXTitle": "Main Menu"
+                                                            },
+                                                            "children": [
+                                                              {
+                                                                "id": 99,
+                                                                "role": "AXCheckBox",
+                                                                "attrs": {
+                                                                  "AXEnabled": true,
+                                                                  "AXFocused": false,
+                                                                  "AXFrame": [
+                                                                    273.0,
+                                                                    0.0,
+                                                                    34.0,
+                                                                    34.0
+                                                                  ],
+                                                                  "AXRoleDescription": "toggle button",
+                                                                  "AXSubrole": "AXToggle",
+                                                                  "AXTitle": "Main Menu",
+                                                                  "AXValue": 0
+                                                                },
+                                                                "actions": [
+                                                                  "AXPress"
+                                                                ],
+                                                                "settable": [
+                                                                  "AXValue",
+                                                                  "AXFocused"
+                                                                ],
+                                                                "children": [
+                                                                  {
+                                                                    "id": 100,
+                                                                    "role": "AXGroup",
+                                                                    "attrs": {
+                                                                      "AXEnabled": true,
+                                                                      "AXFocused": false,
+                                                                      "AXFrame": [
+                                                                        277.0,
+                                                                        0.0,
+                                                                        16.0,
+                                                                        24.0
+                                                                      ],
+                                                                      "AXRoleDescription": "panel"
+                                                                    }
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          },
+                                                          {
+                                                            "id": 101,
+                                                            "role": "AXGroup",
+                                                            "attrs": {
+                                                              "AXEnabled": true,
+                                                              "AXFocused": false,
+                                                              "AXFrame": [
+                                                                313.0,
+                                                                0.0,
+                                                                34.0,
+                                                                34.0
+                                                              ],
+                                                              "AXRoleDescription": "grouping"
+                                                            },
+                                                            "children": [
+                                                              {
+                                                                "id": 102,
+                                                                "role": "AXButton",
+                                                                "attrs": {
+                                                                  "AXDescription": "Close the window",
+                                                                  "AXEnabled": true,
+                                                                  "AXFocused": false,
+                                                                  "AXFrame": [
+                                                                    313.0,
+                                                                    0.0,
+                                                                    34.0,
+                                                                    34.0
+                                                                  ],
+                                                                  "AXRoleDescription": "button",
+                                                                  "AXTitle": "Close"
+                                                                },
+                                                                "actions": [
+                                                                  "AXPress"
+                                                                ],
+                                                                "settable": [
+                                                                  "AXFocused"
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "id": 103,
+                            "role": "AXGroup",
+                            "attrs": {
+                              "AXEnabled": true,
+                              "AXFocused": false,
+                              "AXFrame": [
+                                0.0,
+                                616.0,
+                                360.0,
+                                0.0
+                              ],
+                              "AXRoleDescription": "grouping"
+                            },
+                            "children": [
+                              {
+                                "id": 104,
+                                "role": "AXGroup",
+                                "attrs": {
+                                  "AXEnabled": true,
+                                  "AXFocused": false,
+                                  "AXFrame": [
+                                    0.0,
+                                    616.0,
+                                    360.0,
+                                    0.0
+                                  ],
+                                  "AXRoleDescription": "panel"
+                                },
+                                "children": [
+                                  {
+                                    "id": 105,
+                                    "role": "AXGroup",
+                                    "attrs": {
+                                      "AXEnabled": true,
+                                      "AXFocused": false,
+                                      "AXFrame": [
+                                        0.0,
+                                        616.0,
+                                        360.0,
+                                        0.0
+                                      ],
+                                      "AXRoleDescription": "panel"
+                                    }
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

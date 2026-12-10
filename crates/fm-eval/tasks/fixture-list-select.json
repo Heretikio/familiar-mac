@@ -1,0 +1,52 @@
+{
+  "id": "fixture-list-select",
+  "title": "Select a table row",
+  "group": "fixture",
+  "app": "Familiar Fixture",
+  "milestone": 1,
+  "surfaces": [
+    "mac"
+  ],
+  "prompt": "In Familiar Fixture, window \"Fixture List\", select the row Invoice 1003 in the Invoices table.",
+  "tools": [
+    "mac_context",
+    "mac_find",
+    "mac_press"
+  ],
+  "script": [
+    {
+      "tool": "mac_context",
+      "args": {
+        "app": "$app"
+      },
+      "bind": {
+        "list": "w:Fixture List"
+      }
+    },
+    {
+      "tool": "mac_find",
+      "args": {
+        "query": "Invoice 1003",
+        "window": "$list"
+      },
+      "bind": {
+        "row": "m:Invoice 1003"
+      }
+    },
+    {
+      "tool": "mac_press",
+      "args": {
+        "ref": "$row"
+      }
+    }
+  ],
+  "checker": {
+    "log": [
+      {
+        "event": "select",
+        "control": "list.table",
+        "value": 2
+      }
+    ]
+  }
+}

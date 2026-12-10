@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Familiar for Mac: set up</title>
+<link rel="stylesheet" href="onboarding.css">
+<script src="onboarding.js" defer></script>
+</head>
+<body>
+<main>
+  <h1>Set up Familiar for Mac</h1>
+  <p class="lead">Familiar for Mac lets your agents work in Mac apps through their accessibility trees. It holds the permission itself; agents never get it.</p>
+
+  <p id="launch" class="warning" hidden></p>
+
+  <section class="row" id="row-accessibility" aria-labelledby="ax-title">
+    <span class="dot" id="ax-dot" role="img" aria-label="unknown"></span>
+    <div class="text">
+      <h2 id="ax-title">Accessibility</h2>
+      <p>Lets Familiar for Mac read windows, buttons and menus and press them for your agents, in the background.</p>
+      <p class="status" id="ax-status">Checking...</p>
+    </div>
+    <div class="actions">
+      <button type="button" id="ax-grant">Grant...</button>
+      <button type="button" id="ax-open" class="secondary">Open System Settings</button>
+    </div>
+  </section>
+
+  <section class="row" id="row-screen" aria-labelledby="sr-title">
+    <span class="dot" id="sr-dot" role="img" aria-label="unknown"></span>
+    <div class="text">
+      <h2 id="sr-title">Screen Recording</h2>
+      <p>For screenshots of windows, which agents use when a window shows too little through accessibility. Everything else works without it.</p>
+      <p class="status" id="sr-status">Checking...</p>
+    </div>
+    <div class="actions">
+      <button type="button" id="sr-grant">Grant...</button>
+      <button type="button" id="sr-open" class="secondary">Open System Settings</button>
+      <button type="button" id="sr-restart" hidden>Restart Familiar</button>
+    </div>
+  </section>
+
+  <section class="row" id="row-test" aria-labelledby="test-title">
+    <span class="dot" id="test-dot" role="img" aria-label="not run"></span>
+    <div class="text">
+      <h2 id="test-title">Test</h2>
+      <p>Reads Finder's menu bar the way an agent would.</p>
+      <p class="status" id="test-status">Not run yet.</p>
+    </div>
+    <div class="actions">
+      <button type="button" id="test-run">Test</button>
+    </div>
+  </section>
+
+  <p class="foot">When setup starts Familiar for Mac for the first time, it asks macOS for you and opens the Accessibility list in System Settings: switch Familiar for Mac on there. Grant does the same later, for either permission. Screen Recording takes effect after Restart Familiar. This window updates by itself.</p>
+</main>
+</body>
+</html>

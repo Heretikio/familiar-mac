@@ -1,0 +1,29 @@
+[package]
+name = "fm-atspi-live"
+description = "Familiar for Linux: the AT-SPI backend and platform on zbus (the twin of fm-ax-live)"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+# Builds on every system (zbus and atspi are pure Rust and also build on
+# macOS), so the role and state tables, the fake D-Bus peer tests and the
+# snapshot tests run in scripts/check.sh on the Mac. Only what needs a real
+# desktop is behind cfg(target_os = "linux") inside the modules
+# (LINUX-PACKAGES.md, packages 1 and 2).
+[dependencies]
+fm-proto.workspace = true
+fm-ax-api.workspace = true
+zbus.workspace = true
+atspi.workspace = true
+libc.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+# Package 1: records an app's tree as a snapshot (fm_ax_api::record format).
+[[bin]]
+name = "fm-atspi-record"
+path = "src/bin/fm-atspi-record.rs"
+
+[dev-dependencies]
+fm-engine.workspace = true

@@ -1,0 +1,25 @@
+[package]
+name = "fm-fixture"
+description = "Familiar Fixture: the test app driven by the live suite"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "familiar-fixture"
+path = "src/main.rs"
+
+[dependencies]
+libc.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+# macOS only (LINUX-VIABILITY 4.5): the objc2 crates do not build elsewhere.
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2.workspace = true
+objc2-foundation.workspace = true
+objc2-app-kit.workspace = true
+objc2-core-foundation.workspace = true
+objc2-web-kit.workspace = true
+block2.workspace = true

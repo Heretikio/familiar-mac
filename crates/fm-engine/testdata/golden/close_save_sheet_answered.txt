@@ -1,0 +1,3 @@
+Pressed button "Don't Save" [m1] in Writer (w9000) by AX press.
+Changes: window "Report.txt" closed.
+Verified: the window closed.

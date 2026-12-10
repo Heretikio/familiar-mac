@@ -1,0 +1,23 @@
+# Familiar for Linux: the daemon that serves the desktop to agents through
+# accessibility. Started by familiar-desktop.socket on the first connection;
+# written to ~/.config/systemd/user/ by `familiar-desktop setup`.
+#
+# No [Install] section on purpose: the unit is never enabled.
+
+[Unit]
+Description=Familiar for Linux: the desktop daemon
+Requires=familiar-desktop.socket
+After=familiar-desktop.socket
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/lib/familiar/familiar-desktop-app
+# Optional: a live test harness points the daemon at a test session's bus and
+# display here (DBUS_SESSION_BUS_ADDRESS, WAYLAND_DISPLAY). Absent in normal
+# use, when the user manager's environment is the desktop session's.
+EnvironmentFile=-%t/familiar/session.env
+# On stop the daemon gets SIGTERM, finishes its calls in flight and exits.
+TimeoutStopSec=15
+Restart=no
+NoNewPrivileges=yes

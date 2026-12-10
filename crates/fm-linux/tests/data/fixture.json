@@ -1,0 +1,19 @@
+{
+  "app": {"pid": 4100, "bundle_id": "io.heretik.FamiliarFixture", "name": "Familiar Fixture"},
+  "root": {
+    "id": 1, "role": "AXApplication",
+    "attrs": {"AXTitle": "Familiar Fixture", "AXFocusedWindow": {"el": 2}},
+    "children": [
+      {
+        "id": 2, "role": "AXWindow",
+        "attrs": {"AXTitle": "Familiar Fixture", "AXSubrole": "AXStandardWindow", "AXFrame": [0, 0, 640, 480], "AXMain": true},
+        "children": [
+          {"id": 3, "role": "AXTextField", "attrs": {"AXDescription": "Name", "AXValue": "Ada", "AXFrame": [20, 20, 300, 30], "AXEnabled": true}, "settable": ["AXValue", "AXFocused"]},
+          {"id": 4, "role": "AXTextField", "attrs": {"AXSubrole": "AXSecureTextField", "AXDescription": "Password", "AXValue": "hunter2-secret", "AXFrame": [20, 60, 300, 30], "AXEnabled": true}, "settable": ["AXValue", "AXFocused"]},
+          {"id": 5, "role": "AXCheckBox", "attrs": {"AXTitle": "Remember me", "AXValue": 0, "AXFrame": [20, 100, 200, 24], "AXEnabled": true}, "actions": ["AXPress"]},
+          {"id": 6, "role": "AXButton", "attrs": {"AXTitle": "Save", "AXFrame": [20, 140, 80, 30], "AXEnabled": true}, "actions": ["AXPress"]}
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+Familiar for Mac 0.1.0: background mode (take-over off), approval automatic, not paused. Accessibility: granted. Screen Recording: NOT granted (no screenshots; tree tools work without it).
+Apps (3, frontmost first); all: true adds background apps:
+Google Chrome (com.google.Chrome) pid:610 frontmost tree=enabled-by-familiar
+  w6100 "New Tab" 1100x760 focused
+Notesy (com.example.notesy) pid:620 tree=electron-enabled
+  w6200 "Notesy" 1100x760 focused
+TextEdit (com.apple.TextEdit) pid:812 tree=full
+  w4821 "Untitled 2" 900x700 focused sheet="Save As"
+This session last used window "New Tab" (w6100) in Google Chrome; tools without window or app use it.

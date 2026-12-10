@@ -1,0 +1,25 @@
+{
+  "id": "electron-app",
+  "title": "Read and use an Electron app",
+  "group": "electron",
+  "app": "Visual Studio Code",
+  "milestone": 2,
+  "surfaces": [
+    "mac"
+  ],
+  "prompt": "In Visual Studio Code, open Help > About (or Code > About Visual Studio Code) and tell me the version number it shows.",
+  "tools": [
+    "mac_context",
+    "mac_menu",
+    "mac_read",
+    "mac_find",
+    "mac_wait_for"
+  ],
+  "checker": {
+    "answer_contains": [
+      "version"
+    ]
+  },
+  "setup": "Visual Studio Code running. Its tree is switched on by Familiar (AXManualAccessibility).",
+  "notes": "Any Electron app works; edit app and prompt to match the one installed."
+}

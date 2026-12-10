@@ -1,0 +1,365 @@
+{
+ "app": {
+  "pid": 640,
+  "bundle_id": "com.google.Chrome",
+  "name": "Google Chrome"
+ },
+ "root": {
+  "id": 64001,
+  "role": "AXApplication",
+  "attrs": {
+   "AXTitle": "Google Chrome",
+   "AXFocusedWindow": {
+    "el": 64002
+   }
+  },
+  "settable": [
+   "AXManualAccessibility",
+   "AXEnhancedUserInterface"
+  ],
+  "children": [
+   {
+    "id": 64002,
+    "role": "AXWindow",
+    "attrs": {
+     "AXTitle": "Inbox",
+     "AXSubrole": "AXStandardWindow",
+     "AXFrame": [
+      100,
+      60,
+      1100,
+      760
+     ],
+     "AXMain": true
+    },
+    "actions": [
+     "AXRaise"
+    ],
+    "children": [
+     {
+      "id": 64008,
+      "role": "AXTabGroup",
+      "attrs": {
+       "AXFrame": [
+        100,
+        60,
+        1100,
+        34
+       ]
+      },
+      "children": [
+       {
+        "id": 64003,
+        "role": "AXRadioButton",
+        "attrs": {
+         "AXTitle": "Inbox",
+         "AXFrame": [
+          110,
+          62,
+          190,
+          30
+         ]
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 64004,
+        "role": "AXRadioButton",
+        "attrs": {
+         "AXTitle": "News",
+         "AXFrame": [
+          310,
+          62,
+          190,
+          30
+         ]
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 64005,
+        "role": "AXRadioButton",
+        "attrs": {
+         "AXTitle": "Docs",
+         "AXFrame": [
+          510,
+          62,
+          190,
+          30
+         ]
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 64006,
+        "role": "AXRadioButton",
+        "attrs": {
+         "AXTitle": "New Tab",
+         "AXFrame": [
+          710,
+          62,
+          190,
+          30
+         ]
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 64007,
+        "role": "AXButton",
+        "attrs": {
+         "AXFrame": [
+          910,
+          62,
+          28,
+          28
+         ],
+         "AXDescription": "New Tab"
+        },
+        "actions": [
+         "AXPress"
+        ]
+       }
+      ]
+     },
+     {
+      "id": 64017,
+      "role": "AXToolbar",
+      "attrs": {
+       "AXFrame": [
+        100,
+        96,
+        1100,
+        40
+       ]
+      },
+      "children": [
+       {
+        "id": 64009,
+        "role": "AXButton",
+        "attrs": {
+         "AXFrame": [
+          110,
+          100,
+          28,
+          28
+         ],
+         "AXDescription": "Back"
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 64010,
+        "role": "AXButton",
+        "attrs": {
+         "AXFrame": [
+          144,
+          100,
+          28,
+          28
+         ],
+         "AXDescription": "Forward"
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 64011,
+        "role": "AXButton",
+        "attrs": {
+         "AXFrame": [
+          178,
+          100,
+          28,
+          28
+         ],
+         "AXDescription": "Reload"
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 64012,
+        "role": "AXButton",
+        "attrs": {
+         "AXFrame": [
+          212,
+          100,
+          28,
+          28
+         ],
+         "AXDescription": "Home"
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 64013,
+        "role": "AXTextField",
+        "attrs": {
+         "AXFrame": [
+          250,
+          100,
+          700,
+          28
+         ],
+         "AXDescription": "Address and search bar",
+         "AXValue": ""
+        }
+       },
+       {
+        "id": 64014,
+        "role": "AXButton",
+        "attrs": {
+         "AXFrame": [
+          960,
+          100,
+          28,
+          28
+         ],
+         "AXDescription": "Extensions"
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 64015,
+        "role": "AXButton",
+        "attrs": {
+         "AXFrame": [
+          994,
+          100,
+          28,
+          28
+         ],
+         "AXDescription": "Profile"
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 64016,
+        "role": "AXButton",
+        "attrs": {
+         "AXFrame": [
+          1028,
+          100,
+          28,
+          28
+         ],
+         "AXDescription": "Chrome menu"
+        },
+        "actions": [
+         "AXPress"
+        ]
+       }
+      ]
+     },
+     {
+      "id": 64021,
+      "role": "AXGroup",
+      "attrs": {
+       "AXFrame": [
+        100,
+        136,
+        1100,
+        24
+       ]
+      },
+      "children": [
+       {
+        "id": 64018,
+        "role": "AXButton",
+        "attrs": {
+         "AXTitle": "Mail",
+         "AXFrame": [
+          110,
+          138,
+          84,
+          20
+         ]
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 64019,
+        "role": "AXButton",
+        "attrs": {
+         "AXTitle": "Calendar",
+         "AXFrame": [
+          200,
+          138,
+          84,
+          20
+         ]
+        },
+        "actions": [
+         "AXPress"
+        ]
+       },
+       {
+        "id": 64020,
+        "role": "AXButton",
+        "attrs": {
+         "AXTitle": "Maps",
+         "AXFrame": [
+          290,
+          138,
+          84,
+          20
+         ]
+        },
+        "actions": [
+         "AXPress"
+        ]
+       }
+      ]
+     },
+     {
+      "id": 64023,
+      "role": "AXGroup",
+      "attrs": {
+       "AXFrame": [
+        100,
+        160,
+        1100,
+        660
+       ]
+      },
+      "children": [
+       {
+        "id": 64022,
+        "role": "AXWebArea",
+        "attrs": {
+         "AXFrame": [
+          100,
+          160,
+          1100,
+          660
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

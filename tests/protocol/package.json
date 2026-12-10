@@ -1,0 +1,14 @@
+{
+  "name": "familiar-mac-protocol-tests",
+  "version": "0.1.0",
+  "private": true,
+  "description": "familiar-mac mcp against the official MCP TypeScript SDK client and pi's MCP client",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "test": "node run.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2"
+  }
+}

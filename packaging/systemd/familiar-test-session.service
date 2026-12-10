@@ -1,0 +1,24 @@
+[Unit]
+Description=Familiar test session: private headless GNOME Shell for tests (start and stop by hand, never enabled)
+Documentation=file:%h/familiar-spikes/README.txt
+
+[Service]
+Type=simple
+# Private session bus plus a headless GNOME Shell with one virtual monitor.
+# The wrapper writes the private bus address to %t/familiar-test-session.env
+# and then execs:
+#   /usr/bin/gnome-shell --headless --no-x11 --virtual-monitor 1600x1000 --wayland-display familiar-test-0
+# Unix sockets only: no network port is opened.
+ExecStart=/usr/bin/dbus-run-session -- %h/familiar-spikes/session-wrapper.sh
+ExecStopPost=/usr/bin/rm -f %t/familiar-test-session.env %t/familiar-test-0 %t/familiar-test-0.lock
+UnsetEnvironment=WAYLAND_DISPLAY DISPLAY
+Environment=XDG_SESSION_TYPE=wayland XDG_CURRENT_DESKTOP=GNOME
+# Private profile: settings (dconf), accounts, keyrings, app data and caches of the
+# test session stay under ~/familiar-spikes/xdg and never touch the real profile.
+Environment=XDG_CONFIG_HOME=%h/familiar-spikes/xdg/config XDG_DATA_HOME=%h/familiar-spikes/xdg/data XDG_CACHE_HOME=%h/familiar-spikes/xdg/cache XDG_STATE_HOME=%h/familiar-spikes/xdg/state
+ExecStartPre=/usr/bin/mkdir -p %h/familiar-spikes/xdg/config %h/familiar-spikes/xdg/data %h/familiar-spikes/xdg/cache %h/familiar-spikes/xdg/state
+Restart=no
+KillMode=control-group
+TimeoutStopSec=20
+
+# No [Install] section on purpose: this unit cannot be enabled at boot.

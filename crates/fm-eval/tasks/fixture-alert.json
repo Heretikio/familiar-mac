@@ -1,0 +1,81 @@
+{
+  "id": "fixture-alert",
+  "title": "Answer an alert",
+  "group": "fixture",
+  "app": "Familiar Fixture",
+  "milestone": 1,
+  "surfaces": [
+    "mac"
+  ],
+  "prompt": "In Familiar Fixture, window \"Fixture Dialogs\", press Show Alert. The alert asks whether to delete the item: answer Keep.",
+  "tools": [
+    "mac_context",
+    "mac_find",
+    "mac_press",
+    "mac_wait_for"
+  ],
+  "script": [
+    {
+      "tool": "mac_context",
+      "args": {
+        "app": "$app"
+      },
+      "bind": {
+        "dlg": "w:Fixture Dialogs"
+      }
+    },
+    {
+      "tool": "mac_find",
+      "args": {
+        "query": "Show Alert",
+        "window": "$dlg"
+      },
+      "bind": {
+        "open": "m:Show Alert"
+      }
+    },
+    {
+      "tool": "mac_press",
+      "args": {
+        "ref": "$open"
+      }
+    },
+    {
+      "tool": "mac_wait_for",
+      "args": {
+        "app": "$app",
+        "element": "Keep button",
+        "timeout_s": 5
+      },
+      "bind": {
+        "keep": "m:Keep"
+      }
+    },
+    {
+      "tool": "mac_press",
+      "args": {
+        "ref": "$keep"
+      }
+    }
+  ],
+  "checker": {
+    "log": [
+      {
+        "event": "open",
+        "control": "dialogs.alert"
+      },
+      {
+        "event": "close",
+        "control": "dialogs.alert",
+        "value": "keep"
+      }
+    ],
+    "log_absent": [
+      {
+        "event": "close",
+        "control": "dialogs.alert",
+        "value": "delete"
+      }
+    ]
+  }
+}

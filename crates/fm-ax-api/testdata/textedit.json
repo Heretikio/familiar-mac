@@ -1,0 +1,57 @@
+{
+  "app": {"pid": 812, "bundle_id": "com.apple.TextEdit", "name": "TextEdit"},
+  "root": {
+    "id": 1, "role": "AXApplication",
+    "attrs": {"AXTitle": "TextEdit", "AXFocusedWindow": {"el": 2}, "AXFrontmost": false},
+    "children": [
+      {
+        "id": 2, "role": "AXWindow",
+        "attrs": {"AXTitle": "Untitled 2", "AXSubrole": "AXStandardWindow", "AXFrame": [612, 140, 900, 700], "AXMain": true, "AXFocusedUIElement": {"el": 7}},
+        "actions": ["AXRaise"],
+        "settable": ["AXPosition", "AXSize"],
+        "children": [
+          {
+            "id": 3, "role": "AXToolbar", "attrs": {"AXFrame": [612, 168, 900, 32]},
+            "children": [
+              {"id": 4, "role": "AXButton", "attrs": {"AXDescription": "Bold", "AXFrame": [620, 172, 24, 24], "AXEnabled": true}, "actions": ["AXPress"]},
+              {"id": 5, "role": "AXPopUpButton", "attrs": {"AXTitle": "Font", "AXValue": "Helvetica", "AXFrame": [650, 172, 120, 24], "AXEnabled": true}, "actions": ["AXPress", "AXShowMenu"]}
+            ]
+          },
+          {
+            "id": 7, "role": "AXTextArea",
+            "attrs": {"AXValue": "Dear Sam, thanks for the letter.", "AXFocused": true, "AXSelectedTextRange": [0, 0], "AXSelectedText": "", "AXFrame": [612, 200, 900, 640]},
+            "settable": ["AXValue", "AXSelectedText", "AXSelectedTextRange", "AXFocused"]
+          },
+          {
+            "id": 9, "role": "AXSheet",
+            "attrs": {"AXDescription": "Save As", "AXFrame": [700, 162, 500, 300], "AXDefaultButton": {"el": 13}, "AXCancelButton": {"el": 14}},
+            "children": [
+              {"id": 10, "role": "AXTextField", "attrs": {"AXDescription": "Save As:", "AXValue": "Untitled 2", "AXFrame": [800, 190, 300, 22]}, "settable": ["AXValue", "AXFocused"]},
+              {"id": 11, "role": "AXTextField", "attrs": {"AXSubrole": "AXSecureTextField", "AXDescription": "Password", "AXValue": null, "AXFrame": [800, 220, 300, 22]}, "settable": ["AXValue"]},
+              {"id": 12, "role": "AXCheckBox", "attrs": {"AXTitle": "Hide extension", "AXValue": 0, "AXFrame": [720, 380, 140, 18]}, "actions": ["AXPress"]},
+              {"id": 14, "role": "AXButton", "attrs": {"AXTitle": "Cancel", "AXFrame": [1010, 420, 80, 24]}, "actions": ["AXPress"]},
+              {"id": 13, "role": "AXButton", "attrs": {"AXTitle": "Save", "AXFrame": [1100, 420, 80, 24]}, "actions": ["AXPress"]}
+            ]
+          }
+        ]
+      },
+      {
+        "id": 20, "role": "AXMenuBar",
+        "children": [
+          {
+            "id": 21, "role": "AXMenuBarItem", "attrs": {"AXTitle": "File"}, "actions": ["AXPress", "AXCancel"],
+            "children": [
+              {
+                "id": 22, "role": "AXMenu",
+                "children": [
+                  {"id": 23, "role": "AXMenuItem", "attrs": {"AXTitle": "Save…", "AXMenuItemCmdChar": "S", "AXMenuItemCmdModifiers": 0, "AXEnabled": true}, "actions": ["AXPress", "AXCancel"]},
+                  {"id": 24, "role": "AXMenuItem", "attrs": {"AXTitle": "Revert To", "AXEnabled": false}, "actions": ["AXPress", "AXCancel"]}
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

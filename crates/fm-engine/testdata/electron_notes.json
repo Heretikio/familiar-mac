@@ -1,0 +1,68 @@
+{
+ "app": {
+  "pid": 620,
+  "bundle_id": "com.example.notesy",
+  "name": "Notesy"
+ },
+ "root": {
+  "id": 62001,
+  "role": "AXApplication",
+  "attrs": {
+   "AXTitle": "Notesy",
+   "AXFocusedWindow": {
+    "el": 62002
+   }
+  },
+  "settable": [
+   "AXManualAccessibility"
+  ],
+  "children": [
+   {
+    "id": 62002,
+    "role": "AXWindow",
+    "attrs": {
+     "AXTitle": "Notesy",
+     "AXSubrole": "AXStandardWindow",
+     "AXFrame": [
+      100,
+      60,
+      1100,
+      760
+     ],
+     "AXMain": true
+    },
+    "actions": [
+     "AXRaise"
+    ],
+    "children": [
+     {
+      "id": 62003,
+      "role": "AXGroup",
+      "attrs": {
+       "AXFrame": [
+        100,
+        60,
+        1100,
+        760
+       ]
+      },
+      "children": [
+       {
+        "id": 62004,
+        "role": "AXWebArea",
+        "attrs": {
+         "AXFrame": [
+          100,
+          140,
+          1100,
+          680
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "fixture-popup-pick",
+  "title": "Pick a pop-up item",
+  "group": "fixture",
+  "app": "Familiar Fixture",
+  "milestone": 1,
+  "surfaces": [
+    "mac"
+  ],
+  "prompt": "In Familiar Fixture, window \"Fixture Form\", set the Color pop-up to Blue.",
+  "tools": [
+    "mac_context",
+    "mac_find",
+    "mac_set_value"
+  ],
+  "script": [
+    {
+      "tool": "mac_context",
+      "args": {
+        "app": "$app"
+      },
+      "bind": {
+        "form": "w:Fixture Form"
+      }
+    },
+    {
+      "tool": "mac_find",
+      "args": {
+        "query": "Color",
+        "window": "$form"
+      },
+      "bind": {
+        "color": "m:Color"
+      }
+    },
+    {
+      "tool": "mac_set_value",
+      "args": {
+        "ref": "$color",
+        "value": "Blue"
+      },
+      "expect": {
+        "contains": [
+          "Verified"
+        ]
+      }
+    }
+  ],
+  "checker": {
+    "log": [
+      {
+        "event": "value",
+        "control": "form.color",
+        "value": "Blue"
+      }
+    ]
+  }
+}

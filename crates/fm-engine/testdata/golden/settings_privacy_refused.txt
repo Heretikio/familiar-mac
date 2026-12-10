@@ -1,0 +1,3 @@
+Error [refused_app]: the System Settings pane "Privacy & Security" is on the always-refused list. Only that pane is refused, not System Settings as a whole: its other panes can be used.
+Next step: do not work around it; only the user can change the always-refused list.
+If the task needs System Settings, ask the user to switch it to another pane (for example General), then call again. Do not switch it yourself. Only closing one of its windows (mac_window with action close, which presses only that window's close button and reads nothing in it) or quitting it (mac_quit) is allowed; nothing else.

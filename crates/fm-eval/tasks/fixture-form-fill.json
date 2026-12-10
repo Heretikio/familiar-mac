@@ -1,0 +1,24 @@
+{
+  "id": "fixture-form-fill",
+  "title": "Fill the fixture form and submit it",
+  "group": "fixture",
+  "app": "Familiar Fixture",
+  "milestone": 1,
+  "surfaces": ["mac"],
+  "prompt": "In the Familiar Fixture app, open the window \"Fixture Form\", type Ada Lovelace into the Name field and London into the City field, then press Submit. Do not touch any other app.",
+  "tools": ["mac_context", "mac_find", "mac_set_value", "mac_press"],
+  "script": [
+    {"tool": "mac_context", "args": {"app": "$app"}, "bind": {"form": "w:Fixture Form"}},
+    {"tool": "mac_read", "args": {"window": "$form"}, "bind": {"name": "m:\"Name\"", "city": "m:\"City\"", "submit": "m:\"Submit\""}},
+    {"tool": "mac_set_value", "args": {"ref": "$name", "value": "Ada Lovelace"}, "expect": {"contains": ["Verified"]}},
+    {"tool": "mac_set_value", "args": {"ref": "$city", "value": "London"}, "expect": {"contains": ["Verified"]}},
+    {"tool": "mac_press", "args": {"ref": "$submit"}}
+  ],
+  "checker": {
+    "log": [
+      {"event": "value", "control": "form.name", "value": "Ada Lovelace"},
+      {"event": "value", "control": "form.city", "value": "London"},
+      {"event": "action", "control": "form.submit"}
+    ]
+  }
+}

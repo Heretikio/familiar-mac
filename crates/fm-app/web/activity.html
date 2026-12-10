@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Familiar for Mac: Activity</title>
+<link rel="stylesheet" href="activity.css">
+<script src="activity.js" defer></script>
+</head>
+<body>
+<div class="layout">
+  <nav class="sessions" aria-label="Sessions">
+    <h1>Sessions</h1>
+    <ul id="sessions"></ul>
+    <p class="empty" id="no-sessions" hidden>No agent sessions yet. Every tool call an agent makes through Familiar for Mac shows up here.</p>
+  </nav>
+  <main>
+    <section id="detail" hidden>
+      <div class="head">
+        <div id="header"></div>
+        <div class="tools">
+          <label>App
+            <select id="filter-app"><option value="">All apps</option></select>
+          </label>
+          <label>Outcome
+            <select id="filter-outcome">
+              <option value="">All</option>
+              <option value="verified">Verified</option>
+              <option value="no_change">No change</option>
+              <option value="unverifiable">Unverifiable</option>
+              <option value="ok">Done (no verdict)</option>
+              <option value="refused">Refused</option>
+              <option value="denied">Denied</option>
+              <option value="error">Error</option>
+            </select>
+          </label>
+          <button type="button" id="reveal" class="secondary">Reveal in Finder</button>
+          <button type="button" id="copy" class="secondary">Copy as text</button>
+        </div>
+        <p class="note" id="note" hidden></p>
+      </div>
+      <table>
+        <thead>
+          <tr><th>Time</th><th>App</th><th>Tool</th><th>What</th><th>Outcome</th></tr>
+        </thead>
+        <tbody id="actions"></tbody>
+      </table>
+      <p class="empty" id="no-actions" hidden>No actions match.</p>
+      <p class="more" id="more" hidden></p>
+    </section>
+    <p class="foot">Newest first, updated live. Typed text is shown by its length only; a password field's input is never recorded. The files are in <span id="root"></span>; <code>familiar-mac audit</code> reads the same files.</p>
+  </main>
+</div>
+</body>
+</html>

@@ -1,0 +1,23 @@
+window "Form" [w7001] app="Familiar Fixture" focused
+ text field "Name:" [m1] focused
+ password field "Password" [m2] value=(hidden)
+ search field "Search" [m3]
+ text area "Notes" [m4] value="Line one Line two"
+ checkbox "Subscribe" [m5] checked=true
+ switch "Notifications" [m6] checked=false
+ radio group "Plan" [m7]
+  radio button "Free" [m8] checked=true
+  radio button "Pro" [m9] checked=false
+  radio button "Team" [m10] checked=false
+ pop up button "Size" [m11] value="Medium"
+ combo box "Color" [m12] value="Blue"
+ slider "Volume" [m13] value=0.5
+ stepper "Copies" [m14] value=1
+ date field "Date" [m15] value="2026-12-07"
+ text field "Mirror" [m16] value="fixed"
+ text "Status: ready"
+ button "Archive" [m17] disabled
+ button "Help" [m18]
+ button "Cancel" [m19]
+ button "OK" [m20] default
+Window frame: (100, 100) 600x520 points. 22 of 26 elements shown (filter auto).

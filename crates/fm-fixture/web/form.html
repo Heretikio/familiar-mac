@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'">
+<title>Fixture Web Form</title>
+<link rel="stylesheet" href="form.css">
+</head>
+<body>
+<form id="form" aria-label="Web form">
+  <label for="email">Email</label>
+  <input id="email" name="email" type="text" placeholder="you@example.com" autocomplete="off">
+  <p id="echo" aria-live="polite">State: (empty)</p>
+  <button id="send" type="submit">Send</button>
+</form>
+<script src="form.js"></script>
+</body>
+</html>

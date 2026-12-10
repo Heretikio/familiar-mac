@@ -1,0 +1,44 @@
+{
+  "id": "fixture-table-read",
+  "title": "Read a value from a table",
+  "group": "fixture",
+  "app": "Familiar Fixture",
+  "milestone": 1,
+  "surfaces": [
+    "mac"
+  ],
+  "prompt": "In Familiar Fixture, window \"Fixture List\": what is the price of Invoice 1004 in the Invoices table? Answer with the price only.",
+  "tools": [
+    "mac_context",
+    "mac_read",
+    "mac_find"
+  ],
+  "script": [
+    {
+      "tool": "mac_context",
+      "args": {
+        "app": "$app"
+      },
+      "bind": {
+        "list": "w:Fixture List"
+      }
+    },
+    {
+      "tool": "mac_read",
+      "args": {
+        "window": "$list"
+      },
+      "expect": {
+        "contains": [
+          "Invoice 1004",
+          "$4.00"
+        ]
+      }
+    }
+  ],
+  "checker": {
+    "answer_contains": [
+      "$4.00"
+    ]
+  }
+}

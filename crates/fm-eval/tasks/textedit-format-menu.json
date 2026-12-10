@@ -1,0 +1,27 @@
+{
+  "id": "textedit-format-menu",
+  "title": "Format text through menus",
+  "group": "textedit",
+  "app": "TextEdit",
+  "milestone": 1,
+  "surfaces": [
+    "mac"
+  ],
+  "prompt": "Using TextEdit, create a new rich text document with the text \"Make me bold\", select all of it, make it bold with Format > Font > Bold, and save it as bold.rtf in $EVAL_DIR.",
+  "tools": [
+    "mac_open",
+    "mac_menu",
+    "mac_type",
+    "mac_read",
+    "mac_set_value",
+    "mac_press"
+  ],
+  "checker": {
+    "files": [
+      {
+        "path": "$EVAL_DIR/bold.rtf",
+        "contains": "\\b"
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "fixture-sheet-save-cancel",
+  "title": "Cancel a sheet, then fill and confirm it",
+  "group": "fixture",
+  "app": "Familiar Fixture",
+  "milestone": 1,
+  "surfaces": [
+    "mac"
+  ],
+  "prompt": "In Familiar Fixture, window \"Fixture Dialogs\": press Show Sheet and cancel the sheet. Then press Show Sheet again, set the new name to Draft 2 and press OK.",
+  "tools": [
+    "mac_context",
+    "mac_find",
+    "mac_press",
+    "mac_read",
+    "mac_set_value"
+  ],
+  "script": [
+    {
+      "tool": "mac_context",
+      "args": {
+        "app": "$app"
+      },
+      "bind": {
+        "dlg": "w:Fixture Dialogs"
+      }
+    },
+    {
+      "tool": "mac_find",
+      "args": {
+        "query": "Show Sheet",
+        "window": "$dlg"
+      },
+      "bind": {
+        "open": "m:Show Sheet"
+      }
+    },
+    {
+      "tool": "mac_press",
+      "args": {
+        "ref": "$open"
+      },
+      "expect": {
+        "contains": [
+          "sheet",
+          "opened"
+        ]
+      }
+    },
+    {
+      "tool": "mac_read",
+      "args": {
+        "window": "$dlg"
+      },
+      "bind": {
+        "cancel": "m:\"Cancel\""
+      }
+    },
+    {
+      "tool": "mac_press",
+      "args": {
+        "ref": "$cancel"
+      },
+      "expect": {
+        "contains": [
+          "Verified"
+        ]
+      }
+    },
+    {
+      "tool": "mac_press",
+      "args": {
+        "ref": "$open"
+      },
+      "expect": {
+        "contains": [
+          "sheet",
+          "opened"
+        ]
+      }
+    },
+    {
+      "tool": "mac_read",
+      "args": {
+        "window": "$dlg"
+      },
+      "bind": {
+        "field": "m:Untitled",
+        "ok": "m:\"OK\""
+      }
+    },
+    {
+      "tool": "mac_set_value",
+      "args": {
+        "ref": "$field",
+        "value": "Draft 2"
+      },
+      "expect": {
+        "contains": [
+          "Verified"
+        ]
+      }
+    },
+    {
+      "tool": "mac_press",
+      "args": {
+        "ref": "$ok"
+      },
+      "expect": {
+        "contains": [
+          "Verified"
+        ]
+      }
+    }
+  ],
+  "checker": {
+    "log": [
+      {
+        "event": "close",
+        "control": "dialogs.sheet",
+        "value": {
+          "result": "cancel"
+        }
+      },
+      {
+        "event": "open",
+        "control": "dialogs.sheet"
+      },
+      {
+        "event": "close",
+        "control": "dialogs.sheet",
+        "value": {
+          "result": "ok",
+          "field": "Draft 2"
+        }
+      }
+    ]
+  }
+}

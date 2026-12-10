@@ -1,0 +1,17 @@
+[package]
+name = "fm-livetest"
+description = "Familiar for Mac: bundle-level and live test harness"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "fm-livetest"
+path = "src/main.rs"
+
+[dependencies]
+fm-proto.workspace = true
+libc.workspace = true
+serde.workspace = true
+serde_json.workspace = true

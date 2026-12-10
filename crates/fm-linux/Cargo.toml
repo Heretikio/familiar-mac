@@ -1,0 +1,27 @@
+[package]
+name = "fm-linux"
+description = "Familiar for Linux: the daemon (familiar-desktop-app), with no window and no tray"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+# Package 3 owns this crate (LINUX-PACKAGES.md). It builds on every system so
+# the protocol tests can run against it with the fake backend on the Mac;
+# socket activation and the live backend are cfg(target_os = "linux").
+[[bin]]
+name = "familiar-desktop-app"
+path = "src/main.rs"
+
+[dependencies]
+fm-proto.workspace = true
+fm-ax-api.workspace = true
+fm-sec.workspace = true
+fm-mcp.workspace = true
+fm-engine.workspace = true
+fm-core.workspace = true
+fm-atspi-live.workspace = true
+zbus.workspace = true
+libc.workspace = true
+serde.workspace = true
+serde_json.workspace = true

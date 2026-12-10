@@ -1,0 +1,11 @@
+{
+  "app": {"pid": 1800, "name": "gnome-shell"},
+  "root": {
+    "id": 1, "role": "AXApplication",
+    "attrs": {"AXTitle": "gnome-shell"},
+    "children": [
+      {"id": 2, "role": "AXWindow", "attrs": {"AXTitle": "Authentication Required", "AXFrame": [0, 0, 400, 300], "AXMain": true},
+       "children": [{"id": 3, "role": "AXButton", "attrs": {"AXTitle": "Authenticate", "AXFrame": [10, 10, 100, 30], "AXEnabled": true}, "actions": ["AXPress"]}]}
+    ]
+  }
+}
